@@ -1,0 +1,256 @@
+/* NextPlay product shell and stage surfaces. */
+.stMainBlockContainer {
+    width: 94%;
+    max-width: none;
+    padding: 4.4rem 0 2.75rem;
+}
+.st-key-np_product { --np-ink: #17162b; --np-muted: #504c68; --np-violet: #5338cb; --np-lime: #dcfa76; }
+.st-key-np_product h2 {
+    font-size: clamp(1.9rem, 4.5vw, 3.55rem);
+    line-height: 1.02;
+    letter-spacing: -.061em;
+    padding: 0;
+}
+.st-key-np_product h3 { line-height: 1.14; letter-spacing: -.037em; padding: 0; }
+.st-key-np_product :is(.stText p, .stText pre) { white-space: pre-wrap; overflow-wrap: anywhere; }
+.st-key-np_product button:focus-visible { outline: 2px solid #5338cb; outline-offset: 3px; }
+.st-key-np_product [data-testid="stColumn"] { min-width: 0; }
+.st-key-np_footer { margin-top: .2rem; padding-top: .75rem; border-top: 1px solid #d9d7e7; }
+.st-key-np_footer button { min-height: 2.75rem; font-weight: 700; }
+
+.st-key-np_start_hero {
+    --np-hero-pad: clamp(1.1rem, 3vw, 2.4rem);
+    padding: var(--np-hero-pad);
+    overflow: hidden;
+    border-radius: .95rem;
+    background: #20173c;
+}
+.st-key-np_start_hero h2 { color: #fff; max-width: 13ch; }
+.st-key-np_start_hero p { max-width: 36ch; color: #ede8fc; font-size: .99rem; line-height: 1.5; }
+.st-key-np_start_hero [data-testid="stElementContainer"]:has([data-testid="stImage"]) {
+    width: 100%;
+    margin-top: .2rem;
+}
+.st-key-np_start_hero [data-testid="stImage"],
+.st-key-np_start_hero [data-testid="stImage"] > div,
+.st-key-np_start_hero [data-testid="stImage"] img { width: 100%; max-width: none; }
+.st-key-np_start_hero [data-testid="stImage"] img {
+    display: block;
+    height: clamp(12rem, 19vw, 17rem);
+    object-fit: cover;
+    object-position: center 29%;
+    border-radius: .65rem;
+}
+.st-key-np_start_details [data-testid="stExpander"] { background: #fff; border-radius: .75rem; }
+.st-key-athlete_background_card { background: #fff; padding: 1rem; }
+.st-key-athlete_background_card h3 { font-size: 1.15rem; }
+
+.st-key-np_page_intro { padding: 1rem 0 .65rem; }
+.st-key-np_page_intro p { color: var(--np-muted); max-width: 56ch; }
+/* Stage 2 dimension pages and reflection. */
+[data-testid="stAppViewContainer"]:has(.st-key-np_discovery) { background: #f2f1e8; }
+.st-key-np_discovery {
+    --experience-blue: #2645f4;
+    --experience-ink: #17201b;
+    --experience-line: #c5c7b9;
+    --experience-secondary: #e6e8de;
+    gap: clamp(.9rem, 2vw, 1.8rem);
+    color: var(--experience-ink);
+}
+.st-key-np_discovery_heading { padding-top: .65rem; }
+.st-key-np_discovery_heading h2 { font-size: clamp(1.4rem, 2.3vw, 2.5rem); }
+.st-key-np_discovery .np_dimensions {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-bottom: 1px solid var(--experience-line);
+}
+.np_dimensions li {
+    padding: .65rem .55rem;
+    color: #50584e;
+    border-bottom: 3px solid transparent;
+    font-size: clamp(.8rem, 1.1vw, 1.15rem);
+}
+.np_dimensions li[aria-current="step"] { color: var(--experience-blue); border-color: var(--experience-blue); }
+.np_dimension_index { font-family: monospace; margin-right: .3em; }
+.st-key-np_discovery_options { gap: clamp(1.3rem, 2.6vw, 2.45rem); }
+.st-key-np_discovery_options > [data-testid="stLayoutWrapper"] > [data-testid="stHorizontalBlock"] {
+    gap: clamp(1.3rem, 3.6vw, 4.25rem);
+}
+.st-key-np_discovery .np_dimension_number,
+.st-key-np_discovery_options h3,
+.st-key-np_enjoyment h2 {
+    font-family: "Impact", "Arial Narrow", sans-serif;
+    font-weight: 400;
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: .005em;
+}
+.st-key-np_discovery .np_dimension_number {
+    color: var(--experience-blue);
+    font-size: clamp(3.45rem, 7vw, 8.5rem);
+    margin: 0;
+}
+.st-key-np_discovery_options h3 { font-size: clamp(1.65rem, 3.25vw, 4rem); }
+.st-key-np_discovery_options p { color: #50584e; }
+.st-key-guided_followup_card {
+    background: var(--experience-secondary);
+    border-left: 4px solid var(--experience-blue);
+    padding: clamp(.95rem, 2.2vw, 2rem);
+    gap: .7rem;
+}
+.st-key-guided_followup_card h3 {
+    font: 750 clamp(1.1rem, 1.6vw, 1.7rem)/1.25 system-ui, sans-serif;
+    text-transform: none;
+    letter-spacing: normal;
+}
+.st-key-guided_followup_card > [data-testid="stLayoutWrapper"] + [data-testid="stLayoutWrapper"] {
+    border-top: 1px solid var(--experience-line);
+    padding-top: 1rem;
+}
+
+.st-key-np_discovery :is([class*="st-key-athletic_group_"], [class*="st-key-athletic_branch_"]) div:has(> button[aria-pressed]) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .6rem;
+}
+.st-key-np_discovery [class*="st-key-athletic_branch_"] div:has(> button[aria-pressed]) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.st-key-np_discovery :is([class*="st-key-athletic_group_"], [class*="st-key-athletic_branch_"]) button[aria-pressed] {
+    display: flex;
+    position: relative;
+    justify-content: flex-start;
+    width: 100%;
+    max-width: none;
+    min-height: clamp(3.5rem, 6vw, 7.5rem);
+    padding: .75rem 2.25rem .75rem .85rem;
+    border: 1px solid var(--experience-line);
+    border-radius: 0;
+    color: var(--experience-ink);
+    background: transparent;
+    white-space: normal;
+    text-align: left;
+    box-shadow: none;
+}
+.st-key-np_discovery [class*="st-key-athletic_branch_"] button[aria-pressed] {
+    min-height: 3.1rem;
+    background: #f2f1e8;
+}
+.st-key-np_discovery :is([class*="st-key-athletic_group_"], [class*="st-key-athletic_branch_"]) button[aria-pressed] > :is(div, span) {
+    flex: 1;
+    min-width: 0;
+    justify-content: flex-start;
+}
+.st-key-np_discovery :is([class*="st-key-athletic_group_"], [class*="st-key-athletic_branch_"]) button[aria-pressed] p {
+    text-align: left;
+    color: inherit;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+}
+.st-key-np_discovery :is([class*="st-key-athletic_group_"], [class*="st-key-athletic_branch_"]) button[aria-pressed]::after {
+    position: absolute;
+    right: .75rem;
+    content: "+";
+    font-size: 1.25rem;
+}
+.st-key-np_discovery [class*="st-key-athletic_group_"] button[aria-pressed="true"],
+.st-key-np_discovery [data-testid="stBaseButton-primary"] {
+    color: #fff;
+    background: var(--experience-blue);
+    border-color: var(--experience-blue);
+    border-radius: 0;
+}
+.st-key-np_discovery [class*="st-key-athletic_branch_"] button[aria-pressed="true"] {
+    color: #fff;
+    background: var(--experience-ink);
+    border-color: var(--experience-ink);
+}
+.st-key-np_discovery :is([class*="st-key-athletic_group_"], [class*="st-key-athletic_branch_"]) button[aria-pressed="true"]::after {
+    content: "✓";
+}
+.st-key-np_discovery button[aria-pressed]:hover { border-color: var(--experience-blue); }
+.st-key-np_discovery button:focus-visible { outline-color: var(--experience-blue); }
+
+.st-key-np_enjoyment {
+    border-left: 4px solid var(--experience-blue);
+    background: var(--experience-secondary);
+    padding: clamp(1.2rem, 4vw, 4rem);
+    gap: 1.35rem;
+}
+.st-key-np_enjoyment h2 { font-size: clamp(2.3rem, 5.4vw, 5.8rem); }
+.st-key-np_enjoyment [data-testid="stMultiSelect"] { max-width: 47rem; }
+.st-key-np_enjoyment .np_reflection_label {
+    color: var(--experience-blue);
+    font: 700 .85rem/1.4 monospace;
+    text-transform: uppercase;
+    letter-spacing: .13em;
+}
+
+@media (max-width: 740px) {
+    .st-key-np_discovery [class*="st-key-athletic_branch_"] div:has(> button[aria-pressed]) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .np_dimensions li { padding: .5rem .22rem; overflow-wrap: anywhere; }
+    .st-key-np_discovery_options > [data-testid="stLayoutWrapper"] > [data-testid="stHorizontalBlock"] {
+        flex-direction: column;
+    }
+    .st-key-np_discovery_options > [data-testid="stLayoutWrapper"] > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+        width: 100%;
+        flex: 1 1 auto;
+    }
+}
+@media (max-width: 440px) {
+    .np_dimensions li { text-align: center; }
+    .np_dimension_index { margin-right: 0; }
+    .np_dimension_name {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+    .st-key-np_discovery :is([class*="st-key-athletic_group_"], [class*="st-key-athletic_branch_"]) div:has(> button[aria-pressed]) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+[class*="st-key-preference_card_"], .st-key-np_tradeoff {
+    background: #fff;
+    padding: .95rem;
+}
+[class*="st-key-preference_card_"] { min-height: 9.15rem; }
+[class*="st-key-preference_card_"] [data-testid="stWidgetLabel"] p { font-weight: 750; }
+[class*="st-key-preference_card_"] button[aria-pressed] { min-height: 2.45rem; border-radius: .48rem; white-space: normal; }
+
+[class*="st-key-skill_card_"] { background: #fff; padding: 1rem 1.1rem; }
+[class*="st-key-skill_card_"] h3 { font-size: clamp(1.15rem, 2vw, 1.55rem); }
+[class*="st-key-np_skill_evidence_"] { background: #f3efff; border-left: 3px solid #7457d9; padding: .65rem .8rem; border-radius: .4rem; gap: .35rem; }
+.st-key-reported_skills_card { background: #f1f7df; }
+
+@media (min-width: 701px) {
+    .st-key-np_footer [data-testid="stColumn"]:first-child button { max-width: 8.5rem; }
+    .st-key-np_footer [data-testid="stColumn"]:last-child button {
+        display: block;
+        max-width: 16rem;
+        margin-inline-start: auto;
+    }
+}
+
+@media (max-width: 700px) {
+    .stMainBlockContainer { padding-top: 4.1rem; }
+    .st-key-np_start_layout [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .st-key-np_start_hero),
+    .st-key-np_preference_grid [data-testid="stHorizontalBlock"] { flex-direction: column; }
+    .st-key-np_start_layout [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"] .st-key-np_start_hero) > [data-testid="stColumn"],
+    .st-key-np_preference_grid [data-testid="stColumn"] { width: 100%; flex: 1 1 auto; }
+    .st-key-np_start_hero [data-testid="stImage"] img { height: 7.5rem; object-position: center 30%; }
+    .st-key-np_start_hero h2 { max-width: 13ch; }
+    .st-key-np_page_intro { padding-top: .6rem; }
+    [class*="st-key-preference_card_"] { min-height: 0; }
+    .st-key-np_footer [data-testid="stHorizontalBlock"] { flex-wrap: nowrap; gap: .4rem; }
+    .st-key-np_footer [data-testid="stColumn"] { width: auto; flex: 1; }
+    .st-key-np_footer button { padding-inline: .24rem; }
+}

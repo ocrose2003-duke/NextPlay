@@ -1,0 +1,57 @@
+# Local credentials and environment files
+.env
+.env.*
+*.env
+.envrc
+.streamlit/secrets.toml
+secrets.toml
+secrets/
+.secrets/
+credentials.json
+api_key*
+api-key*
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+
+# Python environments, caches, and build output
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+.python-version
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local project checkpoints and verification artifacts
+.checkpoints/
+checkpoints/
+*.checkpoint
+landing_preview_screenshots/
+landing_profile_screenshots/
+stage_five_preview_screenshots/
+
+# Temporary files and editor or OS metadata
+tmp/
+temp/
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+.DS_Store
