@@ -14,25 +14,27 @@ from portfolio_assets.evidence_render import BENCHMARK_FILES, ML_FILES, archive,
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "portfolio_assets"
 WALKTHROUGH = ROOT / "static" / "nextplay-walkthrough.mp4"
+RED_TEAM_VIDEO = ROOT / "static" / "nextplay-red-team-insufficient-evidence.mp4"
 PRODUCT_URL = "https://nextplay-careers.streamlit.app/"
 SOURCE_URL = "https://github.com/ocrose2003-duke/NextPlay"
 SHOTS = ("career-discovery", "related-occupation", "experience", "evidence", "workspace", "explore", "saved", "before")
 
 
-def walkthrough_player(poster):
-    if not WALKTHROUGH.is_file() or not runtime.exists():
-        return '<p>Walkthrough video is unavailable.</p>'
+def video_player(video, *, label, caption, poster=""):
+    if not video.is_file() or not runtime.exists():
+        return '<p>Video is unavailable.</p>'
 
-    # Register the file on the same session-scoped media route used by st.video.
-    path = runtime.get_instance().media_file_mgr.add(str(WALKTHROUGH), "video/mp4", "portfolio.walkthrough")
+    # Register each video on the same session-scoped media route used by st.video.
+    path = runtime.get_instance().media_file_mgr.add(str(video), "video/mp4", f"portfolio.{video.stem}")
     url = escape("./" + path.lstrip("/"), quote=True)
+    poster_attribute = f' poster="{poster}"' if poster else ""
     return f"""
-      <video controls playsinline preload="metadata" poster="{poster}" width="1920" height="1038"
-             aria-label="NextPlay project walkthrough">
+      <video controls playsinline preload="metadata"{poster_attribute} width="1920" height="1038"
+             aria-label="{label}">
         <source src="{url}" type="video/mp4">
-        <a href="{url}">Open the NextPlay walkthrough video</a>
+        <a href="{url}">Open video file</a>
       </video>
-      <figcaption><strong>Project walkthrough</strong><a href="{url}">Open video file ↗</a></figcaption>
+      <figcaption><strong>{caption}</strong><a href="{url}">Open video file ↗</a></figcaption>
     """
 
 
@@ -65,7 +67,13 @@ portfolio = st.components.v2.component(
     "nextplay_case_study",
     html=template.substitute(
         **images, **benchmark_content(), **ml_content(),
-        walkthrough_player=walkthrough_player(images["career_discovery"]),
+        walkthrough_player=video_player(
+            WALKTHROUGH, label="NextPlay project walkthrough", caption="Project walkthrough",
+            poster=images["career_discovery"],
+        ),
+        red_team_player=video_player(
+            RED_TEAM_VIDEO, label="Red-Team Demonstration: Insufficient Evidence", caption="Silent recording",
+        ),
         product_url=PRODUCT_URL,
         source_url=SOURCE_URL,
     ),

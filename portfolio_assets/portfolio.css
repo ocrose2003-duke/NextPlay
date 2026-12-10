@@ -306,6 +306,11 @@
 .portfolio .watch-band { background: var(--blue); color: #fff; }
 .portfolio .watch-band .section-label { color: var(--lime); }
 .portfolio .walkthrough-grid { display: grid; grid-template-columns: minmax(0,1.6fr) minmax(0,1fr); gap: 24px; }
+.portfolio .walkthrough-media { min-width: 0; }
+.portfolio .red-team-demonstration { border-top: 1px solid var(--paper); margin-top: 25px; padding-top: 20px; }
+.portfolio .red-team-demonstration .walkthrough-video { margin-block: 14px; }
+.portfolio .red-team-demonstration p + p { margin-top: 7px; }
+.portfolio .red-team-demonstration .red-team-scope { margin-top: 13px; font-size: .87rem; }
 .portfolio .walkthrough-video { align-self: start; border: 1px solid var(--paper); }
 .portfolio .walkthrough-video figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 13px; gap: 9px; }
 .portfolio .walkthrough-video video { display: block; width: 100%; height: auto; aspect-ratio: 1920 / 1038; background: var(--ink); object-fit: contain; }
