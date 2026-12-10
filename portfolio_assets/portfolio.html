@@ -354,22 +354,9 @@
           <p class="chapter-deck">Follow one athlete through evidence review, career discovery, and saving a related occupation.</p>
         </header>
         <div class="walkthrough-grid">
-          <div class="walkthrough-media">
-            <figure class="walkthrough-video">
-              $walkthrough_player
-            </figure>
-            <section class="red-team-demonstration" id="red-team-demonstration" aria-labelledby="red-team-heading">
-              <h3 id="red-team-heading">Red-Team Demonstration: Insufficient Evidence</h3>
-              <figure class="walkthrough-video">
-                $red_team_player
-              </figure>
-              <p><strong>Test scenario.</strong> I continued through onboarding without describing any experiences or choosing any interests.</p>
-              <p><strong>Expected behavior.</strong> With no confirmed skill or work interest, NextPlay should leave personalized career directions empty.</p>
-              <p><strong>Observed behavior.</strong> Skill review says there isn’t enough specific evidence to suggest a skill. I can still continue to Career Discovery, which shows “No directions in this view” and offers “Choose interests.”</p>
-              <p><strong>Design rationale.</strong> I designed this path to leave suggestions empty when the profile can’t support them and give the athlete a clear next step.</p>
-              <p class="red-team-scope">This is one scenario in the current app. The historical V1/V2 benchmark measured skill extraction from individual experiences.</p>
-            </section>
-          </div>
+          <figure class="walkthrough-video">
+            $walkthrough_player
+          </figure>
           <article id="interactive">
             <p class="mono section-label">Try the app</p><h3>Start with one action.</h3>
             <ol><li>Enter an experience from sport, coursework, or work.</li><li>Try the survey example. “I analyzed survey data to identify patterns and reported the findings to my team.”</li><li>Review the proposed evidence, then explore and save a career direction.</li></ol>
@@ -378,6 +365,21 @@
             <p>Run locally from the project folder.</p><code>python3 -m streamlit run app.py</code>
           </article>
         </div>
+        <section class="red-team-demonstration" id="red-team-demonstration" aria-labelledby="red-team-heading">
+          <h3 id="red-team-heading">Red-Team Demonstration: Insufficient Evidence</h3>
+          <div class="walkthrough-grid">
+            <figure class="walkthrough-video">
+              $red_team_player
+            </figure>
+            <div class="red-team-copy">
+              <p><strong>Test scenario.</strong> I continued through onboarding without describing any experiences or choosing any interests.</p>
+              <p><strong>Expected behavior.</strong> With no confirmed skill or work interest, NextPlay should leave personalized career directions empty.</p>
+              <p><strong>Observed behavior.</strong> Skill review says there isn’t enough specific evidence to suggest a skill. I can still continue to Career Discovery, which shows “No directions in this view” and offers “Choose interests.”</p>
+              <p><strong>Design rationale.</strong> I designed this path to leave suggestions empty when the profile can’t support them and give the athlete a clear next step.</p>
+              <p class="red-team-scope">This is one scenario in the current app. The historical V1/V2 benchmark measured skill extraction from individual experiences.</p>
+            </div>
+          </div>
+        </section>
       </div>
     </section>
 
