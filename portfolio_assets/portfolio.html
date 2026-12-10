@@ -16,9 +16,9 @@
         <h1 id="hero-heading">WHAT'S<br><em>NEXT?</em></h1>
         <p class="hero-description">I built <strong>NextPlay</strong> to help athletes identify the skills they use in sport and find careers where those skills matter.</p>
         <div class="hero-links">
-          <a class="button" href="$hero_app">Try NextPlay <span aria-hidden="true">↗</span></a>
+          <a class="button" href="$product_url" target="_blank" rel="noopener noreferrer">Launch NextPlay <span aria-hidden="true">↗</span></a>
           <a href="#walkthrough">Walkthrough</a>
-          <a href="$hero_source">Source</a>
+          <a href="$source_url" target="_blank" rel="noopener noreferrer">Source</a>
         </div>
       </div>
       <figure class="hero-figure">
@@ -361,7 +361,7 @@
             <p class="mono section-label">Try the app</p><h3>Start with one action.</h3>
             <ol><li>Enter an experience from sport, coursework, or work.</li><li>Try the survey example. “I analyzed survey data to identify patterns and reported the findings to my team.”</li><li>Review the proposed evidence, then explore and save a career direction.</li></ol>
             <p class="capture-note">The live app may suggest different skills for the same example.</p>
-            $app_link
+            <a class="text-link" href="$product_url" target="_blank" rel="noopener noreferrer">Open NextPlay <span aria-hidden="true">↗</span></a>
             <p>Run locally from the project folder.</p><code>python3 -m streamlit run app.py</code>
           </article>
         </div>
@@ -381,7 +381,7 @@
       <div class="resource-index">
         <h3>Reproduce the work</h3>
         <dl>
-          <div><dt>Project code</dt><dd>$source_link</dd></div>
+          <div><dt>Project code</dt><dd><a class="text-link" href="$source_url" target="_blank" rel="noopener noreferrer">Browse the source on GitHub <span aria-hidden="true">↗</span></a></dd></div>
           <div><dt>Dataset</dt><dd><a class="text-link" href="https://www.onetcenter.org/database.html">O*NET Resource Center ↗</a><p>The prepared snapshot is in the ML archive.</p></dd></div>
           <div><dt>Traditional ML</dt><dd><button type="button" class="download-text" data-download="ml">Download data, training scripts &amp; fitted artifacts ↓</button><p>Use the archive with the source code. It also includes the evaluation reports and the script that exports the occupational map.</p></dd></div>
           <div><dt>LLM benchmark</dt><dd><button type="button" class="download-text" data-download="benchmark">Download benchmark bundle ↓</button><p>Includes archived results and the offline Python runner.</p></dd></div>

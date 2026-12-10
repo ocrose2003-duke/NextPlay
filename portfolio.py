@@ -2,10 +2,8 @@
 
 from base64 import b64encode
 from html import escape
-import os
 from pathlib import Path
 from string import Template
-from urllib.parse import urlsplit
 
 import streamlit as st
 from streamlit import runtime
@@ -16,24 +14,9 @@ from portfolio_assets.evidence_render import BENCHMARK_FILES, ML_FILES, archive,
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "portfolio_assets"
 WALKTHROUGH = ROOT / "static" / "nextplay-walkthrough.mp4"
+PRODUCT_URL = "https://nextplay-careers.streamlit.app/"
+SOURCE_URL = "https://github.com/ocrose2003-duke/NextPlay"
 SHOTS = ("career-discovery", "related-occupation", "experience", "evidence", "workspace", "explore", "saved", "before")
-
-
-def configured_url(setting):
-    url = os.environ.get(setting, "").strip()
-    try:
-        location = urlsplit(url)
-        if location.scheme == "https" and location.hostname and location.username is None:
-            return escape(url, quote=True)
-    except ValueError:
-        pass
-    return ""
-
-
-def external_link(url, label, missing):
-    if url:
-        return f'<a class="text-link" href="{url}">{label} <span aria-hidden="true">↗</span></a>'
-    return f'<span class="pending">{missing}</span>'
 
 
 def walkthrough_player(poster):
@@ -71,8 +54,6 @@ def publication_payload():
 st.set_page_config(page_title="NextPlay — Olivia Rose", layout="wide")
 st.html(ASSETS / "portfolio.css")
 
-app_url = configured_url("NEXTPLAY_PORTFOLIO_APP_URL")
-source_url = configured_url("NEXTPLAY_PORTFOLIO_SOURCE_URL")
 images = {
     name.replace("-", "_"): "data:image/webp;base64,"
     + b64encode((ASSETS / "screenshots" / f"{name}.webp").read_bytes()).decode("ascii")
@@ -85,10 +66,8 @@ portfolio = st.components.v2.component(
     html=template.substitute(
         **images, **benchmark_content(), **ml_content(),
         walkthrough_player=walkthrough_player(images["career_discovery"]),
-        hero_app=app_url or "#interactive",
-        hero_source=source_url or "#resources",
-        app_link=external_link(app_url, "Open NextPlay", "Hosted application URL pending"),
-        source_link=external_link(source_url, "Open the submission repository", "Submission repository or archive pending"),
+        product_url=PRODUCT_URL,
+        source_url=SOURCE_URL,
     ),
     js=(ASSETS / "portfolio.js").read_text(encoding="utf-8"),
     isolate_styles=False,

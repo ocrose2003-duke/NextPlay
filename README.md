@@ -2,6 +2,12 @@
 
 NextPlay helps athletes describe what they did in sport, identify transferable skills they can support with evidence, and explore related work. Athletes can review and confirm suggested skills before seeing career directions, typical preparation, and next steps. The workspace keeps changes, saved roles, and actions in the current Streamlit session.
 
+Both Streamlit applications are live on Community Cloud.
+
+- [Launch NextPlay](https://nextplay-careers.streamlit.app/)
+- [View the NextPlay portfolio](https://nextplay-portfolio.streamlit.app/)
+- [Browse the GitHub repository](https://github.com/ocrose2003-duke/NextPlay)
+
 Two Streamlit entry points share this repository.
 
 | Entry point | What it does | Credentials |
@@ -38,9 +44,7 @@ For local use, set `OPENAI_API_KEY` in your terminal environment or in the ignor
 OPENAI_API_KEY = "YOUR_OPENAI_API_KEY"
 ```
 
-For [Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy), deploy **two separate apps** from the approved repository revision, one for each entry point. Choose Python 3.12 in Advanced settings. Put the real key in **Secrets** for the product app only. Streamlit exposes top-level secrets to the app without storing them in Git. Keep `NEXTPLAY_DEMO_MODE` unset for hosted use. See [Community Cloud secrets management](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/secrets-management).
-
-After the product URL is known, optionally configure the portfolio's top-level secrets or environment variables `NEXTPLAY_PORTFOLIO_APP_URL` and `NEXTPLAY_PORTFOLIO_SOURCE_URL` with the actual HTTPS links. Without them, the portfolio retains its local run instructions and downloadable resources.
+The public product and portfolio run as separate [Streamlit Community Cloud apps](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy) on Python 3.12. Only the product app needs the real key in **Secrets**. Streamlit exposes top-level secrets to the app without storing them in Git. Keep `NEXTPLAY_DEMO_MODE` unset for hosted use. See [Community Cloud secrets management](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/secrets-management).
 
 Only enter information you are authorized to share. Reported evidence is sent to OpenAI when model-assisted features are used. Profile state is session-scoped.
 
