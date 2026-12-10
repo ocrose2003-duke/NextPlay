@@ -1,0 +1,2329 @@
+{
+  "artifact_version": 1,
+  "artifact_sha256": "e0ef507b908e95fdfb04f8c6b94ef4fa5474cc46cd88d79e8f3a1ab7e75a0aa4",
+  "dataset": {
+    "filename": "nextplay_careers_ml.csv",
+    "sha256": "9bd6d1126a51b9ee9c056e31b1a3154b5731954e6c579db7a90e0e7fa5539992",
+    "provenance": "NextPlay local O*NET-derived occupation ratings; source release unverified.",
+    "occupations": 910
+  },
+  "feature_sha256": "c107b4dc789a494f19fa993a92087bf204efcbededb21fcfe8734e6c996946ec",
+  "feature_columns": [
+    "Ability: Arm-Hand Steadiness",
+    "Ability: Auditory Attention",
+    "Ability: Category Flexibility",
+    "Ability: Control Precision",
+    "Ability: Deductive Reasoning",
+    "Ability: Depth Perception",
+    "Ability: Dynamic Flexibility",
+    "Ability: Dynamic Strength",
+    "Ability: Explosive Strength",
+    "Ability: Extent Flexibility",
+    "Ability: Far Vision",
+    "Ability: Finger Dexterity",
+    "Ability: Flexibility of Closure",
+    "Ability: Fluency of Ideas",
+    "Ability: Glare Sensitivity",
+    "Ability: Gross Body Coordination",
+    "Ability: Gross Body Equilibrium",
+    "Ability: Hearing Sensitivity",
+    "Ability: Inductive Reasoning",
+    "Ability: Information Ordering",
+    "Ability: Manual Dexterity",
+    "Ability: Mathematical Reasoning",
+    "Ability: Memorization",
+    "Ability: Multilimb Coordination",
+    "Ability: Near Vision",
+    "Ability: Night Vision",
+    "Ability: Number Facility",
+    "Ability: Oral Comprehension",
+    "Ability: Oral Expression",
+    "Ability: Originality",
+    "Ability: Perceptual Speed",
+    "Ability: Peripheral Vision",
+    "Ability: Problem Sensitivity",
+    "Ability: Rate Control",
+    "Ability: Reaction Time",
+    "Ability: Response Orientation",
+    "Ability: Selective Attention",
+    "Ability: Sound Localization",
+    "Ability: Spatial Orientation",
+    "Ability: Speech Clarity",
+    "Ability: Speech Recognition",
+    "Ability: Speed of Closure",
+    "Ability: Speed of Limb Movement",
+    "Ability: Stamina",
+    "Ability: Static Strength",
+    "Ability: Time Sharing",
+    "Ability: Trunk Strength",
+    "Ability: Visual Color Discrimination",
+    "Ability: Visualization",
+    "Ability: Wrist-Finger Speed",
+    "Ability: Written Comprehension",
+    "Ability: Written Expression",
+    "Activity: Analyzing Data or Information",
+    "Activity: Assisting and Caring for Others",
+    "Activity: Coaching and Developing Others",
+    "Activity: Communicating with People Outside the Organization",
+    "Activity: Communicating with Supervisors, Peers, or Subordinates",
+    "Activity: Controlling Machines and Processes",
+    "Activity: Coordinating the Work and Activities of Others",
+    "Activity: Developing Objectives and Strategies",
+    "Activity: Developing and Building Teams",
+    "Activity: Documenting/Recording Information",
+    "Activity: Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",
+    "Activity: Establishing and Maintaining Interpersonal Relationships",
+    "Activity: Estimating the Quantifiable Characteristics of Products, Events, or Information",
+    "Activity: Evaluating Information to Determine Compliance with Standards",
+    "Activity: Getting Information",
+    "Activity: Guiding, Directing, and Motivating Subordinates",
+    "Activity: Handling and Moving Objects",
+    "Activity: Identifying Objects, Actions, and Events",
+    "Activity: Inspecting Equipment, Structures, or Materials",
+    "Activity: Interpreting the Meaning of Information for Others",
+    "Activity: Judging the Qualities of Objects, Services, or People",
+    "Activity: Making Decisions and Solving Problems",
+    "Activity: Monitoring Processes, Materials, or Surroundings",
+    "Activity: Monitoring and Controlling Resources",
+    "Activity: Operating Vehicles, Mechanized Devices, or Equipment",
+    "Activity: Organizing, Planning, and Prioritizing Work",
+    "Activity: Performing Administrative Activities",
+    "Activity: Performing General Physical Activities",
+    "Activity: Performing for or Working Directly with the Public",
+    "Activity: Processing Information",
+    "Activity: Providing Consultation and Advice to Others",
+    "Activity: Repairing and Maintaining Electronic Equipment",
+    "Activity: Repairing and Maintaining Mechanical Equipment",
+    "Activity: Resolving Conflicts and Negotiating with Others",
+    "Activity: Scheduling Work and Activities",
+    "Activity: Selling or Influencing Others",
+    "Activity: Staffing Organizational Units",
+    "Activity: Thinking Creatively",
+    "Activity: Training and Teaching Others",
+    "Activity: Updating and Using Relevant Knowledge",
+    "Activity: Working with Computers",
+    "Essential: Active Learning",
+    "Essential: Active Listening",
+    "Essential: Critical Thinking",
+    "Essential: Learning Strategies",
+    "Essential: Mathematics",
+    "Essential: Monitoring",
+    "Essential: Reading Comprehension",
+    "Essential: Science",
+    "Essential: Speaking",
+    "Essential: Writing",
+    "Skill: Complex Problem Solving",
+    "Skill: Coordination",
+    "Skill: Equipment Maintenance",
+    "Skill: Equipment Selection",
+    "Skill: Installation",
+    "Skill: Instructing",
+    "Skill: Judgment and Decision Making",
+    "Skill: Management of Financial Resources",
+    "Skill: Management of Material Resources",
+    "Skill: Management of Personnel Resources",
+    "Skill: Negotiation",
+    "Skill: Operation and Control",
+    "Skill: Operations Analysis",
+    "Skill: Operations Monitoring",
+    "Skill: Persuasion",
+    "Skill: Programming",
+    "Skill: Quality Control Analysis",
+    "Skill: Repairing",
+    "Skill: Service Orientation",
+    "Skill: Social Perceptiveness",
+    "Skill: Systems Analysis",
+    "Skill: Systems Evaluation",
+    "Skill: Technology Design",
+    "Skill: Time Management",
+    "Skill: Troubleshooting"
+  ],
+  "scikit_learn": "1.7.2",
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "joblib": "1.6.0"
+  },
+  "preprocessing": {
+    "scaler": "StandardScaler",
+    "pca_solver": "full",
+    "whiten": false,
+    "missing_values": "reject",
+    "kmeans_space": "unwhitened PCA scores"
+  },
+  "feature_diagnostics": {
+    "summary": {
+      "Ability: Arm-Hand Steadiness": {
+        "count": 910.0,
+        "mean": 2.540175824175824,
+        "std": 0.8972020877224743,
+        "min": 1.0,
+        "25%": 1.88,
+        "50%": 2.75,
+        "75%": 3.25,
+        "max": 4.38,
+        "skew": -0.25865570616324673,
+        "missing": 0
+      },
+      "Ability: Auditory Attention": {
+        "count": 910.0,
+        "mean": 2.375384615384615,
+        "std": 0.44313839157365453,
+        "min": 1.12,
+        "25%": 2.0,
+        "50%": 2.25,
+        "75%": 2.75,
+        "max": 4.0,
+        "skew": 0.4747984792866019,
+        "missing": 0
+      },
+      "Ability: Category Flexibility": {
+        "count": 910.0,
+        "mean": 3.141120879120879,
+        "std": 0.3505166024063377,
+        "min": 2.0,
+        "25%": 3.0,
+        "50%": 3.12,
+        "75%": 3.25,
+        "max": 4.0,
+        "skew": 0.28415761435979964,
+        "missing": 0
+      },
+      "Ability: Control Precision": {
+        "count": 910.0,
+        "mean": 2.391593406593407,
+        "std": 0.886924693566308,
+        "min": 1.0,
+        "25%": 1.75,
+        "50%": 2.315,
+        "75%": 3.12,
+        "max": 4.62,
+        "skew": 0.024374043417890033,
+        "missing": 0
+      },
+      "Ability: Deductive Reasoning": {
+        "count": 910.0,
+        "mean": 3.5091318681318686,
+        "std": 0.4647847653282266,
+        "min": 2.0,
+        "25%": 3.12,
+        "50%": 3.62,
+        "75%": 3.88,
+        "max": 4.88,
+        "skew": -0.2101623585054079,
+        "missing": 0
+      },
+      "Ability: Depth Perception": {
+        "count": 910.0,
+        "mean": 2.1236483516483515,
+        "std": 0.6057174304742586,
+        "min": 1.0,
+        "25%": 1.75,
+        "50%": 2.0,
+        "75%": 2.5,
+        "max": 4.12,
+        "skew": 0.3389746803618282,
+        "missing": 0
+      },
+      "Ability: Dynamic Flexibility": {
+        "count": 910.0,
+        "mean": 1.1426263736263735,
+        "std": 0.2740175429148995,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 1.1275,
+        "max": 3.62,
+        "skew": 3.160760934874089,
+        "missing": 0
+      },
+      "Ability: Dynamic Strength": {
+        "count": 910.0,
+        "mean": 1.821956043956044,
+        "std": 0.6146569859579998,
+        "min": 1.0,
+        "25%": 1.25,
+        "50%": 1.88,
+        "75%": 2.12,
+        "max": 4.25,
+        "skew": 0.4025126584628686,
+        "missing": 0
+      },
+      "Ability: Explosive Strength": {
+        "count": 910.0,
+        "mean": 1.4602527472527471,
+        "std": 0.4540770470431314,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.38,
+        "75%": 1.75,
+        "max": 3.62,
+        "skew": 0.9472289255037659,
+        "missing": 0
+      },
+      "Ability: Extent Flexibility": {
+        "count": 910.0,
+        "mean": 2.0022637362637363,
+        "std": 0.8116169309334819,
+        "min": 1.0,
+        "25%": 1.12,
+        "50%": 2.0,
+        "75%": 2.75,
+        "max": 4.5,
+        "skew": 0.22453373000021765,
+        "missing": 0
+      },
+      "Ability: Far Vision": {
+        "count": 910.0,
+        "mean": 2.911032967032967,
+        "std": 0.357484225399148,
+        "min": 1.62,
+        "25%": 2.75,
+        "50%": 2.88,
+        "75%": 3.12,
+        "max": 4.25,
+        "skew": 0.24225534139971092,
+        "missing": 0
+      },
+      "Ability: Finger Dexterity": {
+        "count": 910.0,
+        "mean": 2.5756373626373628,
+        "std": 0.7067739039450786,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 2.75,
+        "75%": 3.09,
+        "max": 4.38,
+        "skew": -0.13717576885020866,
+        "missing": 0
+      },
+      "Ability: Flexibility of Closure": {
+        "count": 910.0,
+        "mean": 2.9201758241758244,
+        "std": 0.3937526040120391,
+        "min": 1.62,
+        "25%": 2.75,
+        "50%": 3.0,
+        "75%": 3.12,
+        "max": 4.25,
+        "skew": -0.17062561056094605,
+        "missing": 0
+      },
+      "Ability: Fluency of Ideas": {
+        "count": 910.0,
+        "mean": 2.901120879120879,
+        "std": 0.5578806910623205,
+        "min": 1.25,
+        "25%": 2.5,
+        "50%": 3.0,
+        "75%": 3.25,
+        "max": 4.25,
+        "skew": -0.07958047605981323,
+        "missing": 0
+      },
+      "Ability: Glare Sensitivity": {
+        "count": 910.0,
+        "mean": 1.4599230769230769,
+        "std": 0.5350297839970215,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.185,
+        "75%": 1.88,
+        "max": 3.62,
+        "skew": 0.8960901724985684,
+        "missing": 0
+      },
+      "Ability: Gross Body Coordination": {
+        "count": 910.0,
+        "mean": 1.7746263736263734,
+        "std": 0.6520879749975842,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 2.0,
+        "75%": 2.12,
+        "max": 4.75,
+        "skew": 0.3489981565537283,
+        "missing": 0
+      },
+      "Ability: Gross Body Equilibrium": {
+        "count": 910.0,
+        "mean": 1.7255604395604396,
+        "std": 0.6403523371589871,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.88,
+        "75%": 2.12,
+        "max": 4.12,
+        "skew": 0.5834446966417269,
+        "missing": 0
+      },
+      "Ability: Hearing Sensitivity": {
+        "count": 910.0,
+        "mean": 2.2284505494505495,
+        "std": 0.46742008403115654,
+        "min": 1.25,
+        "25%": 1.88,
+        "50%": 2.12,
+        "75%": 2.5,
+        "max": 4.38,
+        "skew": 0.9322666571811468,
+        "missing": 0
+      },
+      "Ability: Inductive Reasoning": {
+        "count": 910.0,
+        "mean": 3.4263956043956045,
+        "std": 0.5084000417003322,
+        "min": 2.0,
+        "25%": 3.0,
+        "50%": 3.38,
+        "75%": 3.88,
+        "max": 4.75,
+        "skew": 0.038000857909388425,
+        "missing": 0
+      },
+      "Ability: Information Ordering": {
+        "count": 910.0,
+        "mean": 3.385098901098901,
+        "std": 0.3632770736394115,
+        "min": 2.12,
+        "25%": 3.12,
+        "50%": 3.25,
+        "75%": 3.75,
+        "max": 4.25,
+        "skew": 0.1426213991052098,
+        "missing": 0
+      },
+      "Ability: Manual Dexterity": {
+        "count": 910.0,
+        "mean": 2.459538461538462,
+        "std": 0.8829973245694182,
+        "min": 1.0,
+        "25%": 1.75,
+        "50%": 2.5,
+        "75%": 3.12,
+        "max": 4.12,
+        "skew": -0.17753206165420943,
+        "missing": 0
+      },
+      "Ability: Mathematical Reasoning": {
+        "count": 910.0,
+        "mean": 2.5956703296703303,
+        "std": 0.6088776136496,
+        "min": 1.0,
+        "25%": 2.12,
+        "50%": 2.62,
+        "75%": 3.0,
+        "max": 5.0,
+        "skew": 0.6520891761963787,
+        "missing": 0
+      },
+      "Ability: Memorization": {
+        "count": 910.0,
+        "mean": 2.420835164835165,
+        "std": 0.3621722223943537,
+        "min": 1.5,
+        "25%": 2.12,
+        "50%": 2.38,
+        "75%": 2.75,
+        "max": 4.12,
+        "skew": 0.20525408518235788,
+        "missing": 0
+      },
+      "Ability: Multilimb Coordination": {
+        "count": 910.0,
+        "mean": 2.234659340659341,
+        "std": 0.8998106660618336,
+        "min": 1.0,
+        "25%": 1.2825,
+        "50%": 2.25,
+        "75%": 3.0,
+        "max": 4.38,
+        "skew": -0.0056513216012902484,
+        "missing": 0
+      },
+      "Ability: Near Vision": {
+        "count": 910.0,
+        "mean": 3.6162637362637367,
+        "std": 0.3020969920950714,
+        "min": 2.38,
+        "25%": 3.38,
+        "50%": 3.62,
+        "75%": 3.88,
+        "max": 4.5,
+        "skew": -0.46922464395738506,
+        "missing": 0
+      },
+      "Ability: Night Vision": {
+        "count": 910.0,
+        "mean": 1.3615274725274729,
+        "std": 0.4477762888485622,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 1.75,
+        "max": 3.38,
+        "skew": 1.0457528451976423,
+        "missing": 0
+      },
+      "Ability: Number Facility": {
+        "count": 910.0,
+        "mean": 2.54943956043956,
+        "std": 0.5289529418718437,
+        "min": 1.0,
+        "25%": 2.12,
+        "50%": 2.5,
+        "75%": 2.88,
+        "max": 4.62,
+        "skew": 0.5266142922511063,
+        "missing": 0
+      },
+      "Ability: Oral Comprehension": {
+        "count": 910.0,
+        "mean": 3.734923076923077,
+        "std": 0.43103036760152125,
+        "min": 2.5,
+        "25%": 3.38,
+        "50%": 3.88,
+        "75%": 4.0,
+        "max": 5.0,
+        "skew": -0.5078893244920653,
+        "missing": 0
+      },
+      "Ability: Oral Expression": {
+        "count": 910.0,
+        "mean": 3.7043076923076925,
+        "std": 0.4829034321717434,
+        "min": 2.25,
+        "25%": 3.25,
+        "50%": 3.88,
+        "75%": 4.0,
+        "max": 5.0,
+        "skew": -0.3060882190465599,
+        "missing": 0
+      },
+      "Ability: Originality": {
+        "count": 910.0,
+        "mean": 2.787956043956044,
+        "std": 0.5597854357156303,
+        "min": 1.38,
+        "25%": 2.25,
+        "50%": 2.88,
+        "75%": 3.12,
+        "max": 4.38,
+        "skew": 0.06712878183545835,
+        "missing": 0
+      },
+      "Ability: Perceptual Speed": {
+        "count": 910.0,
+        "mean": 2.8157362637362637,
+        "std": 0.3885173315893654,
+        "min": 1.38,
+        "25%": 2.62,
+        "50%": 2.88,
+        "75%": 3.0,
+        "max": 4.12,
+        "skew": -0.3728333226370646,
+        "missing": 0
+      },
+      "Ability: Peripheral Vision": {
+        "count": 910.0,
+        "mean": 1.4406263736263736,
+        "std": 0.5161371106745163,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.12,
+        "75%": 1.88,
+        "max": 3.88,
+        "skew": 0.9510488353634342,
+        "missing": 0
+      },
+      "Ability: Problem Sensitivity": {
+        "count": 910.0,
+        "mean": 3.606527472527472,
+        "std": 0.42127527435179896,
+        "min": 2.25,
+        "25%": 3.25,
+        "50%": 3.69,
+        "75%": 3.88,
+        "max": 5.0,
+        "skew": -0.11860133418808388,
+        "missing": 0
+      },
+      "Ability: Rate Control": {
+        "count": 910.0,
+        "mean": 1.792758241758242,
+        "std": 0.7423204014792741,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.75,
+        "75%": 2.25,
+        "max": 4.12,
+        "skew": 0.635405112682125,
+        "missing": 0
+      },
+      "Ability: Reaction Time": {
+        "count": 910.0,
+        "mean": 1.95056043956044,
+        "std": 0.8201876775324316,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.88,
+        "75%": 2.5,
+        "max": 4.25,
+        "skew": 0.45564056362253486,
+        "missing": 0
+      },
+      "Ability: Response Orientation": {
+        "count": 910.0,
+        "mean": 1.77978021978022,
+        "std": 0.6936063152973837,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.75,
+        "75%": 2.25,
+        "max": 4.88,
+        "skew": 0.5869673562150474,
+        "missing": 0
+      },
+      "Ability: Selective Attention": {
+        "count": 910.0,
+        "mean": 3.049461538461539,
+        "std": 0.23275939822696112,
+        "min": 2.12,
+        "25%": 3.0,
+        "50%": 3.0,
+        "75%": 3.12,
+        "max": 4.5,
+        "skew": 0.7109204058031412,
+        "missing": 0
+      },
+      "Ability: Sound Localization": {
+        "count": 910.0,
+        "mean": 1.4217692307692307,
+        "std": 0.4850613828649137,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.12,
+        "75%": 1.88,
+        "max": 3.0,
+        "skew": 0.8046645966751323,
+        "missing": 0
+      },
+      "Ability: Spatial Orientation": {
+        "count": 910.0,
+        "mean": 1.599054945054945,
+        "std": 0.6067221416379472,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.5,
+        "75%": 2.0,
+        "max": 4.25,
+        "skew": 0.9735335207069803,
+        "missing": 0
+      },
+      "Ability: Speech Clarity": {
+        "count": 910.0,
+        "mean": 3.428813186813187,
+        "std": 0.4363022416061337,
+        "min": 2.0,
+        "25%": 3.0,
+        "50%": 3.5,
+        "75%": 3.75,
+        "max": 4.88,
+        "skew": 0.05763783311592629,
+        "missing": 0
+      },
+      "Ability: Speech Recognition": {
+        "count": 910.0,
+        "mean": 3.3768901098901103,
+        "std": 0.3764405393419443,
+        "min": 2.25,
+        "25%": 3.0,
+        "50%": 3.38,
+        "75%": 3.75,
+        "max": 4.5,
+        "skew": 0.08735938197983342,
+        "missing": 0
+      },
+      "Ability: Speed of Closure": {
+        "count": 910.0,
+        "mean": 2.498054945054945,
+        "std": 0.38047861881577466,
+        "min": 1.25,
+        "25%": 2.12,
+        "50%": 2.5,
+        "75%": 2.75,
+        "max": 4.25,
+        "skew": 0.1444402161256802,
+        "missing": 0
+      },
+      "Ability: Speed of Limb Movement": {
+        "count": 910.0,
+        "mean": 1.4590109890109892,
+        "std": 0.5102046763410709,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.25,
+        "75%": 1.88,
+        "max": 3.62,
+        "skew": 0.9088626977239836,
+        "missing": 0
+      },
+      "Ability: Stamina": {
+        "count": 910.0,
+        "mean": 1.8628901098901098,
+        "std": 0.7166467101458042,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 2.0,
+        "75%": 2.38,
+        "max": 4.25,
+        "skew": 0.271920207568627,
+        "missing": 0
+      },
+      "Ability: Static Strength": {
+        "count": 910.0,
+        "mean": 2.0245164835164835,
+        "std": 0.8200234355318781,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 2.0,
+        "75%": 2.75,
+        "max": 4.0,
+        "skew": 0.15921681874212623,
+        "missing": 0
+      },
+      "Ability: Time Sharing": {
+        "count": 910.0,
+        "mean": 2.612912087912088,
+        "std": 0.32944895647919237,
+        "min": 1.62,
+        "25%": 2.38,
+        "50%": 2.62,
+        "75%": 2.88,
+        "max": 4.12,
+        "skew": -0.2516376982994115,
+        "missing": 0
+      },
+      "Ability: Trunk Strength": {
+        "count": 910.0,
+        "mean": 2.410461538461539,
+        "std": 0.6021375621347701,
+        "min": 1.0,
+        "25%": 1.88,
+        "50%": 2.38,
+        "75%": 3.0,
+        "max": 4.12,
+        "skew": 0.20701815890513606,
+        "missing": 0
+      },
+      "Ability: Visual Color Discrimination": {
+        "count": 910.0,
+        "mean": 2.5322857142857145,
+        "std": 0.4834923440659545,
+        "min": 1.38,
+        "25%": 2.12,
+        "50%": 2.62,
+        "75%": 2.88,
+        "max": 3.88,
+        "skew": 0.05438801463149564,
+        "missing": 0
+      },
+      "Ability: Visualization": {
+        "count": 910.0,
+        "mean": 2.7579120879120875,
+        "std": 0.5120014363366742,
+        "min": 1.62,
+        "25%": 2.38,
+        "50%": 2.88,
+        "75%": 3.12,
+        "max": 4.25,
+        "skew": 0.09528925985585891,
+        "missing": 0
+      },
+      "Ability: Wrist-Finger Speed": {
+        "count": 910.0,
+        "mean": 1.8808681318681317,
+        "std": 0.43294145034097736,
+        "min": 1.0,
+        "25%": 1.5,
+        "50%": 1.88,
+        "75%": 2.12,
+        "max": 3.38,
+        "skew": 0.2923232970638227,
+        "missing": 0
+      },
+      "Ability: Written Comprehension": {
+        "count": 910.0,
+        "mean": 3.5375934065934067,
+        "std": 0.5903224208621427,
+        "min": 1.88,
+        "25%": 3.0,
+        "50%": 3.75,
+        "75%": 4.0,
+        "max": 5.0,
+        "skew": -0.4960882424885807,
+        "missing": 0
+      },
+      "Ability: Written Expression": {
+        "count": 910.0,
+        "mean": 3.3274945054945055,
+        "std": 0.6553161528192288,
+        "min": 1.62,
+        "25%": 2.88,
+        "50%": 3.38,
+        "75%": 3.88,
+        "max": 5.0,
+        "skew": -0.34931118085719864,
+        "missing": 0
+      },
+      "Activity: Analyzing Data or Information": {
+        "count": 910.0,
+        "mean": 3.4653076923076926,
+        "std": 0.7191260003999399,
+        "min": 1.26,
+        "25%": 2.9125,
+        "50%": 3.48,
+        "75%": 4.0,
+        "max": 4.95,
+        "skew": -0.13737908460518564,
+        "missing": 0
+      },
+      "Activity: Assisting and Caring for Others": {
+        "count": 910.0,
+        "mean": 2.953417582417582,
+        "std": 0.8541252199997922,
+        "min": 1.44,
+        "25%": 2.36,
+        "50%": 2.76,
+        "75%": 3.3575,
+        "max": 4.99,
+        "skew": 0.7898147309631611,
+        "missing": 0
+      },
+      "Activity: Coaching and Developing Others": {
+        "count": 910.0,
+        "mean": 3.096626373626374,
+        "std": 0.5852104103535538,
+        "min": 1.28,
+        "25%": 2.68,
+        "50%": 3.07,
+        "75%": 3.5275,
+        "max": 4.74,
+        "skew": 0.06576729385993425,
+        "missing": 0
+      },
+      "Activity: Communicating with People Outside the Organization": {
+        "count": 910.0,
+        "mean": 3.2593956043956047,
+        "std": 0.7646769758717744,
+        "min": 1.07,
+        "25%": 2.7525,
+        "50%": 3.34,
+        "75%": 3.83,
+        "max": 4.88,
+        "skew": -0.4321775813080255,
+        "missing": 0
+      },
+      "Activity: Communicating with Supervisors, Peers, or Subordinates": {
+        "count": 910.0,
+        "mean": 4.026428571428571,
+        "std": 0.4251611910166447,
+        "min": 2.2,
+        "25%": 3.8024999999999998,
+        "50%": 4.085,
+        "75%": 4.33,
+        "max": 4.91,
+        "skew": -0.9367512895468867,
+        "missing": 0
+      },
+      "Activity: Controlling Machines and Processes": {
+        "count": 910.0,
+        "mean": 2.743681318681319,
+        "std": 0.9667915974707028,
+        "min": 1.03,
+        "25%": 1.89,
+        "50%": 2.67,
+        "75%": 3.5375,
+        "max": 4.92,
+        "skew": 0.20265316623748494,
+        "missing": 0
+      },
+      "Activity: Coordinating the Work and Activities of Others": {
+        "count": 910.0,
+        "mean": 3.1125824175824173,
+        "std": 0.5667734623871482,
+        "min": 1.38,
+        "25%": 2.75,
+        "50%": 3.12,
+        "75%": 3.4975,
+        "max": 4.86,
+        "skew": -0.07423068861134403,
+        "missing": 0
+      },
+      "Activity: Developing Objectives and Strategies": {
+        "count": 910.0,
+        "mean": 3.1273846153846154,
+        "std": 0.5963270189371167,
+        "min": 1.12,
+        "25%": 2.71,
+        "50%": 3.15,
+        "75%": 3.55,
+        "max": 4.57,
+        "skew": -0.1581896580955076,
+        "missing": 0
+      },
+      "Activity: Developing and Building Teams": {
+        "count": 910.0,
+        "mean": 3.0735494505494505,
+        "std": 0.5933648852020963,
+        "min": 1.37,
+        "25%": 2.6825,
+        "50%": 3.09,
+        "75%": 3.48,
+        "max": 4.63,
+        "skew": -0.11364444824951651,
+        "missing": 0
+      },
+      "Activity: Documenting/Recording Information": {
+        "count": 910.0,
+        "mean": 3.675648351648352,
+        "std": 0.6885141025329249,
+        "min": 1.32,
+        "25%": 3.2125,
+        "50%": 3.785,
+        "75%": 4.1775,
+        "max": 5.0,
+        "skew": -0.5547535363855228,
+        "missing": 0
+      },
+      "Activity: Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment": {
+        "count": 910.0,
+        "mean": 2.1224725274725276,
+        "std": 0.7907092086220859,
+        "min": 1.0,
+        "25%": 1.49,
+        "50%": 1.97,
+        "75%": 2.64,
+        "max": 4.88,
+        "skew": 0.800222597257583,
+        "missing": 0
+      },
+      "Activity: Establishing and Maintaining Interpersonal Relationships": {
+        "count": 910.0,
+        "mean": 3.6880769230769226,
+        "std": 0.5457342674470697,
+        "min": 1.81,
+        "25%": 3.31,
+        "50%": 3.71,
+        "75%": 4.0975,
+        "max": 4.87,
+        "skew": -0.2646678303408998,
+        "missing": 0
+      },
+      "Activity: Estimating the Quantifiable Characteristics of Products, Events, or Information": {
+        "count": 910.0,
+        "mean": 3.045153846153846,
+        "std": 0.5467843072140548,
+        "min": 1.25,
+        "25%": 2.6925,
+        "50%": 3.08,
+        "75%": 3.43,
+        "max": 4.62,
+        "skew": -0.31753482012437084,
+        "missing": 0
+      },
+      "Activity: Evaluating Information to Determine Compliance with Standards": {
+        "count": 910.0,
+        "mean": 3.5885164835164836,
+        "std": 0.566808657470438,
+        "min": 1.5,
+        "25%": 3.23,
+        "50%": 3.62,
+        "75%": 4.0,
+        "max": 4.95,
+        "skew": -0.3489538955730393,
+        "missing": 0
+      },
+      "Activity: Getting Information": {
+        "count": 910.0,
+        "mean": 4.233,
+        "std": 0.3790494015888753,
+        "min": 2.66,
+        "25%": 4.04,
+        "50%": 4.29,
+        "75%": 4.49,
+        "max": 4.95,
+        "skew": -0.9515304412341624,
+        "missing": 0
+      },
+      "Activity: Guiding, Directing, and Motivating Subordinates": {
+        "count": 910.0,
+        "mean": 2.9228021978021976,
+        "std": 0.6274492641585248,
+        "min": 1.15,
+        "25%": 2.49,
+        "50%": 2.91,
+        "75%": 3.35,
+        "max": 4.74,
+        "skew": 0.0504473478787184,
+        "missing": 0
+      },
+      "Activity: Handling and Moving Objects": {
+        "count": 910.0,
+        "mean": 2.853252747252747,
+        "std": 0.9771661345034359,
+        "min": 1.05,
+        "25%": 1.9925,
+        "50%": 2.8449999999999998,
+        "75%": 3.7275,
+        "max": 4.92,
+        "skew": -0.07614139605316576,
+        "missing": 0
+      },
+      "Activity: Identifying Objects, Actions, and Events": {
+        "count": 910.0,
+        "mean": 3.858208791208791,
+        "std": 0.42103045617525114,
+        "min": 1.95,
+        "25%": 3.6125,
+        "50%": 3.9,
+        "75%": 4.15,
+        "max": 4.88,
+        "skew": -0.5858045782721691,
+        "missing": 0
+      },
+      "Activity: Inspecting Equipment, Structures, or Materials": {
+        "count": 910.0,
+        "mean": 3.2075604395604396,
+        "std": 0.8914100424494805,
+        "min": 1.1,
+        "25%": 2.53,
+        "50%": 3.36,
+        "75%": 3.94,
+        "max": 4.91,
+        "skew": -0.3659550868594723,
+        "missing": 0
+      },
+      "Activity: Interpreting the Meaning of Information for Others": {
+        "count": 910.0,
+        "mean": 3.364912087912088,
+        "std": 0.6384860246740774,
+        "min": 1.36,
+        "25%": 2.91,
+        "50%": 3.38,
+        "75%": 3.84,
+        "max": 4.87,
+        "skew": -0.1358476750800558,
+        "missing": 0
+      },
+      "Activity: Judging the Qualities of Objects, Services, or People": {
+        "count": 910.0,
+        "mean": 3.3035054945054947,
+        "std": 0.4662984373156794,
+        "min": 1.37,
+        "25%": 3.02,
+        "50%": 3.325,
+        "75%": 3.62,
+        "max": 4.56,
+        "skew": -0.3602879868923325,
+        "missing": 0
+      },
+      "Activity: Making Decisions and Solving Problems": {
+        "count": 910.0,
+        "mean": 4.019736263736264,
+        "std": 0.4867102208270668,
+        "min": 1.99,
+        "25%": 3.73,
+        "50%": 4.09,
+        "75%": 4.37,
+        "max": 4.93,
+        "skew": -0.8376247434846034,
+        "missing": 0
+      },
+      "Activity: Monitoring Processes, Materials, or Surroundings": {
+        "count": 910.0,
+        "mean": 3.6055824175824176,
+        "std": 0.514803348570422,
+        "min": 1.74,
+        "25%": 3.27,
+        "50%": 3.665,
+        "75%": 3.9875000000000003,
+        "max": 4.96,
+        "skew": -0.47728313942444456,
+        "missing": 0
+      },
+      "Activity: Monitoring and Controlling Resources": {
+        "count": 910.0,
+        "mean": 2.6103736263736264,
+        "std": 0.56597771452688,
+        "min": 1.09,
+        "25%": 2.21,
+        "50%": 2.59,
+        "75%": 2.9875000000000003,
+        "max": 4.4,
+        "skew": 0.1535247726556076,
+        "missing": 0
+      },
+      "Activity: Operating Vehicles, Mechanized Devices, or Equipment": {
+        "count": 910.0,
+        "mean": 2.4346703296703294,
+        "std": 1.0309141548200083,
+        "min": 1.0,
+        "25%": 1.5525,
+        "50%": 2.205,
+        "75%": 3.2375000000000003,
+        "max": 4.97,
+        "skew": 0.5327954423338087,
+        "missing": 0
+      },
+      "Activity: Organizing, Planning, and Prioritizing Work": {
+        "count": 910.0,
+        "mean": 3.727912087912088,
+        "std": 0.4667001790973014,
+        "min": 1.65,
+        "25%": 3.47,
+        "50%": 3.78,
+        "75%": 4.06,
+        "max": 4.72,
+        "skew": -0.7577392032241423,
+        "missing": 0
+      },
+      "Activity: Performing Administrative Activities": {
+        "count": 910.0,
+        "mean": 2.8196043956043955,
+        "std": 0.6266070275518437,
+        "min": 1.16,
+        "25%": 2.39,
+        "50%": 2.83,
+        "75%": 3.23,
+        "max": 4.61,
+        "skew": 0.006958132388326336,
+        "missing": 0
+      },
+      "Activity: Performing General Physical Activities": {
+        "count": 910.0,
+        "mean": 2.893725274725275,
+        "std": 0.9415382349513678,
+        "min": 1.02,
+        "25%": 2.0825,
+        "50%": 3.04,
+        "75%": 3.7,
+        "max": 4.9,
+        "skew": -0.1389934410394965,
+        "missing": 0
+      },
+      "Activity: Performing for or Working Directly with the Public": {
+        "count": 910.0,
+        "mean": 2.8927582417582416,
+        "std": 0.9523492906552966,
+        "min": 1.0,
+        "25%": 2.0549999999999997,
+        "50%": 2.9,
+        "75%": 3.6475,
+        "max": 4.9,
+        "skew": 0.03612046646405168,
+        "missing": 0
+      },
+      "Activity: Processing Information": {
+        "count": 910.0,
+        "mean": 3.6627692307692308,
+        "std": 0.5742622583858775,
+        "min": 1.58,
+        "25%": 3.27,
+        "50%": 3.73,
+        "75%": 4.07,
+        "max": 4.87,
+        "skew": -0.4794721479443185,
+        "missing": 0
+      },
+      "Activity: Providing Consultation and Advice to Others": {
+        "count": 910.0,
+        "mean": 2.977010989010989,
+        "std": 0.599006024761764,
+        "min": 1.38,
+        "25%": 2.5324999999999998,
+        "50%": 2.96,
+        "75%": 3.43,
+        "max": 4.76,
+        "skew": 0.09590405791175811,
+        "missing": 0
+      },
+      "Activity: Repairing and Maintaining Electronic Equipment": {
+        "count": 910.0,
+        "mean": 2.147175824175824,
+        "std": 0.7484066256405506,
+        "min": 1.01,
+        "25%": 1.56,
+        "50%": 1.99,
+        "75%": 2.63,
+        "max": 4.8,
+        "skew": 0.8224311170119046,
+        "missing": 0
+      },
+      "Activity: Repairing and Maintaining Mechanical Equipment": {
+        "count": 910.0,
+        "mean": 2.2302967032967036,
+        "std": 0.9389765862800196,
+        "min": 1.0,
+        "25%": 1.43,
+        "50%": 2.05,
+        "75%": 2.88,
+        "max": 4.87,
+        "skew": 0.6304872190218268,
+        "missing": 0
+      },
+      "Activity: Resolving Conflicts and Negotiating with Others": {
+        "count": 910.0,
+        "mean": 3.038010989010989,
+        "std": 0.6129927127509017,
+        "min": 1.19,
+        "25%": 2.58,
+        "50%": 3.0149999999999997,
+        "75%": 3.46,
+        "max": 4.73,
+        "skew": 0.20215155850793806,
+        "missing": 0
+      },
+      "Activity: Scheduling Work and Activities": {
+        "count": 910.0,
+        "mean": 3.2118681318681315,
+        "std": 0.5369973400378509,
+        "min": 1.48,
+        "25%": 2.85,
+        "50%": 3.2649999999999997,
+        "75%": 3.59,
+        "max": 4.58,
+        "skew": -0.3158151998141612,
+        "missing": 0
+      },
+      "Activity: Selling or Influencing Others": {
+        "count": 910.0,
+        "mean": 2.4277032967032968,
+        "std": 0.6591878357034471,
+        "min": 1.02,
+        "25%": 1.96,
+        "50%": 2.33,
+        "75%": 2.7775,
+        "max": 4.88,
+        "skew": 0.8084168742410097,
+        "missing": 0
+      },
+      "Activity: Staffing Organizational Units": {
+        "count": 910.0,
+        "mean": 2.1922747252747254,
+        "std": 0.6135879720712397,
+        "min": 1.0,
+        "25%": 1.76,
+        "50%": 2.11,
+        "75%": 2.56,
+        "max": 4.53,
+        "skew": 0.7230370398009018,
+        "missing": 0
+      },
+      "Activity: Thinking Creatively": {
+        "count": 910.0,
+        "mean": 3.4105384615384615,
+        "std": 0.6526203728848351,
+        "min": 1.51,
+        "25%": 2.97,
+        "50%": 3.41,
+        "75%": 3.87,
+        "max": 4.96,
+        "skew": -0.07835779228791664,
+        "missing": 0
+      },
+      "Activity: Training and Teaching Others": {
+        "count": 910.0,
+        "mean": 3.375736263736264,
+        "std": 0.5952311923873491,
+        "min": 1.32,
+        "25%": 3.0124999999999997,
+        "50%": 3.35,
+        "75%": 3.7375000000000003,
+        "max": 4.95,
+        "skew": -0.041749175099430116,
+        "missing": 0
+      },
+      "Activity: Updating and Using Relevant Knowledge": {
+        "count": 910.0,
+        "mean": 3.8058241758241755,
+        "std": 0.5416622054836667,
+        "min": 1.75,
+        "25%": 3.4425,
+        "50%": 3.885,
+        "75%": 4.21,
+        "max": 4.95,
+        "skew": -0.5983600067506849,
+        "missing": 0
+      },
+      "Activity: Working with Computers": {
+        "count": 910.0,
+        "mean": 3.6446153846153844,
+        "std": 0.9272492739520918,
+        "min": 1.06,
+        "25%": 2.98,
+        "50%": 3.9050000000000002,
+        "75%": 4.39,
+        "max": 5.0,
+        "skew": -0.698265291419071,
+        "missing": 0
+      },
+      "Essential: Active Learning": {
+        "count": 910.0,
+        "mean": 3.121824175824176,
+        "std": 0.5451245776292412,
+        "min": 1.88,
+        "25%": 2.75,
+        "50%": 3.12,
+        "75%": 3.59,
+        "max": 4.5,
+        "skew": -0.12885174873013497,
+        "missing": 0
+      },
+      "Essential: Active Listening": {
+        "count": 910.0,
+        "mean": 3.596,
+        "std": 0.4701120340221608,
+        "min": 2.0,
+        "25%": 3.12,
+        "50%": 3.75,
+        "75%": 4.0,
+        "max": 5.0,
+        "skew": -0.23107806176969609,
+        "missing": 0
+      },
+      "Essential: Critical Thinking": {
+        "count": 910.0,
+        "mean": 3.517912087912088,
+        "std": 0.46836564017979193,
+        "min": 2.25,
+        "25%": 3.12,
+        "50%": 3.62,
+        "75%": 3.88,
+        "max": 4.88,
+        "skew": -0.22166345769394266,
+        "missing": 0
+      },
+      "Essential: Learning Strategies": {
+        "count": 910.0,
+        "mean": 2.7872087912087915,
+        "std": 0.580536444694904,
+        "min": 1.12,
+        "25%": 2.2824999999999998,
+        "50%": 2.75,
+        "75%": 3.12,
+        "max": 4.88,
+        "skew": 0.4199836786745931,
+        "missing": 0
+      },
+      "Essential: Mathematics": {
+        "count": 910.0,
+        "mean": 2.55278021978022,
+        "std": 0.5974267022110772,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 2.5,
+        "75%": 3.0,
+        "max": 5.0,
+        "skew": 0.7110456994374854,
+        "missing": 0
+      },
+      "Essential: Monitoring": {
+        "count": 910.0,
+        "mean": 3.3096043956043957,
+        "std": 0.3942561440629334,
+        "min": 1.88,
+        "25%": 3.0,
+        "50%": 3.25,
+        "75%": 3.62,
+        "max": 4.12,
+        "skew": 0.2682994057656877,
+        "missing": 0
+      },
+      "Essential: Reading Comprehension": {
+        "count": 910.0,
+        "mean": 3.4906263736263736,
+        "std": 0.5637417651207958,
+        "min": 1.88,
+        "25%": 3.0,
+        "50%": 3.62,
+        "75%": 4.0,
+        "max": 5.0,
+        "skew": -0.3163427088054305,
+        "missing": 0
+      },
+      "Essential: Science": {
+        "count": 910.0,
+        "mean": 1.9307472527472525,
+        "std": 0.8956337627840125,
+        "min": 1.0,
+        "25%": 1.12,
+        "50%": 1.75,
+        "75%": 2.5,
+        "max": 4.88,
+        "skew": 0.9715487605296074,
+        "missing": 0
+      },
+      "Essential: Speaking": {
+        "count": 910.0,
+        "mean": 3.5368461538461538,
+        "std": 0.4983780606897037,
+        "min": 2.12,
+        "25%": 3.0,
+        "50%": 3.62,
+        "75%": 4.0,
+        "max": 4.88,
+        "skew": -0.10445084064315481,
+        "missing": 0
+      },
+      "Essential: Writing": {
+        "count": 910.0,
+        "mean": 3.193,
+        "std": 0.646628652211906,
+        "min": 1.75,
+        "25%": 2.75,
+        "50%": 3.12,
+        "75%": 3.75,
+        "max": 5.0,
+        "skew": -0.16887788749128554,
+        "missing": 0
+      },
+      "Skill: Complex Problem Solving": {
+        "count": 910.0,
+        "mean": 3.21,
+        "std": 0.5144268495115217,
+        "min": 1.88,
+        "25%": 2.88,
+        "50%": 3.12,
+        "75%": 3.62,
+        "max": 4.38,
+        "skew": -0.17031445164327086,
+        "missing": 0
+      },
+      "Skill: Coordination": {
+        "count": 910.0,
+        "mean": 3.121868131868132,
+        "std": 0.3963985617725979,
+        "min": 1.88,
+        "25%": 2.88,
+        "50%": 3.0,
+        "75%": 3.25,
+        "max": 4.25,
+        "skew": 0.4225910743185454,
+        "missing": 0
+      },
+      "Skill: Equipment Maintenance": {
+        "count": 910.0,
+        "mean": 1.6975494505494506,
+        "std": 0.8264729061189198,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.38,
+        "75%": 2.25,
+        "max": 4.88,
+        "skew": 0.9305708873513717,
+        "missing": 0
+      },
+      "Skill: Equipment Selection": {
+        "count": 910.0,
+        "mean": 1.699747252747253,
+        "std": 0.6733916926218456,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.62,
+        "75%": 2.25,
+        "max": 3.75,
+        "skew": 0.564941063212944,
+        "missing": 0
+      },
+      "Skill: Installation": {
+        "count": 910.0,
+        "mean": 1.2433296703296701,
+        "std": 0.5256932256987393,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.0,
+        "75%": 1.12,
+        "max": 4.75,
+        "skew": 2.670429284774391,
+        "missing": 0
+      },
+      "Skill: Instructing": {
+        "count": 910.0,
+        "mean": 2.829076923076923,
+        "std": 0.588536086021391,
+        "min": 1.0,
+        "25%": 2.38,
+        "50%": 2.88,
+        "75%": 3.12,
+        "max": 4.75,
+        "skew": 0.42932551836077854,
+        "missing": 0
+      },
+      "Skill: Judgment and Decision Making": {
+        "count": 910.0,
+        "mean": 3.2565164835164837,
+        "std": 0.464313796594709,
+        "min": 2.0,
+        "25%": 3.0,
+        "50%": 3.12,
+        "75%": 3.62,
+        "max": 4.75,
+        "skew": 0.09199949147736647,
+        "missing": 0
+      },
+      "Skill: Management of Financial Resources": {
+        "count": 910.0,
+        "mean": 1.882813186813187,
+        "std": 0.49980942269212497,
+        "min": 1.0,
+        "25%": 1.62,
+        "50%": 1.75,
+        "75%": 2.0,
+        "max": 4.25,
+        "skew": 1.0772191000517248,
+        "missing": 0
+      },
+      "Skill: Management of Material Resources": {
+        "count": 910.0,
+        "mean": 1.9637032967032966,
+        "std": 0.4431865558785059,
+        "min": 1.0,
+        "25%": 1.75,
+        "50%": 1.88,
+        "75%": 2.12,
+        "max": 4.0,
+        "skew": 0.7236430584641375,
+        "missing": 0
+      },
+      "Skill: Management of Personnel Resources": {
+        "count": 910.0,
+        "mean": 2.5818461538461537,
+        "std": 0.5125841029079499,
+        "min": 1.0,
+        "25%": 2.12,
+        "50%": 2.62,
+        "75%": 2.88,
+        "max": 4.25,
+        "skew": 0.6088286147324662,
+        "missing": 0
+      },
+      "Skill: Negotiation": {
+        "count": 910.0,
+        "mean": 2.5991978021978026,
+        "std": 0.51287334668721,
+        "min": 1.5,
+        "25%": 2.12,
+        "50%": 2.62,
+        "75%": 3.0,
+        "max": 4.62,
+        "skew": 0.39380670149698316,
+        "missing": 0
+      },
+      "Skill: Operation and Control": {
+        "count": 910.0,
+        "mean": 2.1817032967032968,
+        "std": 0.8740557437734982,
+        "min": 1.0,
+        "25%": 1.38,
+        "50%": 2.12,
+        "75%": 2.88,
+        "max": 4.88,
+        "skew": 0.2793718568071891,
+        "missing": 0
+      },
+      "Skill: Operations Analysis": {
+        "count": 910.0,
+        "mean": 2.0011098901098903,
+        "std": 0.6334604519040636,
+        "min": 1.0,
+        "25%": 1.5,
+        "50%": 1.88,
+        "75%": 2.5,
+        "max": 4.12,
+        "skew": 0.5930125964925731,
+        "missing": 0
+      },
+      "Skill: Operations Monitoring": {
+        "count": 910.0,
+        "mean": 2.5348791208791206,
+        "std": 0.7403131207302075,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 2.5,
+        "75%": 3.12,
+        "max": 4.62,
+        "skew": 0.21832979149030624,
+        "missing": 0
+      },
+      "Skill: Persuasion": {
+        "count": 910.0,
+        "mean": 2.7364725274725274,
+        "std": 0.5100857116581774,
+        "min": 1.62,
+        "25%": 2.38,
+        "50%": 2.75,
+        "75%": 3.0,
+        "max": 4.25,
+        "skew": 0.1502534865179945,
+        "missing": 0
+      },
+      "Skill: Programming": {
+        "count": 910.0,
+        "mean": 1.6022307692307691,
+        "std": 0.5297569564768368,
+        "min": 1.0,
+        "25%": 1.25,
+        "50%": 1.5,
+        "75%": 1.75,
+        "max": 4.75,
+        "skew": 1.8099135862372104,
+        "missing": 0
+      },
+      "Skill: Quality Control Analysis": {
+        "count": 910.0,
+        "mean": 2.3941208791208792,
+        "std": 0.6614015244700329,
+        "min": 1.0,
+        "25%": 2.0,
+        "50%": 2.38,
+        "75%": 3.0,
+        "max": 4.12,
+        "skew": -0.09401457458973965,
+        "missing": 0
+      },
+      "Skill: Repairing": {
+        "count": 910.0,
+        "mean": 1.6669999999999998,
+        "std": 0.8360847712848725,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 1.25,
+        "75%": 2.12,
+        "max": 4.88,
+        "skew": 1.11857405786073,
+        "missing": 0
+      },
+      "Skill: Service Orientation": {
+        "count": 910.0,
+        "mean": 2.938791208791209,
+        "std": 0.5346784505356318,
+        "min": 1.5,
+        "25%": 2.62,
+        "50%": 3.0,
+        "75%": 3.25,
+        "max": 4.25,
+        "skew": 0.11728620536233578,
+        "missing": 0
+      },
+      "Skill: Social Perceptiveness": {
+        "count": 910.0,
+        "mean": 3.163791208791209,
+        "std": 0.4794411629652922,
+        "min": 2.0,
+        "25%": 2.88,
+        "50%": 3.0,
+        "75%": 3.5,
+        "max": 5.0,
+        "skew": 0.5881753041673808,
+        "missing": 0
+      },
+      "Skill: Systems Analysis": {
+        "count": 910.0,
+        "mean": 2.706989010989011,
+        "std": 0.5722246840079688,
+        "min": 1.12,
+        "25%": 2.12,
+        "50%": 2.75,
+        "75%": 3.12,
+        "max": 4.62,
+        "skew": 0.0677003175301185,
+        "missing": 0
+      },
+      "Skill: Systems Evaluation": {
+        "count": 910.0,
+        "mean": 2.6552857142857142,
+        "std": 0.5733241956773228,
+        "min": 1.12,
+        "25%": 2.12,
+        "50%": 2.75,
+        "75%": 3.12,
+        "max": 4.25,
+        "skew": 0.1617418749173864,
+        "missing": 0
+      },
+      "Skill: Technology Design": {
+        "count": 910.0,
+        "mean": 1.7066703296703296,
+        "std": 0.4072748942578471,
+        "min": 1.0,
+        "25%": 1.5,
+        "50%": 1.75,
+        "75%": 1.88,
+        "max": 3.62,
+        "skew": 1.2096508584579786,
+        "missing": 0
+      },
+      "Skill: Time Management": {
+        "count": 910.0,
+        "mean": 3.094450549450549,
+        "std": 0.33338130888205025,
+        "min": 2.0,
+        "25%": 2.88,
+        "50%": 3.0,
+        "75%": 3.25,
+        "max": 4.0,
+        "skew": 0.4832671989814076,
+        "missing": 0
+      },
+      "Skill: Troubleshooting": {
+        "count": 910.0,
+        "mean": 2.0272637362637362,
+        "std": 0.7620547802634917,
+        "min": 1.0,
+        "25%": 1.5,
+        "50%": 2.0,
+        "75%": 2.5,
+        "max": 4.5,
+        "skew": 0.4911228052100621,
+        "missing": 0
+      }
+    },
+    "absolute_correlation_at_least_0_8": 220,
+    "total_feature_pairs": 8128,
+    "strongest_correlations": [
+      {
+        "left": "Skill: Equipment Maintenance",
+        "right": "Skill: Repairing",
+        "pearson_r": 0.9758729772944402
+      },
+      {
+        "left": "Ability: Gross Body Coordination",
+        "right": "Ability: Stamina",
+        "pearson_r": 0.9621066502014433
+      },
+      {
+        "left": "Ability: Arm-Hand Steadiness",
+        "right": "Ability: Manual Dexterity",
+        "pearson_r": 0.961882241740536
+      },
+      {
+        "left": "Ability: Mathematical Reasoning",
+        "right": "Essential: Mathematics",
+        "pearson_r": 0.9558807855023403
+      },
+      {
+        "left": "Ability: Written Comprehension",
+        "right": "Essential: Reading Comprehension",
+        "pearson_r": 0.9550038164695624
+      },
+      {
+        "left": "Skill: Systems Analysis",
+        "right": "Skill: Systems Evaluation",
+        "pearson_r": 0.9549669144438666
+      },
+      {
+        "left": "Ability: Written Expression",
+        "right": "Essential: Writing",
+        "pearson_r": 0.9534921073670186
+      },
+      {
+        "left": "Ability: Night Vision",
+        "right": "Ability: Peripheral Vision",
+        "pearson_r": 0.9493120287662531
+      },
+      {
+        "left": "Ability: Rate Control",
+        "right": "Ability: Reaction Time",
+        "pearson_r": 0.9488743883801168
+      },
+      {
+        "left": "Ability: Mathematical Reasoning",
+        "right": "Ability: Number Facility",
+        "pearson_r": 0.9452644111116815
+      },
+      {
+        "left": "Ability: Gross Body Coordination",
+        "right": "Ability: Gross Body Equilibrium",
+        "pearson_r": 0.9426964790177516
+      },
+      {
+        "left": "Ability: Deductive Reasoning",
+        "right": "Ability: Inductive Reasoning",
+        "pearson_r": 0.9414002500489413
+      },
+      {
+        "left": "Ability: Fluency of Ideas",
+        "right": "Ability: Originality",
+        "pearson_r": 0.937299488949807
+      },
+      {
+        "left": "Ability: Extent Flexibility",
+        "right": "Ability: Static Strength",
+        "pearson_r": 0.9322007336050814
+      },
+      {
+        "left": "Ability: Reaction Time",
+        "right": "Ability: Response Orientation",
+        "pearson_r": 0.9319301386348949
+      }
+    ]
+  },
+  "pca": {
+    "selected_components": 24,
+    "variance_target": 0.85,
+    "explained_variance_ratios": [
+      0.3931709043174495,
+      0.16305281771492533,
+      0.07332444986485744,
+      0.037185312007008996,
+      0.028770147239358255,
+      0.02270132214582662,
+      0.019855725734085013,
+      0.018472127177649986,
+      0.01534898348806145,
+      0.012507331567732148,
+      0.010662138277717125,
+      0.009709596790001135,
+      0.00893575465683263,
+      0.00824841106046815,
+      0.007300348316908823,
+      0.006431962791250955,
+      0.00601108263777489,
+      0.005430081823355901,
+      0.005263922829334429,
+      0.00503212721725516,
+      0.004610695799854107,
+      0.004433260928283485,
+      0.004031436420869719,
+      0.0038853017267446053,
+      0.003728623135508077,
+      0.0034654881451452206,
+      0.003379679349218469,
+      0.0033194957835532436,
+      0.003184475105937553,
+      0.0031103865696200175,
+      0.0029296376307667536,
+      0.0028738389750915545,
+      0.0027287337795623757,
+      0.002670874565049876,
+      0.002596753986581709,
+      0.0025440576329750805,
+      0.0024577950925348756,
+      0.0023649578635705666,
+      0.002309641359155613,
+      0.0022944103452651153,
+      0.0022647017767114287,
+      0.002208563213776362,
+      0.0020106563100775843,
+      0.0019697018125893573,
+      0.0019467238488298315,
+      0.0018862208654989877,
+      0.0018485178607080726,
+      0.0018255325065002779,
+      0.0017550380095395942,
+      0.0017415806890121654,
+      0.0017103006214547842,
+      0.0016655335394507814,
+      0.0016242068754214844,
+      0.0015975333309540944,
+      0.0015561562153580417,
+      0.0015302563820615634,
+      0.0014986124603982682,
+      0.001467336211559944,
+      0.0014277181966892314,
+      0.001391929175936402,
+      0.0013868459751414266,
+      0.0013573607745691536,
+      0.0013367124435112098,
+      0.0013224358126712288,
+      0.0012687014470096861,
+      0.0012303627225974411,
+      0.0012215274544823687,
+      0.0011778579902149955,
+      0.0011659796259025801,
+      0.001130194081792064,
+      0.001091292454786332,
+      0.0010732659126522189,
+      0.0010341492730266482,
+      0.0010062090271712296,
+      0.0009943310003618774,
+      0.0009657002520983554,
+      0.0009384110733951453,
+      0.0009069823353948062,
+      0.0008812668759937067,
+      0.000860045815034852,
+      0.0008340363734064506,
+      0.0008049383594105518,
+      0.0007945283786777123,
+      0.0007613152888615346,
+      0.0007528181714709542,
+      0.0007388237967282685,
+      0.0007364151745147218,
+      0.0007159294762335494,
+      0.000694843839981158,
+      0.0006796077387779483,
+      0.0006588212436007263,
+      0.0006514733822083191,
+      0.0006388254151293822,
+      0.0006321151160585545,
+      0.0006169469457111597,
+      0.0005836778953706715,
+      0.0005763087097223849,
+      0.0005448456861526731,
+      0.0005269779208298293,
+      0.000505806050765017,
+      0.0004972757116382021,
+      0.0004697899924596776,
+      0.0004593508151002779,
+      0.0004416227212053789,
+      0.0004340815633412406,
+      0.00041548169803949094,
+      0.0004018369016820286,
+      0.00039842962144035995,
+      0.00038248364118185135,
+      0.0003683047128293707,
+      0.00036060311763795675,
+      0.00035283907594442233,
+      0.00034494203680076875,
+      0.0003215135895541701,
+      0.00031264918148147164,
+      0.0002981128891861932,
+      0.0002885422454287944,
+      0.00027715577727313915,
+      0.0002665233203887418,
+      0.00025870311882899346,
+      0.00023538337525151167,
+      0.00023421255256226623,
+      0.0002281004376142142,
+      0.00021548990269133409,
+      0.0002023607365364798,
+      0.00018813651958751908,
+      0.00016328115983833667,
+      0.0001231945173867857
+    ],
+    "sweep": [
+      {
+        "components": 4,
+        "cumulative_variance": 0.6667334839042413
+      },
+      {
+        "components": 8,
+        "cumulative_variance": 0.7565328062011611
+      },
+      {
+        "components": 12,
+        "cumulative_variance": 0.804760856324673
+      },
+      {
+        "components": 16,
+        "cumulative_variance": 0.8356773331501335
+      },
+      {
+        "components": 24,
+        "cumulative_variance": 0.8743752425336058
+      },
+      {
+        "components": 32,
+        "cumulative_variance": 0.9003668672284466
+      },
+      {
+        "components": 48,
+        "cumulative_variance": 0.9362947100478337
+      },
+      {
+        "components": 64,
+        "cumulative_variance": 0.9606642667615632
+      },
+      {
+        "components": 96,
+        "cumulative_variance": 0.9889056606996189
+      },
+      {
+        "components": 128,
+        "cumulative_variance": 0.9999999999999999
+      }
+    ]
+  },
+  "kmeans": {
+    "selected_clusters": 4,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_init": 20,
+    "algorithm": "lloyd",
+    "min_cluster_share": 0.03,
+    "min_mean_ari": 0.7,
+    "selection": "Highest silhouette among candidates meeting size and stability minima",
+    "sweep": [
+      {
+        "clusters": 4,
+        "silhouette": 0.18354499320445716,
+        "inertia": 52279.007223173925,
+        "sizes": [
+          143,
+          308,
+          227,
+          232
+        ],
+        "mean_pairwise_ari": 0.9701595056808034,
+        "min_pairwise_ari": 0.9402333792110205,
+        "mean_strongest_attribute_contrast": 1.0867737812921292,
+        "min_cluster_share_across_seeds": 0.15494505494505495,
+        "eligible_for_selection": true
+      },
+      {
+        "clusters": 6,
+        "silhouette": 0.1633826754458315,
+        "inertia": 45230.730464497676,
+        "sizes": [
+          196,
+          169,
+          135,
+          108,
+          125,
+          177
+        ],
+        "mean_pairwise_ari": 0.9428763434896803,
+        "min_pairwise_ari": 0.9066591544205768,
+        "mean_strongest_attribute_contrast": 1.2292226373399102,
+        "min_cluster_share_across_seeds": 0.11868131868131868,
+        "eligible_for_selection": true
+      },
+      {
+        "clusters": 8,
+        "silhouette": 0.15003664938634106,
+        "inertia": 41311.72609624603,
+        "sizes": [
+          149,
+          156,
+          120,
+          81,
+          115,
+          109,
+          103,
+          77
+        ],
+        "mean_pairwise_ari": 0.9077350640563822,
+        "min_pairwise_ari": 0.8862268583976817,
+        "mean_strongest_attribute_contrast": 1.332604679834746,
+        "min_cluster_share_across_seeds": 0.08021978021978023,
+        "eligible_for_selection": true
+      },
+      {
+        "clusters": 10,
+        "silhouette": 0.13894541107400926,
+        "inertia": 38591.67846076774,
+        "sizes": [
+          82,
+          73,
+          138,
+          106,
+          89,
+          77,
+          63,
+          105,
+          74,
+          103
+        ],
+        "mean_pairwise_ari": 0.8804331376474476,
+        "min_pairwise_ari": 0.8342842132825268,
+        "mean_strongest_attribute_contrast": 1.3917327417336562,
+        "min_cluster_share_across_seeds": 0.06923076923076923,
+        "eligible_for_selection": true
+      },
+      {
+        "clusters": 12,
+        "silhouette": 0.140669309035157,
+        "inertia": 36487.57369428309,
+        "sizes": [
+          62,
+          95,
+          138,
+          73,
+          71,
+          66,
+          64,
+          56,
+          59,
+          92,
+          73,
+          61
+        ],
+        "mean_pairwise_ari": 0.8295296283116794,
+        "min_pairwise_ari": 0.6861100842622957,
+        "mean_strongest_attribute_contrast": 1.5271273155880183,
+        "min_cluster_share_across_seeds": 0.05274725274725275,
+        "eligible_for_selection": true
+      },
+      {
+        "clusters": 16,
+        "silhouette": 0.13315669595436389,
+        "inertia": 33682.70681446237,
+        "sizes": [
+          59,
+          67,
+          40,
+          56,
+          39,
+          54,
+          46,
+          72,
+          37,
+          107,
+          56,
+          63,
+          77,
+          48,
+          47,
+          42
+        ],
+        "mean_pairwise_ari": 0.6535147241021658,
+        "min_pairwise_ari": 0.6003666956657129,
+        "mean_strongest_attribute_contrast": 1.6483769200566138,
+        "min_cluster_share_across_seeds": 0.02857142857142857,
+        "eligible_for_selection": false
+      }
+    ],
+    "selected": {
+      "clusters": 4,
+      "silhouette": 0.18354499320445716,
+      "inertia": 52279.007223173925,
+      "sizes": [
+        143,
+        308,
+        227,
+        232
+      ],
+      "mean_pairwise_ari": 0.9701595056808034,
+      "min_pairwise_ari": 0.9402333792110205,
+      "mean_strongest_attribute_contrast": 1.0867737812921292,
+      "min_cluster_share_across_seeds": 0.15494505494505495,
+      "eligible_for_selection": true
+    }
+  },
+  "cluster_profiles": [
+    {
+      "cluster": 0,
+      "size": 143,
+      "distinguishing_attributes": [
+        {
+          "feature": "Activity: Making Decisions and Solving Problems",
+          "mean_rating": 3.3877622377622383,
+          "mean_standardized_difference": -1.299174588573907
+        },
+        {
+          "feature": "Skill: Complex Problem Solving",
+          "mean_rating": 2.5589510489510485,
+          "mean_standardized_difference": -1.2662771509013138
+        },
+        {
+          "feature": "Ability: Deductive Reasoning",
+          "mean_rating": 2.928181818181818,
+          "mean_standardized_difference": -1.2506208463707327
+        },
+        {
+          "feature": "Essential: Critical Thinking",
+          "mean_rating": 2.9346153846153844,
+          "mean_standardized_difference": -1.246072321084954
+        },
+        {
+          "feature": "Ability: Problem Sensitivity",
+          "mean_rating": 3.0854545454545454,
+          "mean_standardized_difference": -1.237574333936821
+        },
+        {
+          "feature": "Ability: Flexibility of Closure",
+          "mean_rating": 2.4470629370629373,
+          "mean_standardized_difference": -1.2022093285682518
+        }
+      ],
+      "representatives": [
+        {
+          "code": "39-3091.00",
+          "title": "Amusement and Recreation Attendants"
+        },
+        {
+          "code": "43-9051.00",
+          "title": "Mail Clerks and Mail Machine Operators, Except Postal Service"
+        },
+        {
+          "code": "35-3041.00",
+          "title": "Food Servers, Nonrestaurant"
+        },
+        {
+          "code": "35-2015.00",
+          "title": "Cooks, Short Order"
+        }
+      ]
+    },
+    {
+      "cluster": 1,
+      "size": 308,
+      "distinguishing_attributes": [
+        {
+          "feature": "Ability: Multilimb Coordination",
+          "mean_rating": 1.2502597402597404,
+          "mean_standardized_difference": -1.09460908015194
+        },
+        {
+          "feature": "Ability: Arm-Hand Steadiness",
+          "mean_rating": 1.5764610389610387,
+          "mean_standardized_difference": -1.0747241327682382
+        },
+        {
+          "feature": "Ability: Manual Dexterity",
+          "mean_rating": 1.511396103896104,
+          "mean_standardized_difference": -1.0743676320857873
+        },
+        {
+          "feature": "Ability: Static Strength",
+          "mean_rating": 1.15987012987013,
+          "mean_standardized_difference": -1.0549964653242048
+        },
+        {
+          "feature": "Activity: Handling and Moving Objects",
+          "mean_rating": 1.824123376623377,
+          "mean_standardized_difference": -1.0537566299438688
+        },
+        {
+          "feature": "Activity: Performing General Physical Activities",
+          "mean_rating": 1.908051948051948,
+          "mean_standardized_difference": -1.047451198028557
+        }
+      ],
+      "representatives": [
+        {
+          "code": "13-1081.02",
+          "title": "Logistics Analysts"
+        },
+        {
+          "code": "19-2041.01",
+          "title": "Climate Change Policy Analysts"
+        },
+        {
+          "code": "13-1199.05",
+          "title": "Sustainability Specialists"
+        },
+        {
+          "code": "19-3092.00",
+          "title": "Geographers"
+        }
+      ]
+    },
+    {
+      "cluster": 2,
+      "size": 227,
+      "distinguishing_attributes": [
+        {
+          "feature": "Ability: Problem Sensitivity",
+          "mean_rating": 3.886123348017621,
+          "mean_standardized_difference": 0.664054226200043
+        },
+        {
+          "feature": "Ability: Time Sharing",
+          "mean_rating": 2.8280616740088105,
+          "mean_standardized_difference": 0.6534180589735432
+        },
+        {
+          "feature": "Activity: Documenting/Recording Information",
+          "mean_rating": 4.121321585903084,
+          "mean_standardized_difference": 0.6476531272534494
+        },
+        {
+          "feature": "Ability: Flexibility of Closure",
+          "mean_rating": 3.1661674008810574,
+          "mean_standardized_difference": 0.6250799255731964
+        },
+        {
+          "feature": "Essential: Monitoring",
+          "mean_rating": 3.554757709251102,
+          "mean_standardized_difference": 0.622154221516375
+        },
+        {
+          "feature": "Ability: Speed of Closure",
+          "mean_rating": 2.7337004405286343,
+          "mean_standardized_difference": 0.6196802295038908
+        }
+      ],
+      "representatives": [
+        {
+          "code": "19-5012.00",
+          "title": "Occupational Health and Safety Technicians"
+        },
+        {
+          "code": "19-1031.00",
+          "title": "Conservation Scientists"
+        },
+        {
+          "code": "33-2021.00",
+          "title": "Fire Inspectors and Investigators"
+        },
+        {
+          "code": "33-9099.02",
+          "title": "Retail Loss Prevention Specialists"
+        }
+      ]
+    },
+    {
+      "cluster": 3,
+      "size": 232,
+      "distinguishing_attributes": [
+        {
+          "feature": "Skill: Equipment Maintenance",
+          "mean_rating": 2.7624999999999997,
+          "mean_standardized_difference": 1.2892572302426264
+        },
+        {
+          "feature": "Skill: Repairing",
+          "mean_rating": 2.7263362068965518,
+          "mean_standardized_difference": 1.2677168348399048
+        },
+        {
+          "feature": "Activity: Repairing and Maintaining Mechanical Equipment",
+          "mean_rating": 3.3964655172413796,
+          "mean_standardized_difference": 1.2426402443529512
+        },
+        {
+          "feature": "Ability: Reaction Time",
+          "mean_rating": 2.967801724137931,
+          "mean_standardized_difference": 1.2409363092311239
+        },
+        {
+          "feature": "Ability: Rate Control",
+          "mean_rating": 2.6996120689655174,
+          "mean_standardized_difference": 1.22231924081889
+        },
+        {
+          "feature": "Skill: Operation and Control",
+          "mean_rating": 3.2022413793103452,
+          "mean_standardized_difference": 1.168231302933809
+        }
+      ],
+      "representatives": [
+        {
+          "code": "51-5113.00",
+          "title": "Print Binding and Finishing Workers"
+        },
+        {
+          "code": "51-2011.00",
+          "title": "Aircraft Structure, Surfaces, Rigging, and Systems Assemblers"
+        },
+        {
+          "code": "45-2093.00",
+          "title": "Farmworkers, Farm, Ranch, and Aquacultural Animals"
+        },
+        {
+          "code": "49-3021.00",
+          "title": "Automotive Body and Related Repairers"
+        }
+      ]
+    }
+  ]
+}

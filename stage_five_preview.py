@@ -13,6 +13,7 @@ from components.career_discovery import mount
 from components.career_discovery.payload import career_payload
 from discovery import _decision_engine
 from evaluate_career_repair import fixtures
+from stage_five import exploration_payload
 
 PROFILES = {"A": "Athlete A", "D": "Sparse profile"}
 INITIAL_LIMIT = 3
@@ -111,6 +112,7 @@ def main():
             career_payload(group, row, careers.loc[row[0]], profile, feedback)
             for group, row in visible
         ],
+        "relatedCareers": exploration_payload(careers, current["visible"], feedback),
     }, key=COMPONENT_KEY, on_action=receive_action)
 
 

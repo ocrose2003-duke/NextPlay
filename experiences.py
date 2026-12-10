@@ -10,6 +10,7 @@ from agent import assess_experience, suggest_resume_experiences
 from athletic_library import CATEGORY_LABELS, CATEGORIES, LIBRARY, athletic_records, available_answers, evidence_turns, guided_branches
 from learning_profile import learning_evidence
 from journey_ui import footer_columns
+from workspace_state import finish_guided_workspace_experience, preserve_workspace_turns
 
 MAX_RESUME_CONTEXT = 12_000
 NONE = "None of these apply"
@@ -305,6 +306,9 @@ def _render_experiences():
         profile.pop("followup", None)
         if step:
             profile["step"] -= 1
+        elif state.pop("workspace_guided_experience", False):
+            state.workspace_view = "experiences"
+            state.onboarding_stage = "workspace"
         else:
             state.onboarding_stage = "starting_point"
         st.rerun()
@@ -339,18 +343,34 @@ def _show_enjoyment(state, profile, records):
         profile.pop("show_enjoyment", None)
         st.rerun()
     skipped = skip.button("Skip", key="enjoyment_skip", type="tertiary", width="stretch")
-    if forward.button("Continue", key="enjoyment_continue", type="primary", width="stretch") or skipped:
+    from_workspace = state.get("workspace_guided_experience")
+    label = "Save athletic experience" if from_workspace else "Continue"
+    if forward.button(label, key="enjoyment_continue", type="primary", width="stretch") or skipped:
         if skipped:
             profile["enjoyment"] = []
         education = dict(state.get("education_profile", {}))
+        previous = state.get("experience_profile", {})
+        transcript = evidence_turns(records)
+        supplemental = profile.get("supplemental_turns", []) + learning_evidence(education)
+        if from_workspace:
+            guided_sources = {"athletic_behavior_label", "athletic_followup_option", "athletic_followup_text"}
+            earlier = [turn for turn in previous.get("conversation", []) if turn.get("source") not in guided_sources]
+            supplemental = list({(turn.get("role"), turn.get("source"), turn["content"]): turn
+                                 for turn in earlier + supplemental}.values())
+        transcript += supplemental
         state.experience_profile = {
             "athlete_background": dict(state.get("athlete_background", {})),
             "athletic_records": records,
             "athletic_enjoyment_preferences": list(profile.get("enjoyment", [])),
             "additional_categories": list(state.experience_categories),
             "education": education,
-            "conversation": evidence_turns(records) + profile.get("supplemental_turns", []) + learning_evidence(education),
+            "conversation": preserve_workspace_turns(previous, transcript),
         }
+        if previous.get("workspace_removed_turns"):
+            state.experience_profile["workspace_removed_turns"] = previous["workspace_removed_turns"]
         state.athletic_enjoyment_completed = True
-        state.onboarding_stage = "drivers"
+        if from_workspace:
+            finish_guided_workspace_experience(state, previous, state.experience_profile)
+        else:
+            state.onboarding_stage = "drivers"
         st.rerun()

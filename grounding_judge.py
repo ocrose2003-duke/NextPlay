@@ -1,16 +1,15 @@
-
 from pathlib import Path
 import json
 import pandas as pd
 from openai import OpenAI
 from dotenv import load_dotenv
 
-load_dotenv()
-client = OpenAI()
+GROUNDING_MODEL = "gpt-4o-mini"
 
-def evaluate_skill(experience, skill):
+
+def evaluate_skill(experience, skill, *, client):
     response = client.chat.completions.create(
-        model="gpt-4o-mini",
+        model=GROUNDING_MODEL,
         messages=[
             {"role": "system", "content": """You are evaluating whether a professional skill is supported by a user's described experience.
 
@@ -39,20 +38,28 @@ Return a JSON object with:
     )
     return json.loads(response.choices[0].message.content)
 
-output_file = "benchmark_grounding_scored.csv"
-input_file = output_file if Path(output_file).exists() else "benchmark_grounding_review.csv"
-review = pd.read_csv(input_file)
+def main():
+    """Run the original archive-writing workflow."""
+    load_dotenv()
+    client = OpenAI()
+    output_file = "benchmark_grounding_scored.csv"
+    input_file = output_file if Path(output_file).exists() else "benchmark_grounding_review.csv"
+    review = pd.read_csv(input_file)
 
-for index, row in review.iterrows():
-    if pd.notna(row["grounding_score"]):
-        continue
+    for index, row in review.iterrows():
+        if pd.notna(row["grounding_score"]):
+            continue
 
-    result = evaluate_skill(row["experience"], row["extracted_skill"])
+        result = evaluate_skill(row["experience"], row["extracted_skill"], client=client)
 
-    review.at[index, "grounding_score"] = result["score"]
-    review.at[index, "judge_reason"] = result["reason"]
-    review.at[index, "judge_evidence"] = result["evidence"]
-    review.to_csv(output_file, index=False)
+        review.at[index, "grounding_score"] = result["score"]
+        review.at[index, "judge_reason"] = result["reason"]
+        review.at[index, "judge_evidence"] = result["evidence"]
+        review.to_csv(output_file, index=False)
 
-review.to_csv("benchmark_grounding_scored.csv", index=False)
-print("Saved evaluated results to benchmark_grounding_scored.csv")
+    review.to_csv("benchmark_grounding_scored.csv", index=False)
+    print("Saved evaluated results to benchmark_grounding_scored.csv")
+
+
+if __name__ == "__main__":
+    main()

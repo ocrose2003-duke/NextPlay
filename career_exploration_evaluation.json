@@ -1,0 +1,1537 @@
+{
+  "method": "Cosine in the fitted PCA and standardized rating spaces with identical product filters.",
+  "eligible_occupations": 761,
+  "features": 128,
+  "pca_dimensions": 24,
+  "target_list_size": 4,
+  "coverage": {
+    "pca": 761,
+    "standardized": 761
+  },
+  "mean_neighbor_overlap": 0.7408015768725361,
+  "same_first_neighbor_rate": 0.6241787122207622,
+  "shared_count_histogram": {
+    "1": 22,
+    "2": 177,
+    "3": 369,
+    "4": 193
+  },
+  "mean_reference_cosine": {
+    "pca": 0.7459450957219026,
+    "standardized": 0.7521505481393247
+  },
+  "examples": {
+    "market_research": {
+      "title": "Market Research Analysts and Marketing Specialists",
+      "shared_count": 3,
+      "pca_count": 4,
+      "standardized_count": 4,
+      "same_first_neighbor": true,
+      "pca_mean_reference_cosine": 0.8221443774508377,
+      "standardized_mean_reference_cosine": 0.8249861759930152,
+      "pca": [
+        {
+          "code": "15-2051.01",
+          "title": "Business Intelligence Analysts",
+          "reference_cosine": 0.8534670198423756,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Interpreting the Meaning of Information for Others",
+              "anchor_rating": 4.8,
+              "neighbor_rating": 4.55
+            },
+            {
+              "feature": "Activity: Analyzing Data or Information",
+              "anchor_rating": 4.65,
+              "neighbor_rating": 4.73
+            },
+            {
+              "feature": "Activity: Processing Information",
+              "anchor_rating": 4.35,
+              "neighbor_rating": 4.64
+            }
+          ]
+        },
+        {
+          "code": "13-1161.01",
+          "title": "Search Marketing Strategists",
+          "reference_cosine": 0.8519450691001433,
+          "shared_attributes": [
+            {
+              "feature": "Ability: Fluency of Ideas",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Activity: Analyzing Data or Information",
+              "anchor_rating": 4.65,
+              "neighbor_rating": 4.65
+            },
+            {
+              "feature": "Activity: Interpreting the Meaning of Information for Others",
+              "anchor_rating": 4.8,
+              "neighbor_rating": 4.23
+            }
+          ]
+        },
+        {
+          "code": "19-3092.00",
+          "title": "Geographers",
+          "reference_cosine": 0.7858377179576123,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Analyzing Data or Information",
+              "anchor_rating": 4.65,
+              "neighbor_rating": 4.58
+            },
+            {
+              "feature": "Activity: Interpreting the Meaning of Information for Others",
+              "anchor_rating": 4.8,
+              "neighbor_rating": 4.2
+            },
+            {
+              "feature": "Essential: Writing",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.12
+            }
+          ]
+        },
+        {
+          "code": "19-2021.00",
+          "title": "Atmospheric and Space Scientists",
+          "reference_cosine": 0.7973277029032195,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Analyzing Data or Information",
+              "anchor_rating": 4.65,
+              "neighbor_rating": 4.75
+            },
+            {
+              "feature": "Activity: Interpreting the Meaning of Information for Others",
+              "anchor_rating": 4.8,
+              "neighbor_rating": 4.21
+            },
+            {
+              "feature": "Essential: Active Learning",
+              "anchor_rating": 3.75,
+              "neighbor_rating": 4.0
+            }
+          ]
+        }
+      ],
+      "standardized": [
+        {
+          "code": "15-2051.01",
+          "title": "Business Intelligence Analysts",
+          "reference_cosine": 0.8534670198423756,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Interpreting the Meaning of Information for Others",
+              "anchor_rating": 4.8,
+              "neighbor_rating": 4.55
+            },
+            {
+              "feature": "Activity: Analyzing Data or Information",
+              "anchor_rating": 4.65,
+              "neighbor_rating": 4.73
+            },
+            {
+              "feature": "Activity: Processing Information",
+              "anchor_rating": 4.35,
+              "neighbor_rating": 4.64
+            }
+          ]
+        },
+        {
+          "code": "13-1161.01",
+          "title": "Search Marketing Strategists",
+          "reference_cosine": 0.8519450691001433,
+          "shared_attributes": [
+            {
+              "feature": "Ability: Fluency of Ideas",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Activity: Analyzing Data or Information",
+              "anchor_rating": 4.65,
+              "neighbor_rating": 4.65
+            },
+            {
+              "feature": "Activity: Interpreting the Meaning of Information for Others",
+              "anchor_rating": 4.8,
+              "neighbor_rating": 4.23
+            }
+          ]
+        },
+        {
+          "code": "19-2021.00",
+          "title": "Atmospheric and Space Scientists",
+          "reference_cosine": 0.7973277029032195,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Analyzing Data or Information",
+              "anchor_rating": 4.65,
+              "neighbor_rating": 4.75
+            },
+            {
+              "feature": "Activity: Interpreting the Meaning of Information for Others",
+              "anchor_rating": 4.8,
+              "neighbor_rating": 4.21
+            },
+            {
+              "feature": "Essential: Active Learning",
+              "anchor_rating": 3.75,
+              "neighbor_rating": 4.0
+            }
+          ]
+        },
+        {
+          "code": "15-2011.00",
+          "title": "Actuaries",
+          "reference_cosine": 0.7972049121263224,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Analyzing Data or Information",
+              "anchor_rating": 4.65,
+              "neighbor_rating": 4.76
+            },
+            {
+              "feature": "Activity: Processing Information",
+              "anchor_rating": 4.35,
+              "neighbor_rating": 4.67
+            },
+            {
+              "feature": "Ability: Inductive Reasoning",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.12
+            }
+          ]
+        }
+      ]
+    },
+    "software": {
+      "title": "Software Developers",
+      "shared_count": 3,
+      "pca_count": 4,
+      "standardized_count": 4,
+      "same_first_neighbor": false,
+      "pca_mean_reference_cosine": 0.812412658742289,
+      "standardized_mean_reference_cosine": 0.8152776246842736,
+      "pca": [
+        {
+          "code": "15-1254.00",
+          "title": "Web Developers",
+          "reference_cosine": 0.8196043947437176,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Programming",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.12
+            },
+            {
+              "feature": "Skill: Operations Analysis",
+              "anchor_rating": 3.25,
+              "neighbor_rating": 3.62
+            },
+            {
+              "feature": "Activity: Thinking Creatively",
+              "anchor_rating": 4.33,
+              "neighbor_rating": 4.38
+            }
+          ]
+        },
+        {
+          "code": "15-1242.00",
+          "title": "Database Administrators",
+          "reference_cosine": 0.8074882527921899,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Programming",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.38
+            },
+            {
+              "feature": "Activity: Working with Computers",
+              "anchor_rating": 4.61,
+              "neighbor_rating": 4.83
+            },
+            {
+              "feature": "Skill: Judgment and Decision Making",
+              "anchor_rating": 3.62,
+              "neighbor_rating": 3.75
+            }
+          ]
+        },
+        {
+          "code": "15-1243.01",
+          "title": "Data Warehousing Specialists",
+          "reference_cosine": 0.8388295560991604,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Programming",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.75
+            },
+            {
+              "feature": "Skill: Systems Analysis",
+              "anchor_rating": 3.5,
+              "neighbor_rating": 3.5
+            },
+            {
+              "feature": "Activity: Processing Information",
+              "anchor_rating": 4.38,
+              "neighbor_rating": 4.48
+            }
+          ]
+        },
+        {
+          "code": "15-1251.00",
+          "title": "Computer Programmers",
+          "reference_cosine": 0.783728431334088,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Programming",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.75
+            },
+            {
+              "feature": "Activity: Thinking Creatively",
+              "anchor_rating": 4.33,
+              "neighbor_rating": 4.35
+            },
+            {
+              "feature": "Activity: Processing Information",
+              "anchor_rating": 4.38,
+              "neighbor_rating": 4.59
+            }
+          ]
+        }
+      ],
+      "standardized": [
+        {
+          "code": "15-1243.01",
+          "title": "Data Warehousing Specialists",
+          "reference_cosine": 0.8388295560991604,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Programming",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.75
+            },
+            {
+              "feature": "Skill: Systems Analysis",
+              "anchor_rating": 3.5,
+              "neighbor_rating": 3.5
+            },
+            {
+              "feature": "Activity: Processing Information",
+              "anchor_rating": 4.38,
+              "neighbor_rating": 4.48
+            }
+          ]
+        },
+        {
+          "code": "15-1254.00",
+          "title": "Web Developers",
+          "reference_cosine": 0.8196043947437176,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Programming",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.12
+            },
+            {
+              "feature": "Skill: Operations Analysis",
+              "anchor_rating": 3.25,
+              "neighbor_rating": 3.62
+            },
+            {
+              "feature": "Activity: Thinking Creatively",
+              "anchor_rating": 4.33,
+              "neighbor_rating": 4.38
+            }
+          ]
+        },
+        {
+          "code": "15-1242.00",
+          "title": "Database Administrators",
+          "reference_cosine": 0.8074882527921899,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Programming",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.38
+            },
+            {
+              "feature": "Activity: Working with Computers",
+              "anchor_rating": 4.61,
+              "neighbor_rating": 4.83
+            },
+            {
+              "feature": "Skill: Judgment and Decision Making",
+              "anchor_rating": 3.62,
+              "neighbor_rating": 3.75
+            }
+          ]
+        },
+        {
+          "code": "15-1299.07",
+          "title": "Blockchain Engineers",
+          "reference_cosine": 0.7951882951020263,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Programming",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.38
+            },
+            {
+              "feature": "Activity: Processing Information",
+              "anchor_rating": 4.38,
+              "neighbor_rating": 4.53
+            },
+            {
+              "feature": "Skill: Systems Analysis",
+              "anchor_rating": 3.5,
+              "neighbor_rating": 3.38
+            }
+          ]
+        }
+      ]
+    },
+    "graphic_design": {
+      "title": "Graphic Designers",
+      "shared_count": 4,
+      "pca_count": 4,
+      "standardized_count": 4,
+      "same_first_neighbor": false,
+      "pca_mean_reference_cosine": 0.6789204615560092,
+      "standardized_mean_reference_cosine": 0.678920461556009,
+      "pca": [
+        {
+          "code": "27-1014.00",
+          "title": "Special Effects Artists and Animators",
+          "reference_cosine": 0.6672867527378813,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Thinking Creatively",
+              "anchor_rating": 4.9,
+              "neighbor_rating": 4.82
+            },
+            {
+              "feature": "Ability: Visual Color Discrimination",
+              "anchor_rating": 3.25,
+              "neighbor_rating": 3.62
+            },
+            {
+              "feature": "Ability: Originality",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.5
+            }
+          ]
+        },
+        {
+          "code": "27-1011.00",
+          "title": "Art Directors",
+          "reference_cosine": 0.7251776431320522,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Thinking Creatively",
+              "anchor_rating": 4.9,
+              "neighbor_rating": 4.95
+            },
+            {
+              "feature": "Ability: Originality",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.25
+            },
+            {
+              "feature": "Ability: Fluency of Ideas",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 4.25
+            }
+          ]
+        },
+        {
+          "code": "27-4032.00",
+          "title": "Film and Video Editors",
+          "reference_cosine": 0.6755472770533497,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Thinking Creatively",
+              "anchor_rating": 4.9,
+              "neighbor_rating": 4.73
+            },
+            {
+              "feature": "Ability: Fluency of Ideas",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.62
+            },
+            {
+              "feature": "Ability: Originality",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.5
+            }
+          ]
+        },
+        {
+          "code": "15-1255.01",
+          "title": "Video Game Designers",
+          "reference_cosine": 0.647670173300753,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Thinking Creatively",
+              "anchor_rating": 4.9,
+              "neighbor_rating": 4.9
+            },
+            {
+              "feature": "Ability: Originality",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Ability: Fluency of Ideas",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 4.12
+            }
+          ]
+        }
+      ],
+      "standardized": [
+        {
+          "code": "27-1011.00",
+          "title": "Art Directors",
+          "reference_cosine": 0.7251776431320522,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Thinking Creatively",
+              "anchor_rating": 4.9,
+              "neighbor_rating": 4.95
+            },
+            {
+              "feature": "Ability: Originality",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.25
+            },
+            {
+              "feature": "Ability: Fluency of Ideas",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 4.25
+            }
+          ]
+        },
+        {
+          "code": "27-4032.00",
+          "title": "Film and Video Editors",
+          "reference_cosine": 0.6755472770533497,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Thinking Creatively",
+              "anchor_rating": 4.9,
+              "neighbor_rating": 4.73
+            },
+            {
+              "feature": "Ability: Fluency of Ideas",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.62
+            },
+            {
+              "feature": "Ability: Originality",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.5
+            }
+          ]
+        },
+        {
+          "code": "27-1014.00",
+          "title": "Special Effects Artists and Animators",
+          "reference_cosine": 0.6672867527378813,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Thinking Creatively",
+              "anchor_rating": 4.9,
+              "neighbor_rating": 4.82
+            },
+            {
+              "feature": "Ability: Visual Color Discrimination",
+              "anchor_rating": 3.25,
+              "neighbor_rating": 3.62
+            },
+            {
+              "feature": "Ability: Originality",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.5
+            }
+          ]
+        },
+        {
+          "code": "15-1255.01",
+          "title": "Video Game Designers",
+          "reference_cosine": 0.647670173300753,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Thinking Creatively",
+              "anchor_rating": 4.9,
+              "neighbor_rating": 4.9
+            },
+            {
+              "feature": "Ability: Originality",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Ability: Fluency of Ideas",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 4.12
+            }
+          ]
+        }
+      ]
+    },
+    "nursing": {
+      "title": "Registered Nurses",
+      "shared_count": 3,
+      "pca_count": 4,
+      "standardized_count": 4,
+      "same_first_neighbor": true,
+      "pca_mean_reference_cosine": 0.7633335891580416,
+      "standardized_mean_reference_cosine": 0.7664396651642169,
+      "pca": [
+        {
+          "code": "29-1141.03",
+          "title": "Critical Care Nurses",
+          "reference_cosine": 0.8131093044986912,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Assisting and Caring for Others",
+              "anchor_rating": 4.94,
+              "neighbor_rating": 4.93
+            },
+            {
+              "feature": "Skill: Service Orientation",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.88
+            }
+          ]
+        },
+        {
+          "code": "29-2061.00",
+          "title": "Licensed Practical and Licensed Vocational Nurses",
+          "reference_cosine": 0.7594739468995293,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Skill: Service Orientation",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.12
+            },
+            {
+              "feature": "Activity: Assisting and Caring for Others",
+              "anchor_rating": 4.94,
+              "neighbor_rating": 4.57
+            }
+          ]
+        },
+        {
+          "code": "29-1141.01",
+          "title": "Acute Care Nurses",
+          "reference_cosine": 0.8076145244539749,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Activity: Assisting and Caring for Others",
+              "anchor_rating": 4.94,
+              "neighbor_rating": 4.67
+            },
+            {
+              "feature": "Skill: Service Orientation",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.12
+            }
+          ]
+        },
+        {
+          "code": "29-1126.00",
+          "title": "Respiratory Therapists",
+          "reference_cosine": 0.6731365807799712,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Assisting and Caring for Others",
+              "anchor_rating": 4.94,
+              "neighbor_rating": 4.88
+            },
+            {
+              "feature": "Skill: Service Orientation",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.75
+            },
+            {
+              "feature": "Skill: Social Perceptiveness",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 3.88
+            }
+          ]
+        }
+      ],
+      "standardized": [
+        {
+          "code": "29-1141.03",
+          "title": "Critical Care Nurses",
+          "reference_cosine": 0.8131093044986912,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Assisting and Caring for Others",
+              "anchor_rating": 4.94,
+              "neighbor_rating": 4.93
+            },
+            {
+              "feature": "Skill: Service Orientation",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.88
+            }
+          ]
+        },
+        {
+          "code": "29-1141.01",
+          "title": "Acute Care Nurses",
+          "reference_cosine": 0.8076145244539749,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Activity: Assisting and Caring for Others",
+              "anchor_rating": 4.94,
+              "neighbor_rating": 4.67
+            },
+            {
+              "feature": "Skill: Service Orientation",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.12
+            }
+          ]
+        },
+        {
+          "code": "29-2061.00",
+          "title": "Licensed Practical and Licensed Vocational Nurses",
+          "reference_cosine": 0.7594739468995293,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Skill: Service Orientation",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.12
+            },
+            {
+              "feature": "Activity: Assisting and Caring for Others",
+              "anchor_rating": 4.94,
+              "neighbor_rating": 4.57
+            }
+          ]
+        },
+        {
+          "code": "25-2032.00",
+          "title": "Career/Technical Education Teachers, Secondary School",
+          "reference_cosine": 0.6855608848046726,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Skill: Social Perceptiveness",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Activity: Organizing, Planning, and Prioritizing Work",
+              "anchor_rating": 4.51,
+              "neighbor_rating": 4.5
+            }
+          ]
+        }
+      ]
+    },
+    "carpentry": {
+      "title": "Carpenters",
+      "shared_count": 4,
+      "pca_count": 4,
+      "standardized_count": 4,
+      "same_first_neighbor": false,
+      "pca_mean_reference_cosine": 0.823619035314993,
+      "standardized_mean_reference_cosine": 0.823619035314993,
+      "pca": [
+        {
+          "code": "47-2022.00",
+          "title": "Stonemasons",
+          "reference_cosine": 0.8169087529634729,
+          "shared_attributes": [
+            {
+              "feature": "Ability: Trunk Strength",
+              "anchor_rating": 3.5,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Ability: Visualization",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.62
+            },
+            {
+              "feature": "Ability: Static Strength",
+              "anchor_rating": 3.38,
+              "neighbor_rating": 4.0
+            }
+          ]
+        },
+        {
+          "code": "47-2152.00",
+          "title": "Plumbers, Pipefitters, and Steamfitters",
+          "reference_cosine": 0.8652277351691604,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",
+              "anchor_rating": 3.6,
+              "neighbor_rating": 3.41
+            },
+            {
+              "feature": "Ability: Trunk Strength",
+              "anchor_rating": 3.5,
+              "neighbor_rating": 3.38
+            },
+            {
+              "feature": "Ability: Finger Dexterity",
+              "anchor_rating": 3.62,
+              "neighbor_rating": 3.62
+            }
+          ]
+        },
+        {
+          "code": "49-3042.00",
+          "title": "Mobile Heavy Equipment Mechanics, Except Engines",
+          "reference_cosine": 0.8037507790835935,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",
+              "anchor_rating": 3.6,
+              "neighbor_rating": 3.39
+            },
+            {
+              "feature": "Ability: Static Strength",
+              "anchor_rating": 3.38,
+              "neighbor_rating": 3.25
+            },
+            {
+              "feature": "Ability: Finger Dexterity",
+              "anchor_rating": 3.62,
+              "neighbor_rating": 3.88
+            }
+          ]
+        },
+        {
+          "code": "49-9044.00",
+          "title": "Millwrights",
+          "reference_cosine": 0.8085888740437454,
+          "shared_attributes": [
+            {
+              "feature": "Ability: Visualization",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Activity: Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",
+              "anchor_rating": 3.6,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Ability: Trunk Strength",
+              "anchor_rating": 3.5,
+              "neighbor_rating": 3.75
+            }
+          ]
+        }
+      ],
+      "standardized": [
+        {
+          "code": "47-2152.00",
+          "title": "Plumbers, Pipefitters, and Steamfitters",
+          "reference_cosine": 0.8652277351691604,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",
+              "anchor_rating": 3.6,
+              "neighbor_rating": 3.41
+            },
+            {
+              "feature": "Ability: Trunk Strength",
+              "anchor_rating": 3.5,
+              "neighbor_rating": 3.38
+            },
+            {
+              "feature": "Ability: Finger Dexterity",
+              "anchor_rating": 3.62,
+              "neighbor_rating": 3.62
+            }
+          ]
+        },
+        {
+          "code": "47-2022.00",
+          "title": "Stonemasons",
+          "reference_cosine": 0.8169087529634729,
+          "shared_attributes": [
+            {
+              "feature": "Ability: Trunk Strength",
+              "anchor_rating": 3.5,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Ability: Visualization",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.62
+            },
+            {
+              "feature": "Ability: Static Strength",
+              "anchor_rating": 3.38,
+              "neighbor_rating": 4.0
+            }
+          ]
+        },
+        {
+          "code": "49-9044.00",
+          "title": "Millwrights",
+          "reference_cosine": 0.8085888740437454,
+          "shared_attributes": [
+            {
+              "feature": "Ability: Visualization",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Activity: Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",
+              "anchor_rating": 3.6,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Ability: Trunk Strength",
+              "anchor_rating": 3.5,
+              "neighbor_rating": 3.75
+            }
+          ]
+        },
+        {
+          "code": "49-3042.00",
+          "title": "Mobile Heavy Equipment Mechanics, Except Engines",
+          "reference_cosine": 0.8037507790835935,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment",
+              "anchor_rating": 3.6,
+              "neighbor_rating": 3.39
+            },
+            {
+              "feature": "Ability: Static Strength",
+              "anchor_rating": 3.38,
+              "neighbor_rating": 3.25
+            },
+            {
+              "feature": "Ability: Finger Dexterity",
+              "anchor_rating": 3.62,
+              "neighbor_rating": 3.88
+            }
+          ]
+        }
+      ]
+    },
+    "solar_installation": {
+      "title": "Solar Photovoltaic Installers",
+      "shared_count": 3,
+      "pca_count": 4,
+      "standardized_count": 4,
+      "same_first_neighbor": true,
+      "pca_mean_reference_cosine": 0.8055091986693377,
+      "standardized_mean_reference_cosine": 0.816735340017581,
+      "pca": [
+        {
+          "code": "51-2011.00",
+          "title": "Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",
+          "reference_cosine": 0.8342351872390545,
+          "shared_attributes": [
+            {
+              "feature": "Ability: Visualization",
+              "anchor_rating": 3.62,
+              "neighbor_rating": 3.38
+            },
+            {
+              "feature": "Activity: Handling and Moving Objects",
+              "anchor_rating": 4.26,
+              "neighbor_rating": 3.79
+            },
+            {
+              "feature": "Ability: Finger Dexterity",
+              "anchor_rating": 3.25,
+              "neighbor_rating": 3.5
+            }
+          ]
+        },
+        {
+          "code": "47-2152.00",
+          "title": "Plumbers, Pipefitters, and Steamfitters",
+          "reference_cosine": 0.8086603960445887,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Operating Vehicles, Mechanized Devices, or Equipment",
+              "anchor_rating": 4.08,
+              "neighbor_rating": 3.86
+            },
+            {
+              "feature": "Activity: Performing General Physical Activities",
+              "anchor_rating": 4.51,
+              "neighbor_rating": 3.94
+            },
+            {
+              "feature": "Activity: Handling and Moving Objects",
+              "anchor_rating": 4.26,
+              "neighbor_rating": 3.92
+            }
+          ]
+        },
+        {
+          "code": "49-2093.00",
+          "title": "Electrical and Electronics Installers and Repairers, Transportation Equipment",
+          "reference_cosine": 0.7635461251371539,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Repairing and Maintaining Electronic Equipment",
+              "anchor_rating": 3.77,
+              "neighbor_rating": 3.31
+            },
+            {
+              "feature": "Activity: Inspecting Equipment, Structures, or Materials",
+              "anchor_rating": 4.32,
+              "neighbor_rating": 4.2
+            },
+            {
+              "feature": "Activity: Operating Vehicles, Mechanized Devices, or Equipment",
+              "anchor_rating": 4.08,
+              "neighbor_rating": 3.56
+            }
+          ]
+        },
+        {
+          "code": "49-3043.00",
+          "title": "Rail Car Repairers",
+          "reference_cosine": 0.8155950862565533,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Operating Vehicles, Mechanized Devices, or Equipment",
+              "anchor_rating": 4.08,
+              "neighbor_rating": 3.94
+            },
+            {
+              "feature": "Activity: Inspecting Equipment, Structures, or Materials",
+              "anchor_rating": 4.32,
+              "neighbor_rating": 4.24
+            },
+            {
+              "feature": "Activity: Handling and Moving Objects",
+              "anchor_rating": 4.26,
+              "neighbor_rating": 3.9
+            }
+          ]
+        }
+      ],
+      "standardized": [
+        {
+          "code": "51-2011.00",
+          "title": "Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",
+          "reference_cosine": 0.8342351872390545,
+          "shared_attributes": [
+            {
+              "feature": "Ability: Visualization",
+              "anchor_rating": 3.62,
+              "neighbor_rating": 3.38
+            },
+            {
+              "feature": "Activity: Handling and Moving Objects",
+              "anchor_rating": 4.26,
+              "neighbor_rating": 3.79
+            },
+            {
+              "feature": "Ability: Finger Dexterity",
+              "anchor_rating": 3.25,
+              "neighbor_rating": 3.5
+            }
+          ]
+        },
+        {
+          "code": "49-3043.00",
+          "title": "Rail Car Repairers",
+          "reference_cosine": 0.8155950862565533,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Operating Vehicles, Mechanized Devices, or Equipment",
+              "anchor_rating": 4.08,
+              "neighbor_rating": 3.94
+            },
+            {
+              "feature": "Activity: Inspecting Equipment, Structures, or Materials",
+              "anchor_rating": 4.32,
+              "neighbor_rating": 4.24
+            },
+            {
+              "feature": "Activity: Handling and Moving Objects",
+              "anchor_rating": 4.26,
+              "neighbor_rating": 3.9
+            }
+          ]
+        },
+        {
+          "code": "47-2152.00",
+          "title": "Plumbers, Pipefitters, and Steamfitters",
+          "reference_cosine": 0.8086603960445887,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Operating Vehicles, Mechanized Devices, or Equipment",
+              "anchor_rating": 4.08,
+              "neighbor_rating": 3.86
+            },
+            {
+              "feature": "Activity: Performing General Physical Activities",
+              "anchor_rating": 4.51,
+              "neighbor_rating": 3.94
+            },
+            {
+              "feature": "Activity: Handling and Moving Objects",
+              "anchor_rating": 4.26,
+              "neighbor_rating": 3.92
+            }
+          ]
+        },
+        {
+          "code": "47-4021.00",
+          "title": "Elevator and Escalator Installers and Repairers",
+          "reference_cosine": 0.8084506905301274,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Installation",
+              "anchor_rating": 3.38,
+              "neighbor_rating": 3.5
+            },
+            {
+              "feature": "Activity: Repairing and Maintaining Electronic Equipment",
+              "anchor_rating": 3.77,
+              "neighbor_rating": 4.03
+            },
+            {
+              "feature": "Activity: Operating Vehicles, Mechanized Devices, or Equipment",
+              "anchor_rating": 4.08,
+              "neighbor_rating": 3.66
+            }
+          ]
+        }
+      ]
+    },
+    "special_education": {
+      "title": "Special Education Teachers, Secondary School",
+      "shared_count": 4,
+      "pca_count": 4,
+      "standardized_count": 4,
+      "same_first_neighbor": true,
+      "pca_mean_reference_cosine": 0.8123579321176698,
+      "standardized_mean_reference_cosine": 0.8123579321176698,
+      "pca": [
+        {
+          "code": "25-2022.00",
+          "title": "Middle School Teachers, Except Special and Career/Technical Education",
+          "reference_cosine": 0.8675004397254815,
+          "shared_attributes": [
+            {
+              "feature": "Essential: Learning Strategies",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.25
+            },
+            {
+              "feature": "Skill: Instructing",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.25
+            },
+            {
+              "feature": "Skill: Time Management",
+              "anchor_rating": 3.75,
+              "neighbor_rating": 3.75
+            }
+          ]
+        },
+        {
+          "code": "25-2031.00",
+          "title": "Secondary School Teachers, Except Special and Career/Technical Education",
+          "reference_cosine": 0.8304275484218189,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Instructing",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.12
+            },
+            {
+              "feature": "Essential: Learning Strategies",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.75
+            }
+          ]
+        },
+        {
+          "code": "11-9151.00",
+          "title": "Social and Community Service Managers",
+          "reference_cosine": 0.7622969355416228,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Time Management",
+              "anchor_rating": 3.75,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Skill: Service Orientation",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 4.0
+            }
+          ]
+        },
+        {
+          "code": "13-1151.00",
+          "title": "Training and Development Specialists",
+          "reference_cosine": 0.7892068047817561,
+          "shared_attributes": [
+            {
+              "feature": "Essential: Learning Strategies",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.12
+            },
+            {
+              "feature": "Skill: Instructing",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.38
+            },
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.75
+            }
+          ]
+        }
+      ],
+      "standardized": [
+        {
+          "code": "25-2022.00",
+          "title": "Middle School Teachers, Except Special and Career/Technical Education",
+          "reference_cosine": 0.8675004397254815,
+          "shared_attributes": [
+            {
+              "feature": "Essential: Learning Strategies",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.25
+            },
+            {
+              "feature": "Skill: Instructing",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.25
+            },
+            {
+              "feature": "Skill: Time Management",
+              "anchor_rating": 3.75,
+              "neighbor_rating": 3.75
+            }
+          ]
+        },
+        {
+          "code": "25-2031.00",
+          "title": "Secondary School Teachers, Except Special and Career/Technical Education",
+          "reference_cosine": 0.8304275484218189,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Instructing",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.12
+            },
+            {
+              "feature": "Essential: Learning Strategies",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.75
+            }
+          ]
+        },
+        {
+          "code": "13-1151.00",
+          "title": "Training and Development Specialists",
+          "reference_cosine": 0.7892068047817561,
+          "shared_attributes": [
+            {
+              "feature": "Essential: Learning Strategies",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.12
+            },
+            {
+              "feature": "Skill: Instructing",
+              "anchor_rating": 4.12,
+              "neighbor_rating": 4.38
+            },
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.75
+            }
+          ]
+        },
+        {
+          "code": "11-9151.00",
+          "title": "Social and Community Service Managers",
+          "reference_cosine": 0.7622969355416228,
+          "shared_attributes": [
+            {
+              "feature": "Skill: Time Management",
+              "anchor_rating": 3.75,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Skill: Coordination",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Skill: Service Orientation",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 4.0
+            }
+          ]
+        }
+      ]
+    },
+    "geoscience": {
+      "title": "Geoscientists, Except Hydrologists and Geographers",
+      "shared_count": 3,
+      "pca_count": 4,
+      "standardized_count": 4,
+      "same_first_neighbor": true,
+      "pca_mean_reference_cosine": 0.7498350656324712,
+      "standardized_mean_reference_cosine": 0.758577585657272,
+      "pca": [
+        {
+          "code": "19-2043.00",
+          "title": "Hydrologists",
+          "reference_cosine": 0.8093751478152829,
+          "shared_attributes": [
+            {
+              "feature": "Essential: Science",
+              "anchor_rating": 4.25,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Ability: Mathematical Reasoning",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Ability: Category Flexibility",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.88
+            }
+          ]
+        },
+        {
+          "code": "19-1023.00",
+          "title": "Zoologists and Wildlife Biologists",
+          "reference_cosine": 0.7315357660255871,
+          "shared_attributes": [
+            {
+              "feature": "Essential: Science",
+              "anchor_rating": 4.25,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Ability: Category Flexibility",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.75
+            },
+            {
+              "feature": "Skill: Judgment and Decision Making",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 4.0
+            }
+          ]
+        },
+        {
+          "code": "17-2021.00",
+          "title": "Agricultural Engineers",
+          "reference_cosine": 0.7497676597247741,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Estimating the Quantifiable Characteristics of Products, Events, or Information",
+              "anchor_rating": 4.04,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Ability: Category Flexibility",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.75
+            },
+            {
+              "feature": "Essential: Mathematics",
+              "anchor_rating": 3.5,
+              "neighbor_rating": 3.75
+            }
+          ]
+        },
+        {
+          "code": "19-1012.00",
+          "title": "Food Scientists and Technologists",
+          "reference_cosine": 0.7086616889642406,
+          "shared_attributes": [
+            {
+              "feature": "Ability: Category Flexibility",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Essential: Science",
+              "anchor_rating": 4.25,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Ability: Number Facility",
+              "anchor_rating": 3.38,
+              "neighbor_rating": 3.38
+            }
+          ]
+        }
+      ],
+      "standardized": [
+        {
+          "code": "19-2043.00",
+          "title": "Hydrologists",
+          "reference_cosine": 0.8093751478152829,
+          "shared_attributes": [
+            {
+              "feature": "Essential: Science",
+              "anchor_rating": 4.25,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Ability: Mathematical Reasoning",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Ability: Category Flexibility",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.88
+            }
+          ]
+        },
+        {
+          "code": "17-2021.00",
+          "title": "Agricultural Engineers",
+          "reference_cosine": 0.7497676597247741,
+          "shared_attributes": [
+            {
+              "feature": "Activity: Estimating the Quantifiable Characteristics of Products, Events, or Information",
+              "anchor_rating": 4.04,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Ability: Category Flexibility",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.75
+            },
+            {
+              "feature": "Essential: Mathematics",
+              "anchor_rating": 3.5,
+              "neighbor_rating": 3.75
+            }
+          ]
+        },
+        {
+          "code": "19-2099.01",
+          "title": "Remote Sensing Scientists and Technologists",
+          "reference_cosine": 0.7436317690634439,
+          "shared_attributes": [
+            {
+              "feature": "Essential: Science",
+              "anchor_rating": 4.25,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Ability: Mathematical Reasoning",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 3.88
+            },
+            {
+              "feature": "Activity: Estimating the Quantifiable Characteristics of Products, Events, or Information",
+              "anchor_rating": 4.04,
+              "neighbor_rating": 4.0
+            }
+          ]
+        },
+        {
+          "code": "19-1023.00",
+          "title": "Zoologists and Wildlife Biologists",
+          "reference_cosine": 0.7315357660255871,
+          "shared_attributes": [
+            {
+              "feature": "Essential: Science",
+              "anchor_rating": 4.25,
+              "neighbor_rating": 4.0
+            },
+            {
+              "feature": "Ability: Category Flexibility",
+              "anchor_rating": 4.0,
+              "neighbor_rating": 3.75
+            },
+            {
+              "feature": "Skill: Judgment and Decision Making",
+              "anchor_rating": 3.88,
+              "neighbor_rating": 4.0
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

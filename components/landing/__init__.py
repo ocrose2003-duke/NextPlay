@@ -18,13 +18,15 @@ _landing = _register()
 _KEY = "nextplay_landing"
 
 
-def show_landing(*, on_start=None, on_demo=None):
+def show_landing(*, on_start=None, on_demo=None, on_profile=None, returning=False):
     def receive_action():
         action = st.session_state[_KEY].action
         if action == "start" and on_start:
             on_start()
         elif action == "demo" and on_demo:
             on_demo()
+        elif action == "profile" and on_profile:
+            on_profile()
 
     st.html("""
         <style>
@@ -35,6 +37,7 @@ def show_landing(*, on_start=None, on_demo=None):
         </style>
     """)
     _landing(
-        key=_KEY, width="stretch", data={"integrated": on_start is not None, "demo": on_demo is not None},
+        key=_KEY, width="stretch", data={"integrated": on_start is not None, "demo": on_demo is not None,
+                                        "workspace": on_profile is not None, "returning": returning},
         on_action_change=receive_action,
     )

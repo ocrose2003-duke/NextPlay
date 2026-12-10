@@ -1,0 +1,242 @@
+{
+  "artifact_version": 1,
+  "artifact_sha256": "07646b29bdd84aa51e60bc0630538b6a62d21bb853394cdb1eae469320766dd4",
+  "versions": {
+    "scikit_learn": "1.7.2",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "joblib": "1.6.0"
+  },
+  "dataset": {
+    "file": "nextplay_careers_ml.csv",
+    "sha256": "9bd6d1126a51b9ee9c056e31b1a3154b5731954e6c579db7a90e0e7fa5539992",
+    "provenance": "Local O*NET-derived occupation catalog bundled with NextPlay.",
+    "columns": [
+      "O*NET-SOC Code",
+      "Title",
+      "Core Tasks"
+    ],
+    "splitter": "career_matching.occupation_tasks",
+    "splitter_source_sha256": "1477b058967d54a417f42da295cf1fab8148c1aa238d5da340b9961f8830695a",
+    "occupations": 910,
+    "occupations_with_no_tasks": [
+      "51-3023.00"
+    ],
+    "task_count_histogram": {
+      "0": 1,
+      "1": 1,
+      "2": 2,
+      "3": 11,
+      "4": 7,
+      "5": 10,
+      "6": 877,
+      "8": 1
+    },
+    "task_count": 5386,
+    "unique_exact_task_texts": 5173,
+    "zero_tfidf_task_rows": 0,
+    "vocabulary_size": 9138
+  },
+  "tfidf": {
+    "stop_words": "english",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "sublinear_tf": true,
+    "norm": "l2"
+  },
+  "svd": {
+    "algorithm": "randomized",
+    "n_iter": 7,
+    "random_state": 42
+  },
+  "selection": {
+    "rule": "Highest mean reciprocal rank on development task probes; smaller model wins ties.",
+    "positions_start_at": 1,
+    "development_probes": [
+      {
+        "text": "I checked article drafts for spelling and verified that the facts were correct.",
+        "reference_soc": "27-3041.00"
+      },
+      {
+        "text": "I collected river water and soil samples and tested them for pollution.",
+        "reference_soc": "19-4042.00"
+      },
+      {
+        "text": "I interpreted speakers' statements in another language while keeping their original meaning.",
+        "reference_soc": "27-3091.00"
+      },
+      {
+        "text": "I planned event transportation and arranged catering and meeting facilities for attendees.",
+        "reference_soc": "13-1121.00"
+      },
+      {
+        "text": "I prepared questionnaires, interviewed participants, and summarized their survey responses.",
+        "reference_soc": "19-3022.00"
+      },
+      {
+        "text": "I calibrated lab equipment and compared product test results with control limits.",
+        "reference_soc": "19-4099.01"
+      },
+      {
+        "text": "I inspected construction work and reviewed building plans for compliance with local codes.",
+        "reference_soc": "47-4011.00"
+      },
+      {
+        "text": "I placed text and images on pages and checked the proofs before printing.",
+        "reference_soc": "43-9031.00"
+      }
+    ],
+    "tfidf_baseline": {
+      "ranks": [
+        1,
+        1,
+        6,
+        1,
+        2,
+        1,
+        1,
+        3
+      ],
+      "mrr": 0.75
+    },
+    "lsa_sweep": [
+      {
+        "components": 32,
+        "explained_variance_ratio_sum": 0.0864366485718718,
+        "ranks": [
+          67,
+          2,
+          305,
+          10,
+          14,
+          29,
+          5,
+          5
+        ],
+        "mrr": 0.14051442396352248
+      },
+      {
+        "components": 64,
+        "explained_variance_ratio_sum": 0.1333042496154931,
+        "ranks": [
+          24,
+          1,
+          91,
+          1,
+          2,
+          32,
+          1,
+          5
+        ],
+        "mrr": 0.47298820970695976
+      },
+      {
+        "components": 128,
+        "explained_variance_ratio_sum": 0.20304105430797117,
+        "ranks": [
+          5,
+          3,
+          26,
+          1,
+          3,
+          26,
+          2,
+          5
+        ],
+        "mrr": 0.330448717948718
+      },
+      {
+        "components": 256,
+        "explained_variance_ratio_sum": 0.3053576653372676,
+        "ranks": [
+          2,
+          3,
+          18,
+          1,
+          1,
+          21,
+          2,
+          6
+        ],
+        "mrr": 0.4503968253968254
+      }
+    ]
+  },
+  "selected_components": 64,
+  "explained_variance_ratio": [
+    0.002484879525694141,
+    0.0050541068098509875,
+    0.0052489443547397326,
+    0.004274131338041046,
+    0.004138672445122818,
+    0.003785028857426539,
+    0.003679468812357314,
+    0.003467081381329042,
+    0.003310279304056959,
+    0.0031879632372192874,
+    0.0029062716341966143,
+    0.002727346658333771,
+    0.0026475554517141437,
+    0.0026021421093039687,
+    0.0024651860471955676,
+    0.0023698224420386064,
+    0.0023345144296746095,
+    0.0022905421415373704,
+    0.002223303872012428,
+    0.002199387542687362,
+    0.0021491500447023432,
+    0.002138173320983623,
+    0.0020930753376964335,
+    0.002035530541618192,
+    0.002006534164267787,
+    0.001941320584424265,
+    0.0018954318572415797,
+    0.0018706271226563496,
+    0.0018349501221136715,
+    0.0017933954122568848,
+    0.0017750731958747705,
+    0.0017674521215025212,
+    0.0017580041172883456,
+    0.0016982434869778772,
+    0.0016787476806369487,
+    0.0016550237486814964,
+    0.0016403609682465032,
+    0.0016264055143116324,
+    0.0015890168257495407,
+    0.00155565664964247,
+    0.0015411196547724124,
+    0.001534548812226541,
+    0.0015206159258935367,
+    0.0015061789149914471,
+    0.0014816481907191674,
+    0.0014580633943716145,
+    0.001457779808637074,
+    0.0014532600449080149,
+    0.0014372106900105194,
+    0.0014216144765196075,
+    0.001403009732476233,
+    0.0013819959162484918,
+    0.0013790466010369486,
+    0.0013745561160704392,
+    0.0013695009177093175,
+    0.0013493854088373026,
+    0.0013403572087969863,
+    0.0013233273548729338,
+    0.0013158044938108584,
+    0.0012917656137725211,
+    0.001286711100931569,
+    0.0012654191522824068,
+    0.001262579918567421,
+    0.0012499489556242
+  ],
+  "inference": {
+    "normalization": "L2-normalized TF-IDF and SVD projections for tasks and queries",
+    "min_distinct_known_unigrams": 3,
+    "top_task_fraction": 0.5,
+    "aggregation": "Mean over unique quotes of the fractional top-task mean of positive cosine similarity"
+  }
+}

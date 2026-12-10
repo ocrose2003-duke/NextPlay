@@ -9,6 +9,7 @@ from experiences import begin_experiences, show_experiences
 from journey_ui import show_discovery_masthead, show_discovery_progress, show_discovery_styles
 from learning_profile import show_learning_background
 from resume import MAX_RESUME_MB, ResumeReadError, extract_resume_text
+from workspace_state import navigate_home
 
 EXPERIENCE_CATEGORIES = {
     "Work & internships": "Jobs, projects, internships",
@@ -18,11 +19,11 @@ EXPERIENCE_CATEGORIES = {
 }
 
 
-def update_resume():
+def update_resume(key="resume_upload"):
     state = st.session_state
     state.resume_text = ""
     state.resume_error = ""
-    upload = state.get("resume_upload")
+    upload = state.get(key)
     if upload is not None:
         try:
             state.resume_text = extract_resume_text(upload.name, upload.getvalue())
@@ -89,7 +90,7 @@ def show_profile(state):
                 go_home = back.button("Back to home", key="profile_home", type="tertiary")
                 go_forward = forward.button("Continue", key="profile_continue", type="primary")
             if exit_requested or go_home:
-                state.onboarding_stage = "home"
+                navigate_home(state)
                 st.rerun()
             if go_forward:
                 state.resume_error = ""
@@ -113,15 +114,19 @@ def show_additional_experience(state):
             key="athlete_extra_categories", placeholder="Select any that apply",
         )
     with st.expander("Résumé (optional)", expanded=bool(state.resume_error)):
-        upload = st.file_uploader(
-            "Upload a résumé", type=["pdf", "docx"], key="resume_upload",
-            max_upload_size=MAX_RESUME_MB, on_change=update_resume,
-        )
-        st.caption("Upload a PDF or DOCX to help NextPlay suggest experiences.")
-        if state.resume_error:
-            st.error(state.resume_error)
-        if state.resume_text:
-            st.success("Résumé text added for this session.")
-            if upload is None and st.button("Remove saved résumé"):
-                state.resume_text = ""
-                st.rerun()
+        show_resume_upload(state)
+
+
+def show_resume_upload(state, *, key="resume_upload"):
+    upload = st.file_uploader(
+        "Upload a résumé", type=["pdf", "docx"], key=key,
+        max_upload_size=MAX_RESUME_MB, on_change=update_resume, args=(key,),
+    )
+    st.caption("Upload a PDF or DOCX to help NextPlay suggest experiences.")
+    if state.resume_error:
+        st.error(state.resume_error)
+    if state.resume_text:
+        st.success("Résumé text added for this session.")
+        if upload is None and st.button("Remove saved résumé"):
+            state.resume_text = ""
+            st.rerun()

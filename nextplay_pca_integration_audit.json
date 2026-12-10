@@ -1,0 +1,80 @@
+{
+  "entry_point": "app.py",
+  "onboarding": "completed by browser, demo disabled",
+  "language_model": "local mock for skill extraction and hypotheses only",
+  "estimators": [
+    "StandardScaler",
+    "PCA"
+  ],
+  "projection_shape": [
+    910,
+    24
+  ],
+  "anchor": {
+    "code": "13-1161.00",
+    "title": "Market Research Analysts and Marketing Specialists"
+  },
+  "browser_results": [
+    {
+      "code": "15-2051.01",
+      "title": "Business Intelligence Analysts"
+    },
+    {
+      "code": "13-1161.01",
+      "title": "Search Marketing Strategists"
+    },
+    {
+      "code": "19-3092.00",
+      "title": "Geographers"
+    },
+    {
+      "code": "19-2021.00",
+      "title": "Atmospheric and Space Scientists"
+    }
+  ],
+  "fitted_pca_results": [
+    {
+      "code": "15-2051.01",
+      "title": "Business Intelligence Analysts"
+    },
+    {
+      "code": "13-1161.01",
+      "title": "Search Marketing Strategists"
+    },
+    {
+      "code": "19-3092.00",
+      "title": "Geographers"
+    },
+    {
+      "code": "19-2021.00",
+      "title": "Atmospheric and Space Scientists"
+    }
+  ],
+  "standardized_128_feature_comparison": [
+    {
+      "code": "15-2051.01",
+      "title": "Business Intelligence Analysts"
+    },
+    {
+      "code": "13-1161.01",
+      "title": "Search Marketing Strategists"
+    },
+    {
+      "code": "19-2021.00",
+      "title": "Atmospheric and Space Scientists"
+    },
+    {
+      "code": "15-2011.00",
+      "title": "Actuaries"
+    }
+  ],
+  "saved_explored_occupation": {
+    "code": "15-2051.01",
+    "title": "Business Intelligence Analysts"
+  },
+  "unchanged_recommendation_order": true,
+  "mock_requests": [
+    "skills",
+    "hypotheses"
+  ]
+}

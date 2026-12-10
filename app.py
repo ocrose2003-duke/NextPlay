@@ -5,6 +5,8 @@ from demo_profile import demo_available, load_athlete_a
 from experiences import prepare_athletic_enjoyment
 from journey_ui import show_discovery_masthead, show_discovery_progress, show_discovery_styles, show_journey_styles
 from onboarding import show_onboarding
+from workspace import show_workspace
+from workspace_state import navigate_home, open_workspace, resume_from_home
 
 st.set_page_config(page_title="NextPlay", page_icon="🏟️", layout="wide")
 state = st.session_state
@@ -13,12 +15,11 @@ if state.get("onboarding_stage") == "drivers" and not state.get("athletic_enjoym
     state.onboarding_stage = "experiences"
 stage = state.get("onboarding_stage", "home")
 if stage == "home":
-    state.pop("career_stage_active", None)
-
-    def start_discovery():
-        state.onboarding_stage = "starting_point"
-
-    show_landing(on_start=start_discovery, on_demo=load_athlete_a if demo_available() else None)
+    show_landing(on_start=lambda: resume_from_home(state), on_demo=load_athlete_a if demo_available() else None,
+                 on_profile=lambda: open_workspace(state, state.get("workspace_view", "overview")),
+                 returning="home_resume_stage" in state)
+elif stage == "workspace":
+    show_workspace()
 elif stage in {"starting_point", "careers"}:
     show_onboarding()
 else:
@@ -32,5 +33,9 @@ else:
             with st.container(key="np_product"):
                 show_onboarding()
         if exit_requested:
-            state.onboarding_stage = "home"
+            if state.pop("workspace_guided_experience", False):
+                state.workspace_view = "experiences"
+                state.onboarding_stage = "workspace"
+            else:
+                navigate_home(state)
             st.rerun()

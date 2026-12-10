@@ -1,0 +1,2442 @@
+{
+  "artifact_version": 1,
+  "artifact_sha256": "07646b29bdd84aa51e60bc0630538b6a62d21bb853394cdb1eae469320766dd4",
+  "selected_components": 64,
+  "explained_variance_ratio_sum": 0.1333042496154931,
+  "interpretation": "Held-out qualitative examples and score diagnostics only. No independent career relevance or readiness judgments. Score scales differ by method. Top results list up to three contributions.",
+  "shared_top_five_occupations_for_paraphrases": {
+    "swimmer": {
+      "tfidf": 1,
+      "lsa": 0
+    },
+    "volleyball": {
+      "tfidf": 0,
+      "lsa": 0
+    }
+  },
+  "cases": {
+    "stage_five_A": {
+      "sports": [
+        "Soccer"
+      ],
+      "tfidf": {
+        "scorable_evidence": [
+          "Compared two possible responses to the same pattern",
+          "Suggested a tactical adjustment based on film",
+          "Checked later footage to see if an adjustment helped",
+          "Proposed a change to fix a recurring problem"
+        ],
+        "ignored_evidence": [
+          "Spotted recurring patterns in opponents’ play",
+          "Tested a correction in practice",
+          "Tracked whether the same mistake happened again"
+        ],
+        "positive_occupations": 154,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.015862275642906428,
+          "max": 0.04634572500447347
+        },
+        "top_five": [
+          {
+            "code": "47-2061.00",
+            "title": "Construction Laborers",
+            "score": 0.04634572500447347,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Compared two possible responses to the same pattern",
+                "task": "Clean or prepare construction sites to eliminate possible hazards.",
+                "similarity": 0.22153349336694023,
+                "contribution": 0.018461124447245018
+              },
+              {
+                "evidence": "Suggested a tactical adjustment based on film",
+                "task": "Signal equipment operators to facilitate alignment, movement, or adjustment of machinery, equipment, or materials.",
+                "similarity": 0.19301385281187095,
+                "contribution": 0.016084487734322576
+              },
+              {
+                "evidence": "Checked later footage to see if an adjustment helped",
+                "task": "Signal equipment operators to facilitate alignment, movement, or adjustment of machinery, equipment, or materials.",
+                "similarity": 0.14160135387487044,
+                "contribution": 0.01180011282290587
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "49-9063.00",
+            "title": "Musical Instrument Repairers and Tuners",
+            "score": 0.043927457774448495,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Suggested a tactical adjustment based on film",
+                "task": "Disassemble instruments and parts for repair and adjustment.",
+                "similarity": 0.30406058182100054,
+                "contribution": 0.02533838181841671
+              },
+              {
+                "evidence": "Checked later footage to see if an adjustment helped",
+                "task": "Disassemble instruments and parts for repair and adjustment.",
+                "similarity": 0.2230689114723814,
+                "contribution": 0.01858907595603178
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "27-4032.00",
+            "title": "Film and Video Editors",
+            "score": 0.04346799793500869,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Suggested a tactical adjustment based on film",
+                "task": "Trim film segments to specified lengths and reassemble segments in sequences that present stories with maximum effect.",
+                "similarity": 0.1917420634402529,
+                "contribution": 0.01597850528668774
+              },
+              {
+                "evidence": "Checked later footage to see if an adjustment helped",
+                "task": "Review footage sequence by sequence to become familiar with it before assembling it into a final product.",
+                "similarity": 0.16546937379961382,
+                "contribution": 0.01378911448330115
+              },
+              {
+                "evidence": "Checked later footage to see if an adjustment helped",
+                "task": "Organize and string together raw footage into a continuous whole according to scripts or the instructions of directors and producers.",
+                "similarity": 0.1644045379802376,
+                "contribution": 0.013700378165019799
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "51-6092.00",
+            "title": "Fabric and Apparel Patternmakers",
+            "score": 0.04262336455865981,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Compared two possible responses to the same pattern",
+                "task": "Input specifications into computers to assist with pattern design and pattern cutting.",
+                "similarity": 0.35798079103539976,
+                "contribution": 0.029831732586283313
+              },
+              {
+                "evidence": "Compared two possible responses to the same pattern",
+                "task": "Create a master pattern for each size within a range of garment sizes, using charts, drafting instruments, computers, or grading devices.",
+                "similarity": 0.153499583668518,
+                "contribution": 0.0127916319723765
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "19-2041.01",
+            "title": "Climate Change Policy Analysts",
+            "score": 0.04131673939096913,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Proposed a change to fix a recurring problem",
+                "task": "Make legislative recommendations related to climate change or environmental management, based on climate change policies, principles, programs, practices, and processes.",
+                "similarity": 0.17895965219069584,
+                "contribution": 0.014913304349224653
+              },
+              {
+                "evidence": "Proposed a change to fix a recurring problem",
+                "task": "Provide analytical support for policy briefs related to renewable energy, energy efficiency, or climate change.",
+                "similarity": 0.12563987692367382,
+                "contribution": 0.010469989743639484
+              },
+              {
+                "evidence": "Proposed a change to fix a recurring problem",
+                "task": "Prepare study reports, memoranda, briefs, testimonies, or other written materials to inform government or environmental groups on environmental issues, such as climate change.",
+                "similarity": 0.10586255944093252,
+                "contribution": 0.008821879953411042
+              }
+            ],
+            "contributing_task_count": 4
+          }
+        ]
+      },
+      "lsa": {
+        "scorable_evidence": [
+          "Compared two possible responses to the same pattern",
+          "Suggested a tactical adjustment based on film",
+          "Checked later footage to see if an adjustment helped",
+          "Proposed a change to fix a recurring problem"
+        ],
+        "ignored_evidence": [
+          "Spotted recurring patterns in opponents’ play",
+          "Tested a correction in practice",
+          "Tracked whether the same mistake happened again"
+        ],
+        "positive_occupations": 909,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.1229461617020629,
+          "median": 0.15043868627652834,
+          "p75": 0.18090387020953297,
+          "p95": 0.23016807922506105,
+          "max": 0.3137281184905482
+        },
+        "top_five": [
+          {
+            "code": "19-3051.00",
+            "title": "Urban and Regional Planners",
+            "score": 0.3137281184905482,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Proposed a change to fix a recurring problem",
+                "task": "Recommend approval, denial, or conditional approval of proposals.",
+                "similarity": 0.5111212291574203,
+                "contribution": 0.04259343576311836
+              },
+              {
+                "evidence": "Suggested a tactical adjustment based on film",
+                "task": "Design, promote, or administer government plans or policies affecting land use, zoning, public utilities, community facilities, housing, or transportation.",
+                "similarity": 0.41312091538758905,
+                "contribution": 0.03442674294896575
+              },
+              {
+                "evidence": "Proposed a change to fix a recurring problem",
+                "task": "Mediate community disputes or assist in developing alternative plans or recommendations for programs or projects.",
+                "similarity": 0.3792552749502325,
+                "contribution": 0.03160460624585271
+              }
+            ],
+            "contributing_task_count": 12
+          },
+          {
+            "code": "27-3043.00",
+            "title": "Writers and Authors",
+            "score": 0.3111752977112624,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Suggested a tactical adjustment based on film",
+                "task": "Vary language and tone of messages based on product and medium.",
+                "similarity": 0.6658867634764464,
+                "contribution": 0.0554905636230372
+              },
+              {
+                "evidence": "Compared two possible responses to the same pattern",
+                "task": "Vary language and tone of messages based on product and medium.",
+                "similarity": 0.41244976701427216,
+                "contribution": 0.034370813917856013
+              },
+              {
+                "evidence": "Compared two possible responses to the same pattern",
+                "task": "Edit or rewrite existing written material as necessary, and submit written material for approval by supervisor, editor, or publisher.",
+                "similarity": 0.4088459644761709,
+                "contribution": 0.0340704970396809
+              }
+            ],
+            "contributing_task_count": 12
+          },
+          {
+            "code": "27-1024.00",
+            "title": "Graphic Designers",
+            "score": 0.3002078120748666,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Suggested a tactical adjustment based on film",
+                "task": "Create designs, concepts, and sample layouts, based on knowledge of layout principles and esthetic design concepts.",
+                "similarity": 0.5100740839201884,
+                "contribution": 0.042506173660015696
+              },
+              {
+                "evidence": "Compared two possible responses to the same pattern",
+                "task": "Determine size and arrangement of illustrative material and copy, and select style and size of type.",
+                "similarity": 0.3877911013170628,
+                "contribution": 0.03231592510975523
+              },
+              {
+                "evidence": "Suggested a tactical adjustment based on film",
+                "task": "Determine size and arrangement of illustrative material and copy, and select style and size of type.",
+                "similarity": 0.38560395315382195,
+                "contribution": 0.032133662762818496
+              }
+            ],
+            "contributing_task_count": 12
+          },
+          {
+            "code": "27-1027.00",
+            "title": "Set and Exhibit Designers",
+            "score": 0.2927723257700226,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Compared two possible responses to the same pattern",
+                "task": "Prepare preliminary renderings of proposed exhibits, including detailed construction, layout, and material specifications, and diagrams relating to aspects such as special effects or lighting.",
+                "similarity": 0.4897805018760239,
+                "contribution": 0.04081504182300199
+              },
+              {
+                "evidence": "Suggested a tactical adjustment based on film",
+                "task": "Prepare preliminary renderings of proposed exhibits, including detailed construction, layout, and material specifications, and diagrams relating to aspects such as special effects or lighting.",
+                "similarity": 0.37867191968627917,
+                "contribution": 0.03155599330718993
+              },
+              {
+                "evidence": "Compared two possible responses to the same pattern",
+                "task": "Prepare rough drafts and scale working drawings of sets, including floor plans, scenery, and properties to be constructed.",
+                "similarity": 0.36924840790067104,
+                "contribution": 0.03077070065838925
+              }
+            ],
+            "contributing_task_count": 12
+          },
+          {
+            "code": "27-3042.00",
+            "title": "Technical Writers",
+            "score": 0.2817799042116954,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Compared two possible responses to the same pattern",
+                "task": "Select photographs, drawings, sketches, diagrams, and charts to illustrate material.",
+                "similarity": 0.43117382896912176,
+                "contribution": 0.035931152414093476
+              },
+              {
+                "evidence": "Suggested a tactical adjustment based on film",
+                "task": "Select photographs, drawings, sketches, diagrams, and charts to illustrate material.",
+                "similarity": 0.3989980075389843,
+                "contribution": 0.03324983396158202
+              },
+              {
+                "evidence": "Proposed a change to fix a recurring problem",
+                "task": "Edit, standardize, or make changes to material prepared by other writers or establishment personnel.",
+                "similarity": 0.35615362989434973,
+                "contribution": 0.029679469157862477
+              }
+            ],
+            "contributing_task_count": 12
+          }
+        ]
+      }
+    },
+    "stage_five_B": {
+      "sports": [
+        "Soccer"
+      ],
+      "tfidf": {
+        "scorable_evidence": [
+          "Helped divide tasks based on what teammates did well",
+          "Set up a drill so they could try one specific adjustment"
+        ],
+        "ignored_evidence": [
+          "Scheduled a practice and communicated when it would happen",
+          "Updated the group when plans changed",
+          "Demonstrated a technique to a teammate",
+          "Broke a movement into manageable steps",
+          "Showed a newer player how to practice a technique",
+          "Relayed the most urgent information first",
+          "Checked that the message had been understood"
+        ],
+        "positive_occupations": 228,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.006993813487349151,
+          "p95": 0.028124865737470865,
+          "max": 0.08567978067680333
+        },
+        "top_five": [
+          {
+            "code": "19-4012.01",
+            "title": "Precision Agriculture Technicians",
+            "score": 0.08567978067680333,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Helped divide tasks based on what teammates did well",
+                "task": "Divide agricultural fields into georeferenced zones, based on soil characteristics and production potentials.",
+                "similarity": 0.4040675891327605,
+                "contribution": 0.0673445981887934
+              },
+              {
+                "evidence": "Helped divide tasks based on what teammates did well",
+                "task": "Install, calibrate, or maintain sensors, mechanical controls, GPS-based vehicle guidance systems, or computer settings.",
+                "similarity": 0.11001109492805958,
+                "contribution": 0.01833518248800993
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "47-5012.00",
+            "title": "Rotary Drill Operators, Oil and Gas",
+            "score": 0.08324706577710117,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Train crews, and introduce procedures to make drill work more safe and effective.",
+                "similarity": 0.1800561002562476,
+                "contribution": 0.03000935004270793
+              },
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Count sections of drill rod to determine depths of boreholes.",
+                "similarity": 0.16913633368409858,
+                "contribution": 0.028189388947349764
+              },
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Connect sections of drill pipe, using hand tools and powered wrenches and tongs.",
+                "similarity": 0.1502899607222608,
+                "contribution": 0.025048326787043468
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "53-6032.00",
+            "title": "Aircraft Service Attendants",
+            "score": 0.06407018999556469,
+            "task_count": 3,
+            "contributions": [
+              {
+                "evidence": "Helped divide tasks based on what teammates did well",
+                "task": "Complete forms describing tasks completed.",
+                "similarity": 0.19221056998669406,
+                "contribution": 0.06407018999556469
+              }
+            ],
+            "contributing_task_count": 1
+          },
+          {
+            "code": "47-5043.00",
+            "title": "Roof Bolters, Mining",
+            "score": 0.057786261492085045,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Drill bolt holes into roofs at specified distances from ribs or adjacent bolts.",
+                "similarity": 0.18015057087327846,
+                "contribution": 0.03002509514554641
+              },
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Position bolting machines, and insert drill bits into chucks.",
+                "similarity": 0.16656699807923184,
+                "contribution": 0.02776116634653864
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "43-4011.00",
+            "title": "Brokerage Clerks",
+            "score": 0.05120086229069058,
+            "task_count": 5,
+            "contributions": [
+              {
+                "evidence": "Helped divide tasks based on what teammates did well",
+                "task": "Perform clerical tasks, such as answering phones or distributing mail.",
+                "similarity": 0.13397684245652583,
+                "contribution": 0.026795368491305167
+              },
+              {
+                "evidence": "Helped divide tasks based on what teammates did well",
+                "task": "Prepare forms, such as receipts, withdrawal orders, transmittal papers, or transfer confirmations, based on transaction requests from stockholders.",
+                "similarity": 0.12202746899692705,
+                "contribution": 0.024405493799385412
+              }
+            ],
+            "contributing_task_count": 2
+          }
+        ]
+      },
+      "lsa": {
+        "scorable_evidence": [
+          "Helped divide tasks based on what teammates did well",
+          "Set up a drill so they could try one specific adjustment"
+        ],
+        "ignored_evidence": [
+          "Scheduled a practice and communicated when it would happen",
+          "Updated the group when plans changed",
+          "Demonstrated a technique to a teammate",
+          "Broke a movement into manageable steps",
+          "Showed a newer player how to practice a technique",
+          "Relayed the most urgent information first",
+          "Checked that the message had been understood"
+        ],
+        "positive_occupations": 909,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.09114217050637644,
+          "median": 0.13148734554794272,
+          "p75": 0.17621439893264765,
+          "p95": 0.2615915399511873,
+          "max": 0.3682318208612572
+        },
+        "top_five": [
+          {
+            "code": "27-2012.04",
+            "title": "Talent Directors",
+            "score": 0.3682318208612572,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Contact agents and actors to provide notification of audition and performance opportunities and to set up audition times.",
+                "similarity": 0.5301681408117429,
+                "contribution": 0.08836135680195714
+              },
+              {
+                "evidence": "Helped divide tasks based on what teammates did well",
+                "task": "Select performers for roles or submit lists of suitable performers to producers or directors for final selection.",
+                "similarity": 0.4645785798637846,
+                "contribution": 0.07742976331063076
+              },
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Serve as liaisons between directors, actors, and agents.",
+                "similarity": 0.33600062692862914,
+                "contribution": 0.05600010448810486
+              }
+            ],
+            "contributing_task_count": 6
+          },
+          {
+            "code": "47-5023.00",
+            "title": "Earth Drillers, Except Oil and Gas",
+            "score": 0.36035305017819486,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Operate controls to stabilize machines and to position and align drills.",
+                "similarity": 0.6956176023751561,
+                "contribution": 0.11593626706252602
+              },
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Operate machines to flush earth cuttings or to blow dust from holes.",
+                "similarity": 0.5725884131735509,
+                "contribution": 0.09543140219559182
+              },
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Regulate air pressure, rotary speed, and downward pressure, according to the type of rock or concrete being drilled.",
+                "similarity": 0.4165021445234904,
+                "contribution": 0.0694170240872484
+              }
+            ],
+            "contributing_task_count": 5
+          },
+          {
+            "code": "47-4091.00",
+            "title": "Segmental Pavers",
+            "score": 0.3582266611014976,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Set pavers, aligning and spacing them correctly.",
+                "similarity": 0.9563194628037537,
+                "contribution": 0.15938657713395893
+              },
+              {
+                "evidence": "Helped divide tasks based on what teammates did well",
+                "task": "Discuss the design with the client.",
+                "similarity": 0.5291504761978918,
+                "contribution": 0.08819174603298197
+              },
+              {
+                "evidence": "Helped divide tasks based on what teammates did well",
+                "task": "Prepare base for installation by removing unstable or unsuitable materials, compacting and grading the soil, draining or stabilizing weak or saturated soils and taking measures to prevent water penetration and migration of bedding sand.",
+                "similarity": 0.32076178883433,
+                "contribution": 0.05346029813905499
+              }
+            ],
+            "contributing_task_count": 6
+          },
+          {
+            "code": "51-7042.00",
+            "title": "Woodworking Machine Setters, Operators, and Tenders, Except Sawing",
+            "score": 0.3329793928978,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Set up, program, operate, or tend computerized or manual woodworking machines, such as drill presses, lathes, shapers, routers, sanders, planers, or wood-nailing machines.",
+                "similarity": 0.7123880616938495,
+                "contribution": 0.11873134361564158
+              },
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Adjust machine tables or cutting devices and set controls on machines to produce specified cuts or operations.",
+                "similarity": 0.683373423081172,
+                "contribution": 0.11389557051352867
+              },
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Start machines, adjust controls, and make trial cuts to ensure that machinery is operating properly.",
+                "similarity": 0.46707640069449097,
+                "contribution": 0.07784606678241515
+              }
+            ],
+            "contributing_task_count": 6
+          },
+          {
+            "code": "51-6091.00",
+            "title": "Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",
+            "score": 0.3265509995280513,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Set up, operate, or tend machines that extrude and form filaments from synthetic materials such as rayon, fiberglass, or liquid polymers.",
+                "similarity": 0.7052731029669056,
+                "contribution": 0.11754551716115093
+              },
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Move controls to activate and adjust extruding and forming machines.",
+                "similarity": 0.6957638730225869,
+                "contribution": 0.11596064550376448
+              },
+              {
+                "evidence": "Set up a drill so they could try one specific adjustment",
+                "task": "Load materials into extruding and forming machines, using hand tools, and adjust feed mechanisms to set feed rates.",
+                "similarity": 0.48219162495833134,
+                "contribution": 0.08036527082638856
+              }
+            ],
+            "contributing_task_count": 6
+          }
+        ]
+      }
+    },
+    "stage_five_C": {
+      "sports": [],
+      "tfidf": {
+        "scorable_evidence": [
+          "I chose how to respond when time was limited during competition.",
+          "I planned how to balance training with school commitments.",
+          "I wrote and tested a Python application that validated input records."
+        ],
+        "ignored_evidence": [
+          "I demonstrated a technique to a teammate during practice."
+        ],
+        "positive_occupations": 266,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.007272501083363482,
+          "p95": 0.021835050325085037,
+          "max": 0.05759675802665183
+        },
+        "top_five": [
+          {
+            "code": "19-4021.00",
+            "title": "Biological Technicians",
+            "score": 0.05759675802665183,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I wrote and tested a Python application that validated input records.",
+                "task": "Input data into databases.",
+                "similarity": 0.5183708222398665,
+                "contribution": 0.05759675802665183
+              }
+            ],
+            "contributing_task_count": 1
+          },
+          {
+            "code": "39-2011.00",
+            "title": "Animal Trainers",
+            "score": 0.048608366297356737,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I chose how to respond when time was limited during competition.",
+                "task": "Conduct training programs to develop or maintain desired animal behaviors for competition, entertainment, obedience, security, riding, or related purposes.",
+                "similarity": 0.1917178926215281,
+                "contribution": 0.021301988069058676
+              },
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Evaluate animals to determine their temperaments, abilities, or aptitude for training.",
+                "similarity": 0.17113055214449746,
+                "contribution": 0.01901450579383305
+              },
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Conduct training programs to develop or maintain desired animal behaviors for competition, entertainment, obedience, security, riding, or related purposes.",
+                "similarity": 0.07462685191018507,
+                "contribution": 0.008291872434465008
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "43-4051.00",
+            "title": "Customer Service Representatives",
+            "score": 0.044553851028442296,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Contact customers to respond to inquiries or to notify them of claim investigation results or any planned adjustments.",
+                "similarity": 0.13727263485958313,
+                "contribution": 0.015252514984398126
+              },
+              {
+                "evidence": "I chose how to respond when time was limited during competition.",
+                "task": "Contact customers to respond to inquiries or to notify them of claim investigation results or any planned adjustments.",
+                "similarity": 0.12469954526958701,
+                "contribution": 0.013855505029954113
+              },
+              {
+                "evidence": "I wrote and tested a Python application that validated input records.",
+                "task": "Complete contract forms, prepare change of address records, or issue service discontinuance orders, using computers.",
+                "similarity": 0.0753481584718251,
+                "contribution": 0.008372017607980568
+              }
+            ],
+            "contributing_task_count": 4
+          },
+          {
+            "code": "39-7011.00",
+            "title": "Tour Guides and Escorts",
+            "score": 0.04398060704687441,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I chose how to respond when time was limited during competition.",
+                "task": "Describe tour points of interest to group members, and respond to questions.",
+                "similarity": 0.20516624864881736,
+                "contribution": 0.022796249849868593
+              },
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Conduct educational activities for school children.",
+                "similarity": 0.1906592147730524,
+                "contribution": 0.02118435719700582
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "27-2021.00",
+            "title": "Athletes and Sports Competitors",
+            "score": 0.04397045521415971,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I chose how to respond when time was limited during competition.",
+                "task": "Assess performance following athletic competition, identifying strengths and weaknesses and making adjustments to improve future performance.",
+                "similarity": 0.19713417828526897,
+                "contribution": 0.021903797587252107
+              },
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Attend scheduled practice or training sessions.",
+                "similarity": 0.12101072584417298,
+                "contribution": 0.013445636204908108
+              },
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Maintain optimum physical fitness levels by training regularly, following nutrition plans, or consulting with health professionals.",
+                "similarity": 0.07758919279799548,
+                "contribution": 0.008621021421999497
+              }
+            ],
+            "contributing_task_count": 3
+          }
+        ]
+      },
+      "lsa": {
+        "scorable_evidence": [
+          "I chose how to respond when time was limited during competition.",
+          "I planned how to balance training with school commitments.",
+          "I wrote and tested a Python application that validated input records."
+        ],
+        "ignored_evidence": [
+          "I demonstrated a technique to a teammate during practice."
+        ],
+        "positive_occupations": 908,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.06658058895970823,
+          "median": 0.09547866088798296,
+          "p75": 0.1386552568766294,
+          "p95": 0.21363997377115845,
+          "max": 0.34238370925403666
+        },
+        "top_five": [
+          {
+            "code": "11-3131.00",
+            "title": "Training and Development Managers",
+            "score": 0.34238370925403666,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Evaluate instructor performance and the effectiveness of training programs, providing recommendations for improvement.",
+                "similarity": 0.8681501757477429,
+                "contribution": 0.09646113063863809
+              },
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Analyze training needs to develop new training programs or modify and improve existing programs.",
+                "similarity": 0.8256993308599369,
+                "contribution": 0.09174437009554853
+              },
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Conduct orientation sessions and arrange on-the-job training for new hires.",
+                "similarity": 0.8126708570171554,
+                "contribution": 0.09029676189079504
+              }
+            ],
+            "contributing_task_count": 7
+          },
+          {
+            "code": "13-1151.00",
+            "title": "Training and Development Specialists",
+            "score": 0.33318768110944286,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Evaluate modes of training delivery, such as in-person or virtual, to optimize training effectiveness, training costs, or environmental impacts.",
+                "similarity": 0.8595043537586654,
+                "contribution": 0.09550048375096282
+              },
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Offer specific training programs to help workers maintain or improve job skills.",
+                "similarity": 0.794068475067244,
+                "contribution": 0.0882298305630271
+              },
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Assess training needs through surveys, interviews with employees, focus groups, or consultation with managers, instructors, or customer representatives.",
+                "similarity": 0.5822946689767894,
+                "contribution": 0.0646994076640877
+              }
+            ],
+            "contributing_task_count": 9
+          },
+          {
+            "code": "43-6013.00",
+            "title": "Medical Secretaries and Administrative Assistants",
+            "score": 0.33010196281688065,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I wrote and tested a Python application that validated input records.",
+                "task": "Transmit correspondence or medical records by mail, e-mail, or fax.",
+                "similarity": 0.7341758737563242,
+                "contribution": 0.08157509708403601
+              },
+              {
+                "evidence": "I wrote and tested a Python application that validated input records.",
+                "task": "Maintain medical records, technical library, or correspondence files.",
+                "similarity": 0.7111169788350171,
+                "contribution": 0.07901299764833523
+              },
+              {
+                "evidence": "I chose how to respond when time was limited during competition.",
+                "task": "Answer telephones and direct calls to appropriate staff.",
+                "similarity": 0.42617351221432126,
+                "contribution": 0.047352612468257914
+              }
+            ],
+            "contributing_task_count": 9
+          },
+          {
+            "code": "11-9051.00",
+            "title": "Food Service Managers",
+            "score": 0.31184920720560255,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I chose how to respond when time was limited during competition.",
+                "task": "Investigate and resolve complaints regarding food quality, service, or accommodations.",
+                "similarity": 0.5599217471356694,
+                "contribution": 0.06221352745951882
+              },
+              {
+                "evidence": "I wrote and tested a Python application that validated input records.",
+                "task": "Maintain food and equipment inventories, and keep inventory records.",
+                "similarity": 0.5539226007677229,
+                "contribution": 0.0615469556408581
+              },
+              {
+                "evidence": "I wrote and tested a Python application that validated input records.",
+                "task": "Keep records required by government agencies regarding sanitation or food subsidies.",
+                "similarity": 0.5388277859870696,
+                "contribution": 0.059869753998563285
+              }
+            ],
+            "contributing_task_count": 9
+          },
+          {
+            "code": "27-2021.00",
+            "title": "Athletes and Sports Competitors",
+            "score": 0.29267613976799234,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Attend scheduled practice or training sessions.",
+                "similarity": 0.9457611181134156,
+                "contribution": 0.1050845686792684
+              },
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Assess performance following athletic competition, identifying strengths and weaknesses and making adjustments to improve future performance.",
+                "similarity": 0.4596293495369462,
+                "contribution": 0.05106992772632735
+              },
+              {
+                "evidence": "I planned how to balance training with school commitments.",
+                "task": "Exercise or practice under the direction of athletic trainers or professional coaches to develop skills, improve physical condition, or prepare for competitions.",
+                "similarity": 0.43764368473990556,
+                "contribution": 0.04862707608221173
+              }
+            ],
+            "contributing_task_count": 8
+          }
+        ]
+      }
+    },
+    "stage_five_D": {
+      "sports": [],
+      "tfidf": {
+        "scorable_evidence": [],
+        "ignored_evidence": [],
+        "positive_occupations": 0,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "top_five": []
+      },
+      "lsa": {
+        "scorable_evidence": [],
+        "ignored_evidence": [],
+        "positive_occupations": 0,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "top_five": []
+      }
+    },
+    "swimmer": {
+      "sports": [
+        "Swimming"
+      ],
+      "tfidf": {
+        "scorable_evidence": [
+          "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach."
+        ],
+        "ignored_evidence": [],
+        "positive_occupations": 47,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.021464025867006128,
+          "max": 0.1138133030455817
+        },
+        "top_five": [
+          {
+            "code": "51-4191.00",
+            "title": "Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",
+            "score": 0.1138133030455817,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Record times that parts are removed from furnaces to document that objects have attained specified temperatures for specified times.",
+                "similarity": 0.1746793819017612,
+                "contribution": 0.058226460633920396
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Remove parts from furnaces after specified times, and air dry or cool parts in water, oil brine, or other baths.",
+                "similarity": 0.09200472128948599,
+                "contribution": 0.03066824042982866
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Adjust controls to maintain temperatures and heating times, using thermal instruments and charts, dials and gauges of furnaces, and color of stock in furnaces to make setting determinations.",
+                "similarity": 0.07475580594549792,
+                "contribution": 0.02491860198183264
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "25-3041.00",
+            "title": "Tutors",
+            "score": 0.07782914054429341,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Assess students' progress throughout tutoring sessions.",
+                "similarity": 0.14108250085906748,
+                "contribution": 0.04702750028635583
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Participate in training and development sessions to improve tutoring practices or learn new tutoring techniques.",
+                "similarity": 0.09240492077381275,
+                "contribution": 0.030801640257937583
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "29-1129.01",
+            "title": "Art Therapists",
+            "score": 0.07506864817427862,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Design art therapy sessions or programs to meet client's goals or objectives.",
+                "similarity": 0.08588544162022073,
+                "contribution": 0.028628480540073574
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Conduct art therapy sessions, providing guided self-expression experiences to help clients recover from, or cope with, cognitive, emotional, or physical impairments.",
+                "similarity": 0.0713196006470368,
+                "contribution": 0.02377320021567893
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Talk with clients during art or other therapy sessions to build rapport, acknowledge their progress, or reflect upon their reactions to the artistic process.",
+                "similarity": 0.06800090225557835,
+                "contribution": 0.022666967418526116
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "33-1011.00",
+            "title": "First-Line Supervisors of Correctional Officers",
+            "score": 0.0710025369885876,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Take, receive, or check periodic inmate counts.",
+                "similarity": 0.21300761096576284,
+                "contribution": 0.0710025369885876
+              }
+            ],
+            "contributing_task_count": 1
+          },
+          {
+            "code": "33-3012.00",
+            "title": "Correctional Officers and Jailers",
+            "score": 0.06984103140964835,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Conduct head counts to ensure that each prisoner is present.",
+                "similarity": 0.20952309422894508,
+                "contribution": 0.06984103140964835
+              }
+            ],
+            "contributing_task_count": 1
+          }
+        ]
+      },
+      "lsa": {
+        "scorable_evidence": [
+          "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach."
+        ],
+        "ignored_evidence": [],
+        "positive_occupations": 899,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.08044677030382777,
+          "median": 0.1353232301671204,
+          "p75": 0.1968135235999088,
+          "p95": 0.30815374769809223,
+          "max": 0.5522903113351324
+        },
+        "top_five": [
+          {
+            "code": "19-4031.00",
+            "title": "Chemical Technicians",
+            "score": 0.5522903113351324,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Conduct chemical or physical laboratory tests to assist scientists in making qualitative or quantitative analyses of solids, liquids, or gaseous materials.",
+                "similarity": 0.6617215415067066,
+                "contribution": 0.2205738471689022
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Set up and conduct chemical experiments, tests, and analyses, using techniques such as chromatography, spectroscopy, physical or chemical separation techniques, or microscopy.",
+                "similarity": 0.6293461399610057,
+                "contribution": 0.20978204665366856
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Compile and interpret results of tests and analyses.",
+                "similarity": 0.36580325253768475,
+                "contribution": 0.12193441751256158
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "29-2057.00",
+            "title": "Ophthalmic Medical Technicians",
+            "score": 0.47792571808646317,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Conduct tonometry or tonography tests to measure intraocular pressure.",
+                "similarity": 0.6244245764977198,
+                "contribution": 0.20814152549923992
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Measure visual acuity, including near, distance, pinhole, or dynamic visual acuity, using appropriate tests.",
+                "similarity": 0.41862357698948605,
+                "contribution": 0.13954119232982867
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Take anatomical or functional ocular measurements of the eye or surrounding tissue, such as axial length measurements.",
+                "similarity": 0.3907290007721838,
+                "contribution": 0.1302430002573946
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "29-2099.05",
+            "title": "Ophthalmic Medical Technologists",
+            "score": 0.47792571808646317,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Conduct tonometry or tonography tests to measure intraocular pressure.",
+                "similarity": 0.6244245764977198,
+                "contribution": 0.20814152549923992
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Measure visual acuity, including near, distance, pinhole, or dynamic visual acuity, using appropriate tests.",
+                "similarity": 0.41862357698948605,
+                "contribution": 0.13954119232982867
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Take anatomical or functional ocular measurements, such as axial length measurements, of the eye or surrounding tissue.",
+                "similarity": 0.3907290007721838,
+                "contribution": 0.1302430002573946
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "29-1129.01",
+            "title": "Art Therapists",
+            "score": 0.4565316409871806,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Conduct art therapy sessions, providing guided self-expression experiences to help clients recover from, or cope with, cognitive, emotional, or physical impairments.",
+                "similarity": 0.6635167148770376,
+                "contribution": 0.22117223829234584
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Talk with clients during art or other therapy sessions to build rapport, acknowledge their progress, or reflect upon their reactions to the artistic process.",
+                "similarity": 0.43765060106256676,
+                "contribution": 0.14588353368752224
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Design art therapy sessions or programs to meet client's goals or objectives.",
+                "similarity": 0.2684276070219377,
+                "contribution": 0.08947586900731255
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "29-2012.00",
+            "title": "Medical and Clinical Laboratory Technicians",
+            "score": 0.4172392299922794,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Conduct blood tests for transfusion purposes and perform blood counts.",
+                "similarity": 0.5892140701487717,
+                "contribution": 0.19640469004959055
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Conduct chemical analyses of body fluids, such as blood or urine, using microscope or automatic analyzer to detect abnormalities or diseases and enter findings into computer.",
+                "similarity": 0.3970780446167129,
+                "contribution": 0.13235934820557096
+              },
+              {
+                "evidence": "I recorded lap times and stroke counts, compared the measurements across sessions, and reported the trend to my coach.",
+                "task": "Examine cells stained with dye to locate abnormalities.",
+                "similarity": 0.2654255752113537,
+                "contribution": 0.08847519173711789
+              }
+            ],
+            "contributing_task_count": 3
+          }
+        ]
+      }
+    },
+    "swimmer_paraphrase": {
+      "sports": [
+        "Swimming"
+      ],
+      "tfidf": {
+        "scorable_evidence": [
+          "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach."
+        ],
+        "ignored_evidence": [],
+        "positive_occupations": 51,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.028393519702815093,
+          "max": 0.27620258232045947
+        },
+        "top_five": [
+          {
+            "code": "47-5051.00",
+            "title": "Rock Splitters, Quarry",
+            "score": 0.27620258232045947,
+            "task_count": 4,
+            "contributions": [
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Locate grain line patterns to determine how rocks will split when cut.",
+                "similarity": 0.3484685491792416,
+                "contribution": 0.1742342745896208
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Insert wedges and feathers into holes, and drive wedges with sledgehammers to split stone sections from masses.",
+                "similarity": 0.20393661546167735,
+                "contribution": 0.10196830773083868
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "51-4191.00",
+            "title": "Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",
+            "score": 0.14774618632828512,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Record times that parts are removed from furnaces to document that objects have attained specified temperatures for specified times.",
+                "similarity": 0.22675919084635668,
+                "contribution": 0.07558639694878555
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Remove parts from furnaces after specified times, and air dry or cool parts in water, oil brine, or other baths.",
+                "similarity": 0.11943548188979515,
+                "contribution": 0.03981182729659838
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Adjust controls to maintain temperatures and heating times, using thermal instruments and charts, dials and gauges of furnaces, and color of stock in furnaces to make setting determinations.",
+                "similarity": 0.09704388624870361,
+                "contribution": 0.0323479620829012
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "51-6092.00",
+            "title": "Fabric and Apparel Patternmakers",
+            "score": 0.1263107830861061,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Make adjustments to patterns after fittings.",
+                "similarity": 0.15749022900028448,
+                "contribution": 0.052496743000094825
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Compute dimensions of patterns according to sizes, considering stretching of material.",
+                "similarity": 0.1262640795266854,
+                "contribution": 0.04208802650889513
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Mark samples and finished patterns with information, such as garment size, section, style, identification, and sewing instructions.",
+                "similarity": 0.09517804073134851,
+                "contribution": 0.03172601357711617
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "51-4071.00",
+            "title": "Foundry Mold and Coremakers",
+            "score": 0.11590943830952999,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Sprinkle or spray parting agents onto patterns and mold sections to facilitate removal of patterns from molds.",
+                "similarity": 0.14559126794300148,
+                "contribution": 0.04853042264766716
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Position patterns inside mold sections, and clamp sections together.",
+                "similarity": 0.12077533974425378,
+                "contribution": 0.040258446581417924
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Form and assemble slab cores around patterns, and position wire in mold sections to reinforce molds, using hand tools and glue.",
+                "similarity": 0.08136170724133472,
+                "contribution": 0.027120569080444905
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "51-7032.00",
+            "title": "Patternmakers, Wood",
+            "score": 0.11340601403612134,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Divide patterns into sections according to shapes of castings to facilitate removal of patterns from molds.",
+                "similarity": 0.1459862406625897,
+                "contribution": 0.04866208022086323
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Verify dimensions of completed patterns, using templates, straightedges, calipers, or protractors.",
+                "similarity": 0.09749164666582576,
+                "contribution": 0.03249721555527525
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Lay out patterns on wood stock and draw outlines of units, sectional patterns, or full-scale mock-ups of products, based on blueprint specifications and sketches, and using marking and measuring devices.",
+                "similarity": 0.0967401547799486,
+                "contribution": 0.03224671825998286
+              }
+            ],
+            "contributing_task_count": 3
+          }
+        ]
+      },
+      "lsa": {
+        "scorable_evidence": [
+          "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach."
+        ],
+        "ignored_evidence": [],
+        "positive_occupations": 905,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.07102199098538235,
+          "median": 0.1291456767902264,
+          "p75": 0.21681751871521937,
+          "p95": 0.40922807763624575,
+          "max": 0.6905332094065658
+        },
+        "top_five": [
+          {
+            "code": "47-2142.00",
+            "title": "Paperhangers",
+            "score": 0.6905332094065658,
+            "task_count": 2,
+            "contributions": [
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Place strips or sections of paper on surfaces, aligning section edges and patterns.",
+                "similarity": 0.6905332094065658,
+                "contribution": 0.6905332094065658
+              }
+            ],
+            "contributing_task_count": 1
+          },
+          {
+            "code": "51-4071.00",
+            "title": "Foundry Mold and Coremakers",
+            "score": 0.6621200607182283,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Position patterns inside mold sections, and clamp sections together.",
+                "similarity": 0.7216234184642969,
+                "contribution": 0.24054113948809897
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Sprinkle or spray parting agents onto patterns and mold sections to facilitate removal of patterns from molds.",
+                "similarity": 0.637590542851501,
+                "contribution": 0.2125301809505003
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Position cores into lower sections of molds, and reassemble molds for pouring.",
+                "similarity": 0.6271462208388872,
+                "contribution": 0.20904874027962905
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "47-5032.00",
+            "title": "Explosives Workers, Ordnance Handling Experts, and Blasters",
+            "score": 0.640926100829825,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Mark patterns, locations, and depths of charge holes for drilling, and issue drilling instructions.",
+                "similarity": 0.7595137604327102,
+                "contribution": 0.2531712534775701
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Tie specified lengths of delaying fuses into patterns in order to time sequences of explosions.",
+                "similarity": 0.6380571954106905,
+                "contribution": 0.21268573180356348
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Insert, pack, and pour explosives, such as dynamite, ammonium nitrate, black powder, or slurries into blast holes; then shovel drill cuttings, admit water into boreholes, and tamp material to compact charges.",
+                "similarity": 0.5252073466460745,
+                "contribution": 0.17506911554869148
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "47-2041.00",
+            "title": "Carpet Installers",
+            "score": 0.6350862966642676,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Roll out, measure, mark, and cut carpeting to size with a carpet knife, following floor sketches and allowing extra carpet for final fitting.",
+                "similarity": 0.7103382251815812,
+                "contribution": 0.23677940839386039
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Cut and trim carpet to fit along wall edges, openings, and projections, finishing the edges with a wall trimmer.",
+                "similarity": 0.6255397607326189,
+                "contribution": 0.2085132535775396
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Cut carpet padding to size and install padding, following prescribed method.",
+                "similarity": 0.5693809040786031,
+                "contribution": 0.1897936346928677
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "47-2042.00",
+            "title": "Floor Layers, Except Carpet, Wood, and Hard Tiles",
+            "score": 0.5909587034833811,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Cut flooring material to fit around obstructions.",
+                "similarity": 0.6582846418893613,
+                "contribution": 0.21942821396312043
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Lay out, position, and apply shock-absorbing, sound-deadening, or decorative coverings to floors, walls, and cabinets, following guidelines to keep courses straight and create designs.",
+                "similarity": 0.5733596589396177,
+                "contribution": 0.1911198863132059
+              },
+              {
+                "evidence": "I tracked split times and strokes over several workouts, then explained which patterns were changing to our coach.",
+                "task": "Cut covering and foundation materials, according to blueprints and sketches.",
+                "similarity": 0.5412318096211642,
+                "contribution": 0.18041060320705474
+              }
+            ],
+            "contributing_task_count": 3
+          }
+        ]
+      }
+    },
+    "volleyball": {
+      "sports": [
+        "Volleyball"
+      ],
+      "tfidf": {
+        "scorable_evidence": [
+          "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique."
+        ],
+        "ignored_evidence": [],
+        "positive_occupations": 62,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.029600505108898133,
+          "max": 0.14949205917036093
+        },
+        "top_five": [
+          {
+            "code": "39-3012.00",
+            "title": "Gambling and Sports Book Writers and Runners",
+            "score": 0.14949205917036093,
+            "task_count": 3,
+            "contributions": [
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Collect cards or tickets from players.",
+                "similarity": 0.2242380887555414,
+                "contribution": 0.14949205917036093
+              }
+            ],
+            "contributing_task_count": 1
+          },
+          {
+            "code": "15-1255.01",
+            "title": "Video Game Designers",
+            "score": 0.11995049329209805,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Develop and maintain design level documentation, including mechanics, guidelines, and mission outlines.",
+                "similarity": 0.1354507477227236,
+                "contribution": 0.045150249240907867
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Solicit, obtain, and integrate feedback from design and technical staff into original game design.",
+                "similarity": 0.12065028725648119,
+                "contribution": 0.04021676241882706
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Create core game features, including storylines, role-play mechanics, and character biographies for a new video game or game franchise.",
+                "similarity": 0.10375044489708936,
+                "contribution": 0.03458348163236312
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "39-3011.00",
+            "title": "Gambling Dealers",
+            "score": 0.10696292176506707,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Check to ensure that all players have placed bets before play begins.",
+                "similarity": 0.18605014227073463,
+                "contribution": 0.062016714090244875
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Deal cards to house hands, and compare these with players' hands to determine winners, as in black jack.",
+                "similarity": 0.1348386230244666,
+                "contribution": 0.04494620767482219
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "29-9093.00",
+            "title": "Surgical Assistants",
+            "score": 0.088803035215784,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Monitor and maintain aseptic technique throughout procedures.",
+                "similarity": 0.26640910564735204,
+                "contribution": 0.088803035215784
+              }
+            ],
+            "contributing_task_count": 1
+          },
+          {
+            "code": "25-2059.01",
+            "title": "Adapted Physical Education Specialists",
+            "score": 0.0884693163616507,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Provide students positive feedback to encourage them and help them develop an appreciation for physical education.",
+                "similarity": 0.12477006527316496,
+                "contribution": 0.041590021757721654
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Evaluate the motor needs of individual students to determine their need for adapted physical education services.",
+                "similarity": 0.07493434561052975,
+                "contribution": 0.024978115203509916
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Provide individual or small groups of students with adapted physical education instruction that meets desired physical needs or goals.",
+                "similarity": 0.0657035382012574,
+                "contribution": 0.021901179400419135
+              }
+            ],
+            "contributing_task_count": 3
+          }
+        ]
+      },
+      "lsa": {
+        "scorable_evidence": [
+          "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique."
+        ],
+        "ignored_evidence": [],
+        "positive_occupations": 898,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.09914447081704628,
+          "median": 0.15851283343868883,
+          "p75": 0.21929123178670235,
+          "p95": 0.31872735024260335,
+          "max": 0.48085928861093347
+        },
+        "top_five": [
+          {
+            "code": "25-2059.01",
+            "title": "Adapted Physical Education Specialists",
+            "score": 0.48085928861093347,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Provide students positive feedback to encourage them and help them develop an appreciation for physical education.",
+                "similarity": 0.5123853920919887,
+                "contribution": 0.17079513069732957
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Provide individual or small groups of students with adapted physical education instruction that meets desired physical needs or goals.",
+                "similarity": 0.49193125216175465,
+                "contribution": 0.1639770840539182
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Provide adapted physical education services to students with intellectual disabilities, autism, traumatic brain injury, orthopedic impairments, or other disabling condition.",
+                "similarity": 0.4382612215790572,
+                "contribution": 0.14608707385968572
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "27-2021.00",
+            "title": "Athletes and Sports Competitors",
+            "score": 0.42252506411916274,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Maintain optimum physical fitness levels by training regularly, following nutrition plans, or consulting with health professionals.",
+                "similarity": 0.4820396002851749,
+                "contribution": 0.16067986676172497
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Exercise or practice under the direction of athletic trainers or professional coaches to develop skills, improve physical condition, or prepare for competitions.",
+                "similarity": 0.46481255062298077,
+                "contribution": 0.1549375168743269
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Attend scheduled practice or training sessions.",
+                "similarity": 0.3207230414493327,
+                "contribution": 0.1069076804831109
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "27-2031.00",
+            "title": "Dancers",
+            "score": 0.40575106662109617,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Develop self-understanding of physical capabilities and limitations, and choose dance styles accordingly.",
+                "similarity": 0.4686429803544222,
+                "contribution": 0.1562143267848074
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Train, exercise, and attend dance classes to maintain high levels of technical proficiency, physical ability, and physical fitness.",
+                "similarity": 0.44895148213559033,
+                "contribution": 0.14965049404519676
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Study and practice dance moves required in roles.",
+                "similarity": 0.29965873737327603,
+                "contribution": 0.09988624579109201
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "29-2051.00",
+            "title": "Dietetic Technicians",
+            "score": 0.3954636564358257,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Plan menus or diets or guide individuals or families in food selection, preparation, or menu planning, based upon nutritional needs and established guidelines.",
+                "similarity": 0.4419286946836054,
+                "contribution": 0.14730956489453512
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Observe and monitor patient food intake and body weight, and report changes, progress, and dietary problems to dietician.",
+                "similarity": 0.39718467496262333,
+                "contribution": 0.13239489165420776
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Prepare a major meal, following recipes and determining group food quantities.",
+                "similarity": 0.3472775996612486,
+                "contribution": 0.11575919988708286
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "35-2015.00",
+            "title": "Cooks, Short Order",
+            "score": 0.38523127835636867,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Complete orders from steam tables, placing food on plates and serving customers at tables or counters.",
+                "similarity": 0.43138085471741616,
+                "contribution": 0.14379361823913872
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Restock kitchen supplies, rotate food, and stamp the time and date on food in coolers.",
+                "similarity": 0.3622046813623839,
+                "contribution": 0.12073489378746129
+              },
+              {
+                "evidence": "I demonstrated serve mechanics to first-year players, watched them practice and gave individual feedback on their technique.",
+                "task": "Grill, cook, and fry foods such as french fries, eggs, and pancakes.",
+                "similarity": 0.362108298989306,
+                "contribution": 0.12070276632976867
+              }
+            ],
+            "contributing_task_count": 3
+          }
+        ]
+      }
+    },
+    "volleyball_paraphrase": {
+      "sports": [
+        "Volleyball"
+      ],
+      "tfidf": {
+        "scorable_evidence": [
+          "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form."
+        ],
+        "ignored_evidence": [],
+        "positive_occupations": 122,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.033142130650428,
+          "max": 0.09319803966010842
+        },
+        "top_five": [
+          {
+            "code": "13-2082.00",
+            "title": "Tax Preparers",
+            "score": 0.09319803966010842,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Use all appropriate adjustments, deductions, and credits to keep clients' taxes to a minimum.",
+                "similarity": 0.1185853501587806,
+                "contribution": 0.039528450052926864
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Furnish taxpayers with sufficient information and advice to ensure correct tax form completion.",
+                "similarity": 0.09090326455401866,
+                "contribution": 0.030301088184672885
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Compute taxes owed or overpaid, using adding machines or personal computers, and complete entries on forms, following tax form instructions and tax tables.",
+                "similarity": 0.07010550426752606,
+                "contribution": 0.023368501422508684
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "35-3023.01",
+            "title": "Baristas",
+            "score": 0.0882725497397209,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Prepare or serve menu items, such as sandwiches or salads.",
+                "similarity": 0.1431940382363221,
+                "contribution": 0.04773134607877403
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Prepare or serve hot or cold beverages, such as coffee, espresso drinks, blended coffees, or teas.",
+                "similarity": 0.1216236109828406,
+                "contribution": 0.040541203660946865
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "27-2023.00",
+            "title": "Umpires, Referees, and Other Sports Officials",
+            "score": 0.08297519281406192,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Officiate at sporting events, games, or competitions, to maintain standards of play and to ensure that game rules are observed.",
+                "similarity": 0.1620808778022248,
+                "contribution": 0.05402695926740826
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Teach and explain the rules and regulations governing a specific sport.",
+                "similarity": 0.08684470063996097,
+                "contribution": 0.028948233546653657
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "35-3023.00",
+            "title": "Fast Food and Counter Workers",
+            "score": 0.07520881768596624,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Serve customers in eating places that specialize in fast service and inexpensive carry-out food.",
+                "similarity": 0.132056167010472,
+                "contribution": 0.044018722336823995
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Serve food, beverages, or desserts to customers in such settings as take-out counters of restaurants or lunchrooms, business or industrial establishments, hotel rooms, and cars.",
+                "similarity": 0.09357028604742675,
+                "contribution": 0.031190095349142247
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "51-4081.00",
+            "title": "Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",
+            "score": 0.07386290719793179,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Set up and operate machines, such as lathes, cutters, shears, borers, millers, grinders, presses, drills, or auxiliary machines, to make metallic and plastic workpieces.",
+                "similarity": 0.11649657497460053,
+                "contribution": 0.03883219165820018
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Select, install, and adjust alignment of drills, cutters, dies, guides, and holding devices, using templates, measuring instruments, and hand tools.",
+                "similarity": 0.10509214661919483,
+                "contribution": 0.03503071553973161
+              }
+            ],
+            "contributing_task_count": 2
+          }
+        ]
+      },
+      "lsa": {
+        "scorable_evidence": [
+          "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form."
+        ],
+        "ignored_evidence": [],
+        "positive_occupations": 908,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.10123436586382412,
+          "median": 0.15709274958168185,
+          "p75": 0.21675429639038862,
+          "p95": 0.35540582946040894,
+          "max": 0.5557714405117332
+        },
+        "top_five": [
+          {
+            "code": "51-6021.00",
+            "title": "Pressers, Textile, Garment, and Related Materials",
+            "score": 0.5557714405117332,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Lower irons, rams, or pressing heads of machines into position over material to be pressed.",
+                "similarity": 0.6209582096852018,
+                "contribution": 0.20698606989506724
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Remove finished pieces from pressing machines and hang or stack them for cooling, or forward them for additional processing.",
+                "similarity": 0.5423572042247643,
+                "contribution": 0.1807857347415881
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Operate steam, hydraulic, or other pressing machines to remove wrinkles from garments and flatwork items, or to shape, form, or patch articles.",
+                "similarity": 0.5039989076252337,
+                "contribution": 0.16799963587507788
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "51-9032.00",
+            "title": "Cutting and Slicing Machine Setters, Operators, and Tenders",
+            "score": 0.5179717014051675,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Start machines to verify setups, and make any necessary adjustments.",
+                "similarity": 0.7730718495186762,
+                "contribution": 0.2576906165062254
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Press buttons, pull levers, or depress pedals to start and operate cutting and slicing machines.",
+                "similarity": 0.4450224182147773,
+                "contribution": 0.14834080607159242
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Review work orders, blueprints, specifications, or job samples to determine components, settings, and adjustments for cutting and slicing machines.",
+                "similarity": 0.33582083648204897,
+                "contribution": 0.11194027882734965
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "51-6031.00",
+            "title": "Sewing Machine Operators",
+            "score": 0.49488389333264116,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Remove holding devices and finished items from machines.",
+                "similarity": 0.5686135739794999,
+                "contribution": 0.1895378579931666
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Position items under needles, using marks on machines, clamps, templates, or cloth as guides.",
+                "similarity": 0.5322837963166765,
+                "contribution": 0.17742793210555885
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Match cloth pieces in correct sequences prior to sewing them, and verify that dye lots and patterns match.",
+                "similarity": 0.3837543097017473,
+                "contribution": 0.12791810323391575
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "51-9161.00",
+            "title": "Computer Numerically Controlled Tool Operators",
+            "score": 0.4777263278946515,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Stop machines to remove finished workpieces or to change tooling, setup, or workpiece placement, according to required machining sequences.",
+                "similarity": 0.5325184230608133,
+                "contribution": 0.1775061410202711
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Listen to machines during operation to detect sounds such as those made by dull cutting tools or excessive vibration, and adjust machines to compensate for problems.",
+                "similarity": 0.49054651838687235,
+                "contribution": 0.16351550612895743
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Set up and operate computer-controlled machines or robots to perform one or more machine functions on metal or plastic workpieces.",
+                "similarity": 0.4101140422362689,
+                "contribution": 0.13670468074542297
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "51-4194.00",
+            "title": "Tool Grinders, Filers, and Sharpeners",
+            "score": 0.4733235419415127,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Monitor machine operations to determine whether adjustments are necessary, stopping machines when problems occur.",
+                "similarity": 0.5414066699263655,
+                "contribution": 0.18046888997545518
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Remove finished workpieces from machines and place them in boxes or on racks, setting aside pieces that are defective.",
+                "similarity": 0.5086439906990199,
+                "contribution": 0.1695479968996733
+              },
+              {
+                "evidence": "I showed novices how to serve, observed their drills, and suggested specific adjustments to their form.",
+                "task": "Set up and operate grinding or polishing machines to grind metal workpieces, such as dies, parts, and tools.",
+                "similarity": 0.3699199651991528,
+                "contribution": 0.12330665506638427
+              }
+            ],
+            "contributing_task_count": 3
+          }
+        ]
+      }
+    },
+    "minimal": {
+      "sports": [],
+      "tfidf": {
+        "scorable_evidence": [],
+        "ignored_evidence": [
+          "I played on a team."
+        ],
+        "positive_occupations": 0,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "top_five": []
+      },
+      "lsa": {
+        "scorable_evidence": [],
+        "ignored_evidence": [
+          "I played on a team."
+        ],
+        "positive_occupations": 0,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "top_five": []
+      }
+    },
+    "out_of_vocabulary": {
+      "sports": [],
+      "tfidf": {
+        "scorable_evidence": [],
+        "ignored_evidence": [
+          "Zqxv qvzzx jxqxv."
+        ],
+        "positive_occupations": 0,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "top_five": []
+      },
+      "lsa": {
+        "scorable_evidence": [],
+        "ignored_evidence": [
+          "Zqxv qvzzx jxqxv."
+        ],
+        "positive_occupations": 0,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "top_five": []
+      }
+    },
+    "unrelated_in_vocabulary": {
+      "sports": [],
+      "tfidf": {
+        "scorable_evidence": [
+          "The printed instructions explain how to change the color of the display."
+        ],
+        "ignored_evidence": [],
+        "positive_occupations": 156,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.0,
+          "median": 0.0,
+          "p75": 0.0,
+          "p95": 0.037094096353168224,
+          "max": 0.10548625541575075
+        },
+        "top_five": [
+          {
+            "code": "19-2041.01",
+            "title": "Climate Change Policy Analysts",
+            "score": 0.10548625541575075,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Make legislative recommendations related to climate change or environmental management, based on climate change policies, principles, programs, practices, and processes.",
+                "similarity": 0.1379746201156765,
+                "contribution": 0.04599154003855883
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Provide analytical support for policy briefs related to renewable energy, energy efficiency, or climate change.",
+                "similarity": 0.09686604817186553,
+                "contribution": 0.03228868272395517
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Prepare study reports, memoranda, briefs, testimonies, or other written materials to inform government or environmental groups on environmental issues, such as climate change.",
+                "similarity": 0.08161809795971024,
+                "contribution": 0.027206032653236747
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "41-3021.00",
+            "title": "Insurance Sales Agents",
+            "score": 0.09672785489189126,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Call on policyholders to deliver and explain policy, to analyze insurance program and suggest additions or changes, or to change beneficiaries.",
+                "similarity": 0.20192150115233487,
+                "contribution": 0.06730716705077829
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Explain features, advantages, and disadvantages of various policies to promote sale of insurance plans.",
+                "similarity": 0.08826206352333893,
+                "contribution": 0.029420687841112975
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "51-5111.00",
+            "title": "Prepress Technicians and Workers",
+            "score": 0.09387083899774934,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Generate prepress proofs in digital or other format to approximate the appearance of the final printed piece.",
+                "similarity": 0.1601145650556384,
+                "contribution": 0.053371521685212794
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Enter, position, and alter text size, using computers, to make up and arrange pages so that printed materials can be produced.",
+                "similarity": 0.12149795193760965,
+                "contribution": 0.040499317312536545
+              }
+            ],
+            "contributing_task_count": 2
+          },
+          {
+            "code": "27-1026.00",
+            "title": "Merchandise Displayers and Window Trimmers",
+            "score": 0.08052512663994693,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Change or rotate window displays, interior display areas, or signage to reflect changes in inventory or promotion.",
+                "similarity": 0.24157537991984082,
+                "contribution": 0.08052512663994693
+              }
+            ],
+            "contributing_task_count": 1
+          },
+          {
+            "code": "53-6021.00",
+            "title": "Parking Attendants",
+            "score": 0.0795024673554447,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Perform cash handling tasks, such as making change, balancing and recording cash drawer, or distributing tips.",
+                "similarity": 0.09186483489088845,
+                "contribution": 0.03062161163029615
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Explain and calculate parking charges, collect fees from customers, and respond to customer complaints.",
+                "similarity": 0.07568680056558652,
+                "contribution": 0.025228933521862174
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Take numbered tags from customers, locate vehicles, and deliver vehicles, or provide customers with instructions for locating vehicles.",
+                "similarity": 0.07095576660985912,
+                "contribution": 0.023651922203286373
+              }
+            ],
+            "contributing_task_count": 3
+          }
+        ]
+      },
+      "lsa": {
+        "scorable_evidence": [
+          "The printed instructions explain how to change the color of the display."
+        ],
+        "ignored_evidence": [],
+        "positive_occupations": 905,
+        "scores_including_zero": {
+          "min": 0.0,
+          "p25": 0.080423226971966,
+          "median": 0.13738089100401613,
+          "p75": 0.1992971662803388,
+          "p95": 0.3067598677817292,
+          "max": 0.4407897115973194
+        },
+        "top_five": [
+          {
+            "code": "41-2021.00",
+            "title": "Counter and Rental Clerks",
+            "score": 0.4407897115973194,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Explain rental fees, policies, and procedures.",
+                "similarity": 0.6388488906665671,
+                "contribution": 0.21294963022218905
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Compute charges for merchandise or services and receive payments.",
+                "similarity": 0.3534726457787562,
+                "contribution": 0.11782421525958539
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Advise customers on use and care of merchandise.",
+                "similarity": 0.33004759834663483,
+                "contribution": 0.11001586611554494
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "13-1023.00",
+            "title": "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
+            "score": 0.41096901785118084,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Formulate policies and procedures for bid proposals and procurement of goods and services.",
+                "similarity": 0.5998585622850523,
+                "contribution": 0.19995285409501742
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Write and review product specifications, maintaining a working technical knowledge of the goods or services to be purchased.",
+                "similarity": 0.32813920697067256,
+                "contribution": 0.10937973565689085
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Prepare purchase orders, solicit bid proposals, and review requisitions for goods and services.",
+                "similarity": 0.3049092842978178,
+                "contribution": 0.10163642809927259
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "13-1041.08",
+            "title": "Customs Brokers",
+            "score": 0.4104845332050494,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Prepare and process import and export documentation according to customs regulations, laws, or procedures.",
+                "similarity": 0.4633819996226098,
+                "contribution": 0.15446066654086993
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Classify goods according to tariff coding system.",
+                "similarity": 0.43279706485102565,
+                "contribution": 0.1442656882836752
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Calculate duty and tariff payments owed on shipments.",
+                "similarity": 0.3352745351415129,
+                "contribution": 0.1117581783805043
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "43-4031.00",
+            "title": "Court, Municipal, and License Clerks",
+            "score": 0.4047197178188982,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Answer inquiries from the general public regarding judicial procedures, court appearances, trial dates, adjournments, outstanding warrants, summonses, subpoenas, witness fees, or payment of fines.",
+                "similarity": 0.5112677159851011,
+                "contribution": 0.1704225719950337
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Examine legal documents submitted to courts for adherence to laws or court procedures.",
+                "similarity": 0.45517893808669563,
+                "contribution": 0.1517263126955652
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Record case dispositions, court orders, or arrangements made for payment of court fees.",
+                "similarity": 0.24771249938489795,
+                "contribution": 0.08257083312829931
+              }
+            ],
+            "contributing_task_count": 3
+          },
+          {
+            "code": "47-2053.00",
+            "title": "Terrazzo Workers and Finishers",
+            "score": 0.3982229353828683,
+            "task_count": 6,
+            "contributions": [
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Modify mixing, grouting, grinding, or cleaning procedures, according to type of installation or material used.",
+                "similarity": 0.579663675345715,
+                "contribution": 0.19322122511523832
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Measure designated amounts of ingredients for terrazzo or grout, according to standard formulas and specifications, using graduated containers and scales, and load ingredients into portable mixer.",
+                "similarity": 0.32547284940551274,
+                "contribution": 0.10849094980183757
+              },
+              {
+                "evidence": "The printed instructions explain how to change the color of the display.",
+                "task": "Cut metal division strips and press them into the terrazzo base for joints or changes of color to form designs or patterns or to help prevent cracks.",
+                "similarity": 0.2895322813973772,
+                "contribution": 0.09651076046579239
+              }
+            ],
+            "contributing_task_count": 3
+          }
+        ]
+      }
+    }
+  }
+}

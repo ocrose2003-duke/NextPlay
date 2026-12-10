@@ -1,0 +1,56 @@
+[data-testid="stAppViewContainer"]:has(.st-key-np_workspace) { background: #f2f1e8; }
+[data-testid="stApp"]:has(.st-key-np_workspace) :is([data-testid="stHeader"], [data-testid="stDecoration"]) { display: none; }
+[data-testid="stMainBlockContainer"]:has(.st-key-np_workspace) { padding: 0; max-width: none; }
+.st-key-np_workspace { gap: 0; }
+.st-key-np_identity_layout {
+    width: min(100%, 1680px);
+    margin: 0 auto;
+    padding: clamp(28px, 3vw, 52px) clamp(22px, 4.65vw, 82px) clamp(34px, 4vw, 67px);
+}
+.st-key-np_identity_layout [data-testid="stHorizontalBlock"] { gap: clamp(16px, 4.15vw, 76px); }
+.st-key-np_identity_fields [data-testid="stHorizontalBlock"] { gap: 14px; }
+.st-key-np_identity_fields .np-identity-title p {
+    margin: 0 0 11px;
+    color: #2443ef;
+    font: 650 .77rem/1.4 "SFMono-Regular", Consolas, monospace;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+}
+.st-key-np_identity_fields .np-identity-title h1 {
+    margin: 0;
+    padding: 0;
+    color: #171f19;
+    font: 400 clamp(2.9rem, 5.45vw, 6.6rem)/.99 "Impact", "Arial Narrow", sans-serif;
+    text-transform: uppercase;
+}
+.st-key-np_identity_fields [data-testid="stFileUploaderDropzone"] { background: #e6e8de; border: 1px solid #bfc2b4; border-radius: 0; }
+
+.st-key-np_identity_layout > [data-testid="stLayoutWrapper"] > [data-testid="stHorizontalBlock"] {
+    display: grid;
+    grid-template-columns: minmax(225px, .325fr) minmax(0, 1fr);
+    gap: clamp(30px, 4.15vw, 76px);
+}
+.st-key-np_identity_layout > [data-testid="stLayoutWrapper"] > [data-testid="stHorizontalBlock"] > [data-testid="stColumn"] {
+    min-width: 0;
+    width: auto;
+}
+.st-key-np_identity_fields :is([data-baseweb="input"], [data-baseweb="select"] > div,
+    [data-testid="stExpander"] details, [data-testid="stBaseButton-primary"]) {
+    border-radius: 0;
+}
+.st-key-np_identity_fields :is([data-baseweb="input"], [data-baseweb="select"] > div) {
+    background: #faf9f2;
+}
+.st-key-np_identity_fields [data-testid="stBaseButton-primary"] { background: #2443ef; }
+
+@media (max-width: 1000px) {
+    .st-key-np_identity_layout > [data-testid="stLayoutWrapper"] > [data-testid="stHorizontalBlock"] {
+        grid-template-columns: minmax(205px, .38fr) minmax(0, 1fr);
+        gap: 26px;
+    }
+}
+@media (max-width: 720px) {
+    .st-key-np_identity_layout > [data-testid="stLayoutWrapper"] > [data-testid="stHorizontalBlock"] {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

@@ -55,3 +55,18 @@ temp/
 *.swp
 *~
 .DS_Store
+
+# Original walkthrough recording
+Screen Recording 2026-12-09 at 8.19.31*.mov
+
+# Local review captures and workspace prototypes
+/.agents/
+/portfolio_assets/review/
+/portfolio_assets/EVIDENCE.md
+/integration_audit_*.png
+/occupational_exploration_*.png
+/workspace_live_*.png
+/workspace_overview_*.png
+/workspace_preview.py
+/original-file-list.txt
+/benchmark_v1_results.txt

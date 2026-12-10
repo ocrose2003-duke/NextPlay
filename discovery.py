@@ -4,6 +4,7 @@ import hashlib
 import json
 import logging
 import time
+from copy import deepcopy
 
 import streamlit as st
 from openai import OpenAIError
@@ -22,6 +23,7 @@ from experiences import prepare_athletic_enjoyment
 from profile_skills import build_matching_profile, decision_key, explicitly_denied
 
 from stage_five import render_career_groups, show_career_canvas
+from workspace_state import start_skill_review
 
 logger = logging.getLogger("nextplay")
 
@@ -134,6 +136,12 @@ def _skill_review(state):
     review = state.get("skill_review")
     if review is None or review["signature"] != signature:
         review = {"signature": signature, "status": "pending", "evidence": []}
+        if state.get("workspace_pending_review"):
+            decisions = state.get("skill_decisions", {})
+            review["evidence"] = [
+                entry for entry in state.get("active_skill_evidence", [])
+                if decisions.get(decision_key(entry["skill"], entry["evidence"]), {}).get("decision") == "Confirm"
+            ]
         state.skill_review = review
     if review["status"] == "pending":
         if any(turn["role"] == "user" and not turn.get("skipped")
@@ -141,9 +149,13 @@ def _skill_review(state):
             try:
                 careers = _career_matcher().careers
                 with st.spinner("Finding supported transferable skills…"):
-                    review["evidence"] = extract_skill_evidence(
+                    suggested = extract_skill_evidence(
                         "", skill_columns(careers), conversation=interpret_saved_turns(transcript), include_reason=True,
                     )
+                review["evidence"] = list({
+                    decision_key(entry["skill"], entry["evidence"]): entry
+                    for entry in [*review.get("evidence", []), *suggested]
+                }.values())
             except (OpenAIError, ValueError, OSError) as error:
                 logger.error("NextPlay skill review failed (%s)", type(error).__name__)
                 review["status"] = "error"
@@ -250,9 +262,34 @@ def show_skills():
                                 st.rerun()
                     if decision.get("last_review") == note:
                         st.info("This skill remains unconfirmed. Review the supporting evidence before confirming.")
-    state.confirmed_skills = list(_matching_profile(state, active, decisions)["confirmed"])
+    current = _matching_profile(state, active, decisions)
+    state.confirmed_skills = list(current["confirmed"])
     state.active_skill_evidence = active
-    _navigation(state, "drivers", "careers", "Discover careers")
+    if state.get("workspace_skill_review"):
+        applied = state.get("career_applied_profile")
+        if applied is not None and reasoning_fingerprint(current) != reasoning_fingerprint(applied):
+            state.workspace_pending_refresh = True
+        left, right = footer_columns()
+        if left.button("Back to My Profile", width="stretch"):
+            state.workspace_view = "skills"
+            state.pop("workspace_skill_review", None)
+            _go(state, "workspace")
+        if right.button("Refresh recommendations" if applied is not None else "See recommendations",
+                        type="primary", width="stretch"):
+            state.pop("workspace_skill_review", None)
+            state.pop("workspace_pending_review", None)
+            state.pop("workspace_pending_refresh", None)
+            _go(state, "careers")
+    elif state.get("workspace_pending_review"):
+        left, right = footer_columns()
+        if left.button("Back", width="stretch"):
+            _go(state, "drivers")
+        if right.button("Discover careers", width="stretch", type="primary"):
+            state.pop("workspace_pending_review", None)
+            state.pop("workspace_pending_refresh", None)
+            _go(state, "careers")
+    else:
+        _navigation(state, "drivers", "careers", "Discover careers")
 
 
 def show_careers():
@@ -263,9 +300,19 @@ def show_careers():
 
 def _show_careers():
     state = st.session_state
+    if state.get("workspace_pending_review") and state.get("career_applied_profile") is None:
+        start_skill_review(state)
+        st.rerun()
     entries = state.get("active_skill_evidence", state.get("skill_review", {}).get("evidence", []))
     decisions = state.get("skill_decisions", {})
     profile = _matching_profile(state, entries, decisions)
+    applied = state.get("career_applied_profile")
+    if state.get("workspace_pending_refresh") and applied is not None:
+        profile = applied
+    else:
+        if applied is None:
+            state.pop("workspace_pending_refresh", None)
+        state.career_applied_profile = deepcopy(profile)
     evidence = profile["confirmed"]
     interests = profile["work_interests"]
     topics = profile["outside_interests"]
@@ -286,22 +333,29 @@ def _show_careers():
         with st.spinner("Considering your experience and interests…"):
             state.career_hypotheses = propose_careers(engine, profile, request_status=request_status)
         state.career_reasoning_profile = fingerprint
+        state.pop("career_matches_cache", None)
         state.career_hypotheses_retry_after = (
             time.monotonic() + 60 if request_status.get("outcome") in {"failed", "invalid_response"} else None
         )
-    hypotheses = state.career_hypotheses
-    assessments = {}
-    baseline = engine.recommend(
-        evidence, interests, topics, education, limit=limit + 1, excluded=hidden,
-        additional_indices=[index for index, *_ in hypotheses], assessments=assessments, profile=profile,
-    )
-    expanded = evaluate_hypotheses(engine, hypotheses, assessments)
-    matches = merge_recommendations(baseline, expanded, hidden, matcher.careers[CODE])
-    if logger.isEnabledFor(logging.INFO):
-        logger.info("Career reranked: %s", {group: [matcher.careers.at[row[0], "Title"] for row in rows]
-                                          for group, rows in expanded.items()})
-        logger.info("Career displayed (title, agent cited): %s", {
-            group: [(matcher.careers.at[row[0], "Title"], row[2] is not None) for row in rows[:limit]]
-            for group, rows in matches.items()
-        })
+    cache_key = (fingerprint, limit, frozenset(hidden))
+    cached = state.get("career_matches_cache")
+    if cached and cached[0] == cache_key:
+        matches = cached[1]
+    else:
+        hypotheses = state.career_hypotheses
+        assessments = {}
+        baseline = engine.recommend(
+            evidence, interests, topics, education, limit=limit + 1, excluded=hidden,
+            additional_indices=[index for index, *_ in hypotheses], assessments=assessments, profile=profile,
+        )
+        expanded = evaluate_hypotheses(engine, hypotheses, assessments)
+        matches = merge_recommendations(baseline, expanded, hidden, matcher.careers[CODE])
+        state.career_matches_cache = (cache_key, matches)
+        if logger.isEnabledFor(logging.INFO):
+            logger.info("Career reranked: %s", {group: [matcher.careers.at[row[0], "Title"] for row in rows]
+                                              for group, rows in expanded.items()})
+            logger.info("Career displayed (title, agent cited): %s", {
+                group: [(matcher.careers.at[row[0], "Title"], row[2] is not None) for row in rows[:limit]]
+                for group, rows in matches.items()
+            })
     render_career_groups(matches, limit, matcher.careers, profile, feedback)

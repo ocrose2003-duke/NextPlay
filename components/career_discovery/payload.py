@@ -21,6 +21,21 @@ def _transfer(skill, quote, task, profile):
     }
 
 
+def occupation_payload(career):
+    """Catalog facts shared by recommendation and exploration details."""
+    tasks = career["Core Tasks"]
+    experience = career["Experience Category"]
+    return {
+        "code": str(career[CODE]),
+        "title": str(career["Title"]),
+        "description": str(career["Description"]) if pd.notna(career["Description"]) else "",
+        "typicalEducation": str(career["Typical Education"]) if pd.notna(career["Typical Education"]) else None,
+        "typicalExperience": ("None, most common survey response" if pd.notna(experience) and experience == 1
+                              else str(career["Typical Experience"]) if pd.notna(career["Typical Experience"]) else None),
+        "tasks": re.split(r"(?<=\.)\s+", str(tasks).strip())[:3] if pd.notna(tasks) and str(tasks).strip() else [],
+    }
+
+
 def career_payload(group, row, career, profile, feedback):
     index, readiness, connection = row
     confirmed = profile["confirmed"]
@@ -35,14 +50,10 @@ def career_payload(group, row, career, profile, feedback):
         evidence = {"label": "Reported action", "text": action, "task": task}
     else:
         evidence = None
-    tasks = career["Core Tasks"]
-    experience = career["Experience Category"]
-    description = str(career["Description"]) if pd.notna(career["Description"]) else ""
+    occupation = occupation_payload(career)
     return {
-        "code": str(career[CODE]),
-        "title": str(career["Title"]),
-        "description": description,
-        "summary": re.split(r"(?<=\.)\s+", description, maxsplit=1)[0],
+        **occupation,
+        "summary": re.split(r"(?<=\.)\s+", occupation["description"], maxsplit=1)[0],
         "group": group,
         "interested": feedback.get(index) == "Interested",
         "evidence": evidence,
@@ -59,9 +70,4 @@ def career_payload(group, row, career, profile, feedback):
         "preparation": [item for item in readiness.preparation if item != priority],
         "nextStep": readiness.next_step,
         "adjacent": readiness.adjacent,
-        "typicalEducation": str(career["Typical Education"]) if pd.notna(career["Typical Education"]) else None,
-        "typicalExperience": ("None, most common survey response" if pd.notna(experience) and experience == 1
-                              else str(career["Typical Experience"]) if pd.notna(career["Typical Experience"])
-                              else None),
-        "tasks": re.split(r"(?<=\.)\s+", str(tasks).strip())[:3] if pd.notna(tasks) and str(tasks).strip() else [],
     }

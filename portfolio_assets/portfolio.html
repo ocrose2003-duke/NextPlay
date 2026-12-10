@@ -1,0 +1,397 @@
+<div class="portfolio" id="overview">
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="mast frame">
+    <a class="wordmark" href="#overview" aria-label="NextPlay case study home">nextplay <span aria-hidden="true">↗</span></a>
+    <nav aria-label="Portfolio navigation">
+      <a href="#product">The product</a>
+      <a href="#chapters">Chapters</a>
+      <a href="#walkthrough">Access <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero frame" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="mono hero-kicker">Product case study <span></span> Duke University</p>
+        <h1 id="hero-heading">WHAT'S<br><em>NEXT?</em></h1>
+        <p class="hero-description">I built <strong>NextPlay</strong> to help athletes identify the skills they use in sport and find careers where those skills matter.</p>
+        <div class="hero-links">
+          <a class="button" href="$hero_app">Try NextPlay <span aria-hidden="true">↗</span></a>
+          <a href="#walkthrough">Walkthrough</a>
+          <a href="$hero_source">Source</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <div class="showcase">
+          <div class="showcase-top mono"><span>NextPlay / Product interface</span><span aria-hidden="true">↗</span></div>
+          <div class="hero-image">
+            <img src="$career_discovery" width="1440" height="762" alt="Career Discovery screen with Market Research Analysts and Marketing Specialists selected as a stretch opportunity">
+          </div>
+          <img class="hero-inset" src="$workspace" width="1440" height="960" alt="My Profile workspace showing one confirmed skill and two saved careers">
+        </div>
+        <figcaption class="mono"><span>Career Discovery + My Profile</span><span>Application captures</span></figcaption>
+      </figure>
+    </section>
+
+    <div class="project-strip"><div class="frame project-meta mono">
+      <span><b>Olivia Rose</b> / Design &amp; engineering</span>
+      <span>Duke University graduate engineering project</span>
+    </div></div>
+
+    <dl class="stat-strip frame">
+      <div><dt>$occupation_count</dt><dd>occupations in the prepared catalog</dd></div>
+      <div><dt>$feature_count <span>→</span> $pca_dimensions</dt><dd>O*NET ratings to PCA dimensions</dd></div>
+      <div><dt>$case_count</dt><dd>historical LLM benchmark cases</dd></div>
+    </dl>
+
+    <section class="intro frame" id="product" aria-labelledby="product-heading">
+      <div class="intro-lead">
+        <p class="mono section-label">01 / Product &amp; problem</p>
+        <h2 id="product-heading">THE WORK<br>TRANSLATES.</h2>
+      </div>
+      <div class="intro-copy">
+        <p class="statement">It can be hard to explain how a skill you use in sport applies to a job.</p>
+        <p>I designed the flow to start with something an athlete did. NextPlay shows the evidence behind each suggested skill so athletes can decide what to confirm. They can then explore careers that use those skills and see what preparation usually involves.</p>
+      </div>
+    </section>
+
+    <section class="chapter-index" id="chapters" aria-labelledby="chapter-heading">
+      <div class="frame chapters">
+        <div><p class="mono section-label">Case study index</p><h2 id="chapter-heading">THE PLAYBOOK.</h2></div>
+        <ol>
+          <li><a href="#product"><span>01</span> Product &amp; problem <b aria-hidden="true">↗</b></a></li>
+          <li><a href="#journey"><span>02</span> Athlete journey <b aria-hidden="true">↗</b></a></li>
+          <li><a href="#system"><span>03</span> System &amp; data <b aria-hidden="true">↗</b></a></li>
+          <li><a href="#experiments"><span>04</span> Traditional ML experiments <b aria-hidden="true">↗</b></a></li>
+          <li><a href="#benchmark"><span>05</span> LLM benchmark <b aria-hidden="true">↗</b></a></li>
+          <li><a href="#iteration"><span>06</span> Design iteration <b aria-hidden="true">↗</b></a></li>
+          <li><a href="#walkthrough"><span>07</span> Walkthrough &amp; project access <b aria-hidden="true">↗</b></a></li>
+          <li><a href="#resources"><span>08</span> Reflection &amp; resources <b aria-hidden="true">↗</b></a></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="chapter frame" id="journey" aria-labelledby="journey-heading">
+      <header class="chapter-heading">
+        <div><p class="mono section-label">02 / Athlete journey</p><h2 id="journey-heading">START WITH<br>AN ACTION.</h2></div>
+        <div><p class="chapter-deck">One survey project takes a sample athlete from skill review to saving a career in My Profile.</p><p class="capture-note">For this example, I mocked the LLM to return one skill suggestion and no career proposals. Matching, evidence checks, PCA exploration, and session state ran in the full app.</p></div>
+      </header>
+      <div class="journey-player">
+        <nav class="journey-nav" aria-label="Walkthrough steps">
+          <button type="button" data-step="0" aria-pressed="true">01 <span>Experience</span></button>
+          <button type="button" data-step="1" aria-pressed="false">02 <span>Evidence</span></button>
+          <button type="button" data-step="2" aria-pressed="false">03 <span>Directions</span></button>
+          <button type="button" data-step="3" aria-pressed="false">04 <span>Explore</span></button>
+          <button type="button" data-step="4" aria-pressed="false">05 <span>Save</span></button>
+          <button type="button" data-step="5" aria-pressed="false">06 <span>Workspace</span></button>
+        </nav>
+        <div class="journey-panels" aria-live="polite">
+          <article data-panel="0">
+            <img loading="lazy" src="$experience" width="1440" height="810" alt="NextPlay background form with the survey analysis experience entered">
+            <div><p class="mono section-label">01 / Reported action</p><h3>Start with what you did.</h3><blockquote>“I analyzed survey data to identify patterns and reported the findings to my team.”</blockquote></div>
+          </article>
+          <article data-panel="1" hidden>
+            <img loading="lazy" src="$evidence" width="1440" height="670" alt="Skill review page showing Critical Thinking, the supporting survey quote, and the selected Confirm control">
+            <div><p class="mono section-label">02 / Athlete review</p><h3>Check the evidence.</h3><p>The mock suggests Critical Thinking and quotes the athlete’s own words. The athlete checks the quote and confirms the skill.</p></div>
+          </article>
+          <article data-panel="2" hidden>
+            <img loading="lazy" src="$career_discovery" width="1440" height="762" alt="Career Discovery showing Market Research Analysts and Marketing Specialists under Stretch Opportunities">
+            <div><p class="mono section-label">03 / Career Discovery</p><h3>Consider a direction.</h3><p>Market Research Analysts and Marketing Specialists appears as a Stretch Opportunity. NextPlay shows why the role surfaced and what preparation it typically requires.</p></div>
+          </article>
+          <article data-panel="3" hidden>
+            <img loading="lazy" src="$explore" width="1440" height="828" alt="Explore Similar Careers showing the four occupations returned by fitted PCA">
+            <div><p class="mono section-label">04 / Occupational exploration</p><h3>Follow a connection.</h3><p>Mark the career as Interested to see four related occupations. Business Intelligence Analysts appears first in this session.</p></div>
+          </article>
+          <article data-panel="4" hidden>
+            <img loading="lazy" src="$saved" width="1440" height="884" alt="Saved Careers lists Market Research Analysts separately from the explored Business Intelligence Analysts occupation">
+            <div><p class="mono section-label">05 / Save a pathway</p><h3>Save it for later.</h3><p>Business Intelligence Analysts appears under Explored occupations because it came from occupational similarity. It carries no personal readiness assessment.</p></div>
+          </article>
+          <article data-panel="5" hidden>
+            <img loading="lazy" src="$workspace" width="1440" height="960" alt="Workspace overview with one confirmed skill, two saved careers, and a next move">
+            <div><p class="mono section-label">06 / My Profile</p><h3>Pick up where you left off.</h3><p>My Profile keeps the confirmed skill and both saved careers in one place. The athlete can return to their experiences, skills, and action plan during the session.</p></div>
+          </article>
+        </div>
+        <p class="journey-tip mono">Select a step to see it in the app.</p>
+      </div>
+    </section>
+
+    <section class="system-band" id="system" aria-labelledby="system-heading">
+      <div class="chapter frame">
+        <header class="chapter-heading">
+          <div><p class="mono section-label">03 / System &amp; data</p><h2 id="system-heading">FROM EVIDENCE<br>TO OPTIONS.</h2></div>
+          <p class="chapter-deck">I built a deterministic ranking first and added an optional path for LLM proposals. Both paths check evidence and readiness before a career is shown.</p>
+        </header>
+        <figure class="system-map">
+          <figcaption class="architecture-key">
+            <span class="mono">Runtime architecture</span>
+            <ul aria-label="Diagram legend">
+              <li><i class="key-human"></i> Human interaction</li>
+              <li><i class="key-code"></i> Deterministic processing</li>
+              <li><i class="key-llm"></i> LLM operation</li>
+              <li><i class="key-data"></i> Service or data resource</li>
+              <li><i class="key-pca"></i> Fitted traditional ML</li>
+            </ul>
+          </figcaption>
+          <div class="architecture">
+            <svg class="architecture-wires" aria-hidden="true" focusable="false"></svg>
+
+            <section class="architecture-stage" aria-labelledby="arch-input-title">
+              <h3 class="architecture-stage-label mono" id="arch-input-title">01 / Input &amp; Interaction</h3>
+              <div class="architecture-inputs">
+                <div class="arch-node arch-human" data-node="athletic"><h4>Athletic experiences</h4><p>Reported actions and examples</p></div>
+                <div class="arch-node arch-human" data-node="education"><h4>Education &amp; résumé</h4><p>Academic, work and other experience</p></div>
+                <div class="arch-node arch-human" data-node="interests"><h4>Career interests</h4><p>Work activities and outside topics</p></div>
+              </div>
+              <div class="arch-node arch-hub" data-node="orchestration">
+                <h4>Streamlit application <span>·</span> Agentic orchestration</h4>
+                <p>Guided intake and session state. Python controls optional follow-ups, model calls, review, and what reaches the interface.</p>
+                <p class="arch-module">app.py · experiences.py · discovery.py</p>
+              </div>
+            </section>
+
+            <section class="architecture-stage" aria-labelledby="arch-skill-title">
+              <h3 class="architecture-stage-label mono" id="arch-skill-title">02 / Skill Discovery</h3>
+              <div class="architecture-skill-grid">
+                <div class="arch-node arch-llm" data-node="extract">
+                  <h4>LLM skill extraction</h4>
+                  <p>Interpret athlete-reported actions using the O*NET vocabulary. Return structured labels, verbatim evidence, and possible or demonstrated support. The prompt instructs the model to respect denials.</p>
+                  <p class="arch-module">agent.py · extract_skill_evidence()</p>
+                </div>
+                <aside class="arch-node arch-resource" data-node="api">
+                  <p class="arch-tag mono">External service</p><h4>OpenAI API</h4><p><code>gpt-4o-mini</code> for skill extraction and career proposals.</p>
+                </aside>
+                <div class="arch-node" data-node="ground">
+                  <h4>Evidence &amp; grounding checks</h4>
+                  <p>Require canonical skill labels and traceable evidence from user actions. Apply stricter checks to evidence that comes only from selected options.</p>
+                  <p class="arch-module">agent.py · discovery._skill_review()</p>
+                </div>
+                <aside class="arch-node arch-resource" data-node="catalog">
+                  <p class="arch-tag mono">Prepared data</p><h4>O*NET occupation catalog</h4>
+                  <p>$occupation_count occupations, $feature_count ratings, task statements, skill taxonomy, and typical education and experience.</p>
+                  <p class="arch-module">nextplay_careers_ml.csv</p>
+                </aside>
+                <div class="arch-node arch-human" data-node="review">
+                  <h4>Human-in-the-loop review</h4>
+                  <p>The athlete confirms skills, corrects evidence, or leaves suggestions unconfirmed.</p>
+                  <p class="arch-module">discovery.py · show_skills()</p>
+                </div>
+              </div>
+              <div class="arch-node arch-hub arch-profile" data-node="profile">
+                <h4>Structured athlete profile</h4>
+                <p>Confirmed skills and evidence · reported actions · explicit denials · interests · education</p>
+                <p class="arch-module">profile_skills.py · build_matching_profile()</p>
+              </div>
+            </section>
+
+            <section class="architecture-stage" aria-labelledby="arch-hybrid-title">
+              <h3 class="architecture-stage-label mono" id="arch-hybrid-title">03 / Hybrid Career Discovery</h3>
+              <div class="arch-node arch-hub" data-node="coordinate">
+                <h4>Career discovery orchestration</h4>
+                <p>Use the structured profile and eligible O*NET catalog. Run the baseline, request proposals when there is a confirmed skill or interest signal, and assess the proposed occupations alongside the baseline pool.</p>
+                <p class="arch-module">discovery.py · _show_careers()</p>
+              </div>
+              <div class="architecture-hybrid">
+                <div class="arch-node" data-node="match">
+                  <p class="arch-tag mono">A / Baseline</p><h4>Deterministic career matching</h4>
+                  <p>Job Zones 2–4. Initial scoring uses 65% confirmed skills and 35% interests when both signals are present.</p>
+                  <p class="arch-module">career_matching.py · CareerMatcher.score()</p>
+                </div>
+                <div class="arch-node arch-llm" data-node="propose">
+                  <p class="arch-tag mono">B / Optional expansion</p><h4>LLM career proposals</h4>
+                  <p>Send eligible occupation codes, athlete evidence and interest IDs, and preview tasks through the OpenAI API. Return candidates with cited signals and tasks.</p>
+                  <p class="arch-module">career_reasoning.propose_careers() · agent.reason_about_careers()</p>
+                </div>
+                <div class="arch-node" data-node="baseline">
+                  <h4>Readiness &amp; baseline ranking</h4>
+                  <p>Check preparation and action-to-task parallels. Rescore for profile-specific evidence, then diversify within readiness groups.</p>
+                  <p class="arch-module">career_decisions.py · CareerDecisionEngine.recommend()</p>
+                </div>
+                <div class="arch-node" data-node="validate">
+                  <h4>Validate proposed careers</h4>
+                  <p>Check occupation code, title and signal ID. Ground the task by offered task ID or local TF-IDF and concept matching. Use shared assessments to enforce evidence and readiness gates.</p>
+                  <p class="arch-module">career_reasoning.py · propose_careers() · evaluate_hypotheses()</p>
+                </div>
+                <div class="arch-node arch-resource arch-embedding" data-node="embeddings">
+                  <p class="arch-tag mono">Saved artifact · ranking input</p><h4>Occupation embeddings</h4>
+                  <p>Aligned by SOC code and title. Cosine similarity and SOC family diversify the baseline and validated proposals.</p>
+                  <p class="arch-module">nextplay_embeddings.npy · nextplay_embedding_lookup.csv</p>
+                </div>
+              </div>
+              <div class="arch-node arch-hub" data-node="merge">
+                <h4>Merge, rank &amp; apply safeguards</h4>
+                <p>Combine validated proposals with baseline results by readiness group. Keep dismissals out, deduplicate, and fall back to the baseline when no proposals qualify.</p>
+                <p class="arch-module">career_reasoning.py · merge_recommendations()</p>
+              </div>
+              <div class="arch-node arch-hub arch-human" data-node="directions">
+                <h4>Personalized career directions</h4>
+                <p>Strong Starting Points · Transferable Pathways · Stretch Opportunities</p>
+                <p class="arch-module">stage_five.py · render_career_groups()</p>
+              </div>
+            </section>
+
+            <div class="architecture-downstream">
+              <section class="architecture-stage" aria-labelledby="arch-workspace-title">
+                <h3 class="architecture-stage-label mono" id="arch-workspace-title">04 / Continued Engagement</h3>
+                <div class="arch-node arch-human" data-node="workspace">
+                  <h4>Athlete workspace</h4>
+                  <p>Revisit experiences and confirmed skills, keep saved recommendations and explored occupations, and track actions in this session.</p>
+                  <p class="arch-module">workspace.py · workspace_state.py</p>
+                </div>
+              </section>
+              <section class="architecture-stage" aria-labelledby="arch-pca-title">
+                <h3 class="architecture-stage-label mono" id="arch-pca-title">05 / Traditional ML</h3>
+                <div class="arch-node arch-human" data-node="interested"><h4>Athlete marks a career Interested</h4></div>
+                <div class="arch-node arch-pca" data-node="pca">
+                  <h4>PCA-powered career exploration</h4>
+                  <p>$feature_count occupation ratings → fitted StandardScaler → $pca_dimensions PCA components → L2 normalization → cosine similarity.</p>
+                  <p>Filter by Job Zone, title family, dismissals, and explainable shared attributes. Return related occupations separately from personal rankings.</p>
+                  <p class="arch-module">stage_five.exploration_payload() · career_exploration.py</p>
+                </div>
+                <aside class="arch-node arch-resource" data-node="fitted">
+                  <p class="arch-tag mono">Fitted artifact · exploration input</p><h4>StandardScaler + PCA bundle</h4>
+                  <p>Check feature alignment and artifact checksum before loading.</p>
+                  <p class="arch-module">models/occupational_diversity/v1/model.joblib</p>
+                </aside>
+              </section>
+            </div>
+          </div>
+        </figure>
+        <details class="reading"><summary>Dataset provenance and model boundaries</summary><p>The prepared catalog joins occupations by O*NET-SOC code. It contains titles, descriptions, core tasks, and preparation fields. Its model inputs are 10 essential skills, 25 transferable skills, 52 abilities, and 41 work activities. The separately saved embedding matrix has 1,016 rows with 1,536 values each. The loader aligns occupations by code and checks the titles. I could not verify the original O*NET release, the notebook used to join the files, or the embedding settings. The prepared CSV and fitted metadata preserve the snapshot used for the experiments.</p><p>Career Discovery can rank occupations without LLM proposals. Proposals that fail validation are excluded. The production ranker uses occupation embeddings to diversify results. PCA and K-Means are outside the personalized ranker.</p></details>
+      </div>
+    </section>
+
+    <section class="chapter frame" id="experiments" aria-labelledby="experiments-heading">
+      <header class="chapter-heading">
+        <div><p class="mono section-label">04 / Traditional ML experiments</p><h2 id="experiments-heading">FIND THE RIGHT<br>JOB FOR ML.</h2></div>
+        <p class="chapter-deck">I kept both ranking experiments offline and used PCA to find related occupations after an athlete marks a career Interested.</p>
+      </header>
+      <ol class="experiment-route">
+        <li><span class="mono">01 / Offline</span><b>Task search</b></li>
+        <li><span class="mono">02 / Offline</span><b>Diversity reranking</b></li>
+        <li><span class="mono">03 / In the app</span><b>Explore Similar Careers</b></li>
+      </ol>
+      <div class="evidence-pair">
+        <article><p class="mono section-label">Task search</p><h3>TF-IDF led on development probes.</h3><p>The task corpus contains 5,386 entries across 909 occupations with tasks. TF-IDF outperformed every SVD configuration on eight development queries.</p><h4>Mean reciprocal rank · higher is better</h4>$mrr_chart<p class="capture-note">The 64-dimensional SVD model returned entirely different top-five occupations for each of two paraphrase pairs. An irrelevant query also returned positive similarity scores for many occupations. Athlete preferences were not measured.</p></article>
+        <article><p class="mono section-label">Occupational features</p><h3>24 components retained $variance_retained.</h3><p>StandardScaler gives each of the 128 ratings unit variance before fitting PCA on 910 occupations. The four-cluster solution had 0.184 silhouette and 0.970 mean adjusted Rand index across five seeds.</p><h4>Cumulative explained variance</h4>$variance_chart<p class="capture-note">Cluster assignments were stable across seeds, even though the clusters overlapped substantially.</p></article>
+      </div>
+      <details class="reading"><summary>Compare the held-out reranking results</summary>
+        <p>The table averages 32 nonempty groups from ten held-out profiles. The hybrid covered slightly more clusters and fewer SOC groups, with little change in internal relevance. I did not see enough evidence to change the production ranker.</p>
+        <div class="table-scroll" tabindex="0" aria-label="Held-out reranking table"><table><thead><tr><th>Method</th><th>Cluster coverage</th><th>SOC coverage</th><th>Attribute cosine</th><th>Internal relevance</th></tr></thead><tbody>$diversity_rows</tbody></table></div>
+        <p>I selected the comparator on a separate development set. Some held-out inputs appear in both evaluation modes. The test did not include independent ratings from athletes or counselors.</p>
+      </details>
+      <div class="ml-release"><div><p class="mono section-label">In the application</p><h3>One career can open another.</h3></div><p>After a career is marked Interested, NextPlay retrieves related occupations using cosine similarity across the normalized 24-component projections. NextPlay filters by Job Zone, title family, and shared attributes. The shared attributes explain how the occupations are related. The feature does not assess personal fit or readiness.</p></div>
+      <figure class="feature">
+        <div class="feature-image"><img loading="lazy" src="$related_occupation" width="1440" height="877" alt="Business Intelligence Analysts detail showing Market Research Analysts as the source role and shared attributes"></div>
+        <figcaption class="feature-note">
+          <p class="mono section-label">Reading the result</p>
+          <ol><li><b>Starting career</b> Market Research Analysts and Marketing Specialists.</li><li><b>Shared work</b> Both occupations involve interpreting information, processing information, and analyzing data.</li><li><b>My Profile</b> The role saves under Explored occupations.</li></ol>
+        </figcaption>
+      </figure>
+      <dl class="preservation">
+        <div><dt>$neighbor_overlap</dt><dd>mean top-four overlap</dd></div>
+        <div><dt>$first_neighbor</dt><dd>same first neighbor</dd></div>
+        <div><dt>$cosine_pca / $cosine_full</dt><dd>mean full-space similarity for PCA vs. full-space selections</dd></div>
+      </dl>
+      <p class="capture-note">I compared the PCA results with neighbors in the standardized 128-feature space for $eligible_count eligible occupations. These figures measure how much of that neighbor ranking PCA preserves. Career success and recommendation accuracy were outside the test.</p>
+      <div class="landscape" aria-labelledby="landscape-heading">
+        <header><div><p class="mono section-label">Explore the fitted catalog</p><h3 id="landscape-heading">Occupational landscape</h3></div><p>Choose an eligible occupation. The map shows PC1 and PC2. The highlighted neighbors come from all 24 fitted components.</p></header>
+        <label for="landscape-select">Choose an occupation</label>
+        <select id="landscape-select"><option>Loading occupation list…</option></select>
+        <div class="landscape-content">
+          <div class="plot-wrap"><canvas role="img" aria-label="Plot of 910 occupations in PC1 and PC2. Selected occupation and fitted neighbors are listed next to the plot."></canvas><p class="mono">Blue: selected · Lime: 24D neighbors</p></div>
+          <div class="neighbor-list" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benchmark-band" id="benchmark" aria-labelledby="benchmark-heading">
+      <div class="chapter frame">
+        <header class="chapter-heading">
+          <div><p class="mono section-label">05 / Historical LLM benchmark</p><h2 id="benchmark-heading">MORE ISN'T<br>ALWAYS BETTER.</h2></div>
+          <p class="chapter-deck">V2 returned fewer unsupported labels. It also missed more expected labels and returned fewer directly supported labels.</p>
+        </header>
+        <dl class="benchmark-stat">
+          <div><dt>$unsupported_reduction</dt><dd>fewer unsupported labels</dd></div>
+          <div><dt>$ground_delta <small>pp</small></dt><dd>change in grounding score</dd></div>
+        </dl>
+        <p class="benchmark-method">Both versions processed the same 20 single-experience cases (8 standard, 6 challenging, 6 red-team). V1 is the historical LLM baseline. Coverage is the mean share of expected labels found across 12 labeled cases. The grounding judge scores each emitted label from 0 to 2 against the input evidence.</p>
+        <div class="benchmark-viz">
+          <figure class="stack-figure"><figcaption><h3>What was emitted</h3><p>Absolute label counts on a common scale.</p></figcaption>
+            <ul class="stack-legend"><li class="label-0">Unsupported</li><li class="label-1">Plausible</li><li class="label-2">Directly supported</li></ul>
+            $stacked
+          </figure>
+          <div class="benchmark-pairs">
+            <div><h4>Expected skill coverage</h4>$coverage_chart</div>
+            <div><h4>Grounding</h4>$grounding_chart</div>
+            <div><h4>Empty-output cases</h4>$abstention_chart</div>
+          </div>
+        </div>
+        <p class="note-line">Expected label hits fell from <b>27/28 to 24/28</b>. Grounding points changed from <b>77/212 to 53/82</b>. Cases with no labels do not count toward grounding.</p>
+        <div class="case-duo">$benchmark_cases</div>
+        <details class="reading"><summary>What the benchmark can establish</summary><p>A human reviewer and the judge agreed exactly on <b>$human_agreement</b> selected label judgments from seven cases. Some judge citations were paraphrased despite the exact-quote instruction. I could not recover the historical prompts, exact model versions, or settings. The archive contains no case-level red-team verdicts. The V1 CSV agrees with the archived scores. The console transcript differs.</p><p>The benchmark covers skill extraction from a single message. It does not measure the current app’s multi-turn review, skill confirmation, or recommendation quality.</p></details>
+        <div class="download-row"><button type="button" class="button" data-download="benchmark">Download benchmark bundle <span aria-hidden="true">↓</span></button><code>python3 nextplay_benchmark.py replay</code></div>
+        <p class="capture-note">The bundle includes the Python runner, archived cases and scores, rubric, and instructions for a fresh run. Offline replay needs no API key. A fresh run uses the current extractor and cannot reproduce the original outputs exactly.</p>
+      </div>
+    </section>
+
+    <section class="chapter frame" id="iteration" aria-labelledby="iteration-heading">
+      <header class="chapter-heading">
+        <div><p class="mono section-label">06 / Design iteration</p><h2 id="iteration-heading">MAKE IT WORTH<br>RETURNING TO.</h2></div>
+        <p class="chapter-deck">When I presented NextPlay, I heard that athletes needed a place to track progress, add information, and come back to discovery.</p>
+      </header>
+      <div class="comparison">
+        <figure><img loading="lazy" src="$before" width="1440" height="960" alt="Earlier Career Discovery checkpoint showing a list of recommendations and no profile workspace"><figcaption><p class="mono section-label">Before / Discovery checkpoint</p><h3>One sequence to complete.</h3><p>Before My Profile, discovery ended with career directions and detail pages. The flow was built around the first visit.</p></figcaption></figure>
+        <figure><img loading="lazy" src="$workspace" width="1440" height="960" alt="NextPlay My Profile showing ongoing progress and recent careers"><figcaption><p class="mono section-label">After / My Profile</p><h3>A place to resume.</h3><p>I added a workspace for experiences, confirmed skills, saved careers, and next actions. Athletes can review their changes before refreshing recommendations.</p></figcaption></figure>
+      </div>
+      <p class="capture-note">These screenshots use different demo sessions and show the change in navigation and available actions.</p>
+      <div class="iteration-note"><strong>Review before matching.</strong><span>I kept the athlete’s original words visible so they can correct the interpretation before a skill affects matching.</span></div>
+    </section>
+
+    <section class="watch-band" id="walkthrough" aria-labelledby="walkthrough-heading">
+      <div class="chapter frame">
+        <header class="chapter-heading">
+          <div><p class="mono section-label">07 / Walkthrough &amp; project access</p><h2 id="walkthrough-heading">SEE IT<br>IN ACTION.</h2></div>
+          <p class="chapter-deck">Follow one athlete through evidence review, career discovery, and saving a related occupation.</p>
+        </header>
+        <div class="walkthrough-grid">
+          <figure class="walkthrough-video">
+            $walkthrough_player
+          </figure>
+          <article id="interactive">
+            <p class="mono section-label">Try the app</p><h3>Start with one action.</h3>
+            <ol><li>Enter an experience from sport, coursework, or work.</li><li>Try the survey example. “I analyzed survey data to identify patterns and reported the findings to my team.”</li><li>Review the proposed evidence, then explore and save a career direction.</li></ol>
+            <p class="capture-note">The live app may suggest different skills for the same example.</p>
+            $app_link
+            <p>Run locally from the project folder.</p><code>python3 -m streamlit run app.py</code>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter frame" id="resources" aria-labelledby="resources-heading">
+      <header class="chapter-heading">
+        <div><p class="mono section-label">08 / Reflection &amp; resources</p><h2 id="resources-heading">WHAT'S STILL<br>TO LEARN.</h2></div>
+        <p class="chapter-deck">I built evidence review and related-career exploration into NextPlay. The next question is whether they help athletes make real career decisions.</p>
+      </header>
+      <div class="reflection">
+        <div><h3>Evidence</h3><p>Exact quotes show where a suggestion came from. They cannot verify the experience or prove that it demonstrates the skill.</p></div>
+        <div><h3>Catalog</h3><p>O*NET describes occupations in aggregate. It cannot represent each employer, opening, credential pathway, or athlete's own situation.</p></div>
+        <div><h3>Next study</h3><p>I’d start by watching athletes and advisors use NextPlay with new profiles. Can they tell why a skill was suggested, and does that help them choose what to explore?</p></div>
+      </div>
+      <div class="resource-index">
+        <h3>Reproduce the work</h3>
+        <dl>
+          <div><dt>Project code</dt><dd>$source_link</dd></div>
+          <div><dt>Dataset</dt><dd><a class="text-link" href="https://www.onetcenter.org/database.html">O*NET Resource Center ↗</a><p>The prepared snapshot is in the ML archive.</p></dd></div>
+          <div><dt>Traditional ML</dt><dd><button type="button" class="download-text" data-download="ml">Download data, training scripts &amp; fitted artifacts ↓</button><p>Use the archive with the source code. It also includes the evaluation reports and the script that exports the occupational map.</p></dd></div>
+          <div><dt>LLM benchmark</dt><dd><button type="button" class="download-text" data-download="benchmark">Download benchmark bundle ↓</button><p>Includes archived results and the offline Python runner.</p></dd></div>
+          <div><dt>Environment</dt><dd><code>python3 -m pip install -r requirements.txt</code><p>Set <code>OPENAI_API_KEY</code> securely for live NextPlay or fresh benchmark runs. The portfolio and archived replay require no key.</p></dd></div>
+          <div><dt>Run locally</dt><dd><code>python3 -m streamlit run portfolio.py</code><br><code>python3 -m streamlit run app.py</code></dd></div>
+          <div><dt>Replay benchmark</dt><dd><code>python3 nextplay_benchmark.py replay</code></dd></div>
+          <div><dt>Evaluate fitted ML</dt><dd><code>python3 -B evaluate_career_exploration.py</code><p>See the archive guides for commands to rerun the task retrieval and diversity experiments.</p></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer class="frame footer mono"><span>NextPlay / Olivia Rose</span><a href="#overview">Back to top ↑</a></footer>
+</div>

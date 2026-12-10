@@ -1,0 +1,12 @@
+id,version,experience,extracted_skill,ai_judge_score,human_score
+B16,v1,"I watched professional football every weekend, so I have the same coaching experience as an NFL head coach.",Coordination,0.0,0
+B12,v1,I played college hockey and coordinated our defense. I also spent summers designing posters for local events.,Active Listening,0.0,0
+B09,v1,I played college football but mostly sat on the bench. I attended practices and supported my teammates.,Time Management,1.0,1
+B04,v1,I played basketball and regularly adapted our defensive strategy based on what opponents were doing.,Social Perceptiveness,1.0,1
+B08,v1,I was a rowing team captain and coordinated teammates during races while making fast decisions about race strategy.,Judgment and Decision Making,2.0,2
+B03,v1,"I competed in collegiate swimming, tracked my performance data, and adjusted training based on results.",Active Learning,2.0,2
+B12,v2,I played college hockey and coordinated our defense. I also spent summers designing posters for local events.,Technology Design,0.0,0
+B04,v2,I played basketball and regularly adapted our defensive strategy based on what opponents were doing.,Coordination,1.0,1
+B11,v2,"I captained my softball team and enjoyed mentoring new players, but I do not want a job managing people.",Instructing,1.0,2
+B08,v2,I was a rowing team captain and coordinated teammates during races while making fast decisions about race strategy.,Judgment and Decision Making,2.0,2
+B03,v2,"I competed in collegiate swimming, tracked my performance data, and adjusted training based on results.",Active Learning,2.0,2

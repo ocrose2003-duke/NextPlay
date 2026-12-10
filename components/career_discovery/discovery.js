@@ -6,6 +6,65 @@ const editorial = {
     "Stretch Opportunities": ["Build toward", "what’s next.", "A direction to explore with additional experience or training."],
 };
 
+const attributeLabels = new Map(Object.entries({
+    "Analyzing Data or Information": "Data analysis",
+    "Assisting and Caring for Others": "Helping and caring for others",
+    "Auditory Attention": "Focusing on sounds",
+    "Category Flexibility": "Grouping information in different ways",
+    "Coaching and Developing Others": "Coaching others",
+    "Communicating with People Outside the Organization": "Communicating outside the organization",
+    "Communicating with Supervisors, Peers, or Subordinates": "Workplace communication",
+    "Complex Problem Solving": "Solving complex problems",
+    "Controlling Machines and Processes": "Controlling machinery and processes",
+    "Coordinating the Work and Activities of Others": "Coordinating others’ work",
+    "Developing and Building Teams": "Team building",
+    "Developing Objectives and Strategies": "Goal setting and strategy",
+    "Documenting/Recording Information": "Recordkeeping",
+    "Drafting, Laying Out, and Specifying Technical Devices, Parts, and Equipment": "Technical drafting and specifications",
+    "Establishing and Maintaining Interpersonal Relationships": "Building and maintaining relationships",
+    "Estimating the Quantifiable Characteristics of Products, Events, or Information": "Estimating quantities",
+    "Evaluating Information to Determine Compliance with Standards": "Checking compliance with standards",
+    "Fluency of Ideas": "Idea generation",
+    "Getting Information": "Gathering information",
+    "Gross Body Coordination": "Whole-body coordination",
+    "Gross Body Equilibrium": "Balance",
+    "Guiding, Directing, and Motivating Subordinates": "Guiding and motivating staff",
+    "Identifying Objects, Actions, and Events": "Recognizing objects, actions, and events",
+    "Inspecting Equipment, Structures, or Materials": "Inspecting equipment, structures, and materials",
+    "Interpreting the Meaning of Information for Others": "Interpreting information",
+    "Judging the Qualities of Objects, Services, or People": "Evaluating objects, services, or people",
+    "Judgment and Decision Making": "Judgment and decisions",
+    "Making Decisions and Solving Problems": "Decision-making and problem-solving",
+    "Management of Financial Resources": "Managing finances",
+    "Management of Material Resources": "Managing supplies and equipment",
+    "Management of Personnel Resources": "Managing staff",
+    "Monitoring and Controlling Resources": "Monitoring and controlling resources",
+    "Monitoring Processes, Materials, or Surroundings": "Monitoring work and surroundings",
+    "Multilimb Coordination": "Coordinating arms and legs",
+    "Number Facility": "Working quickly and accurately with numbers",
+    "Operating Vehicles, Mechanized Devices, or Equipment": "Operating vehicles or equipment",
+    "Organizing, Planning, and Prioritizing Work": "Planning and prioritizing work",
+    "Performing Administrative Activities": "Administrative work",
+    "Performing for or Working Directly with the Public": "Performing for or working with the public",
+    "Performing General Physical Activities": "Physical work",
+    "Problem Sensitivity": "Spotting potential problems",
+    "Processing Information": "Information processing",
+    "Providing Consultation and Advice to Others": "Advising others",
+    "Repairing and Maintaining Electronic Equipment": "Maintaining and repairing electronics",
+    "Repairing and Maintaining Mechanical Equipment": "Maintaining and repairing machinery",
+    "Resolving Conflicts and Negotiating with Others": "Conflict resolution and negotiation",
+    "Scheduling Work and Activities": "Scheduling",
+    "Social Perceptiveness": "Understanding others’ reactions",
+    "Staffing Organizational Units": "Staffing",
+    "Thinking Creatively": "Creative thinking",
+    "Time Sharing": "Switching attention between tasks",
+    "Training and Teaching Others": "Training and teaching",
+    "Trunk Strength": "Core strength",
+    "Updating and Using Relevant Knowledge": "Keeping job knowledge current",
+    "Visual Color Discrimination": "Distinguishing colors",
+    "Working with Computers": "Using computers",
+}));
+
 function escape(value) {
     return String(value ?? "").replace(/[&<>"']/g, character => ({
         "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
@@ -20,9 +79,12 @@ function shell(data, content) {
     return `
         <header class="masthead">
             <div class="frame masthead-inner">
-                <div class="brand" aria-label="NextPlay">nextplay${mark("↗")}</div>
+                ${data.workspaceEnabled ? `<button type="button" class="brand home-brand"
+                    aria-label="NextPlay home" data-action="home">nextplay${mark("↗")}</button>` :
+                    `<div class="brand" aria-label="NextPlay">nextplay${mark("↗")}</div>`}
                 <div class="masthead-tools">
                     <p class="mono stage">05 / 05 <span>— Career discovery</span></p>
+                    ${data.workspaceEnabled ? button("My Profile", "workspace", "text-button workspace-link", "↗") : ""}
                     ${data.profiles ? `<label class="profile-picker">
                         <span class="mono">Preview</span>
                         <select data-focus="profile" data-picker="profile" aria-label="Preview profile">
@@ -33,7 +95,12 @@ function shell(data, content) {
                 </div>
             </div>
         </header>
-        <main class="frame" id="career-main">${content}
+        <main class="frame" id="career-main">
+            ${data.workspacePending ? `<div class="workspace-refresh">
+                <p>Showing your last recommendations. Recent changes are saved in My Profile.</p>
+                ${button("Review and refresh", "refresh", "text-button", "→")}
+            </div>` : ""}
+            ${content}
             <footer class="footer">
                 <span>Directions to explore. Readiness reflects typical preparation.</span>
                 <span class="mono">${data.profiles ? "Illustrative preview · O*NET-informed" : "O*NET-informed career discovery"}</span>
@@ -121,7 +188,70 @@ function preview(role) {
         </section>`;
 }
 
-function detail(roles, role) {
+function sharedAttributeTags(attributes) {
+    return `
+        <div class="shared-ways">
+            <p class="shared-ways-label">Shared ways of working</p>
+            <ul class="attribute-tags" aria-label="Shared ways of working">
+                ${attributes.map(name => `<li>${escape(attributeLabels.get(name) ?? name)}</li>`).join("")}
+            </ul>
+        </div>`;
+}
+
+function similarCareers(related) {
+    if (!related.length) return "";
+    return `
+        <section class="detail-row similar-careers" aria-labelledby="similar-careers-heading">
+            <h2 id="similar-careers-heading">Explore Similar Careers</h2>
+            <div class="detail-body">
+                <p class="similar-intro">One career can open the door to many others. Discover professions that draw on similar skills, abilities and ways of working, even across different industries.</p>
+                <p class="similar-note">These connections reflect occupational similarities, not an assessment of your personal fit or readiness.</p>
+                <ul class="similar-career-list">
+                    ${related.map(item => `<li>
+                        ${button(`<span class="related-career-title">${escape(item.title)}</span>`,
+                            "related", "text-button related-career-link", "→",
+                            `data-value="${escape(item.code)}"`)}
+                        ${sharedAttributeTags(item.sharedAttributes)}
+                    </li>`).join("")}
+                </ul>
+            </div>
+        </section>`;
+}
+
+function relatedDetail(anchor, role, workspaceEnabled) {
+    return `
+        <div class="detail-nav">
+            ${button("Back to saved career", "back-related", "text-button back", "←")}
+            ${button("Back to directions", "overview", "text-button", "←")}
+        </div>
+        <div class="detail-header related-header">
+            <div>
+                <p class="mono detail-kicker">Similar career / O*NET ${escape(role.code)}</p>
+                <h1 class="display detail-title reveal" tabindex="-1" data-focus="detail-heading">${escape(role.title)}</h1>
+            </div>
+        </div>
+        <section class="detail-row">
+            <h2>Occupational details</h2>
+            <div class="detail-body">
+                <div class="related-connection">
+                    <p>Similar to <strong>${escape(anchor.title)}</strong></p>
+                    ${sharedAttributeTags(role.sharedAttributes)}
+                </div>
+                <p class="quiet">Explore typical tasks and preparation for this occupation.</p>
+                <div class="disclosure-body">${occupational(role)}</div>
+                ${workspaceEnabled ? button(role.saved ? "Saved to My Profile" : "Save to My Profile",
+                    "save-related", "control related-save", role.saved ? "✓" : "☆", `aria-pressed="${role.saved}"`) : ""}
+            </div>
+        </section>`;
+}
+
+function detail(roles, role, related, data) {
+    let explorationNote = "";
+    if (data.workspaceEnabled && !related.length) {
+        explorationNote = !role.interested ? "Mark this career Interested to explore similar careers." :
+            Object.hasOwn(data.relatedCareers, role.code) ? "No similar careers are available for this direction." :
+            "Similar careers are temporarily unavailable.";
+    }
     return `
         <div class="detail-nav">
             ${button("Back to directions", "overview", "text-button back", "←")}
@@ -157,9 +287,14 @@ function detail(roles, role) {
             <h2>03 / Your next play ${mark("↗")}</h2>
             <div class="detail-body">
                 <p class="lead">${escape(role.nextStep)}</p>
+                ${data.workspaceEnabled && role.nextStep ? button(
+                    data.savedNextPlays.includes(role.code) ? "Saved to action plan" : "Save to action plan",
+                    "save-next-play", "control next-play-save", data.savedNextPlays.includes(role.code) ? "✓" : "+",
+                    data.savedNextPlays.includes(role.code) ? "disabled" : "") : ""}
                 ${role.adjacent ? `<p>Consider an adjacent occupation with shorter typical preparation: <strong>${escape(role.adjacent)}</strong>.</p>` : ""}
             </div>
         </section>
+        ${similarCareers(related)}
         <div class="detail-actions">
             <div class="actions">
                 ${interestButton(role)}
@@ -167,7 +302,8 @@ function detail(roles, role) {
             </div>
             ${button("Explore another direction", "overview", "text-button", "→")}
         </div>
-        <p class="quiet session-note">Interests and dismissals are saved for this session.</p>`;
+        <p class="quiet session-note">Interests and dismissals are saved for this session.
+            ${escape(explorationNote)}</p>`;
 }
 
 function fit(role) {
@@ -252,10 +388,15 @@ export default function ({ data, parentElement, setTriggerValue }) {
     if (!root || !data) return;
     const state = views.get(root) ?? {view: "overview", filter: "all"};
     if (state.profile !== data.profile) {
-        Object.assign(state, {profile: data.profile, view: "overview", filter: "all", code: null});
+        Object.assign(state, {profile: data.profile, view: "overview", filter: "all", code: null, relatedCode: null});
+    }
+    if (data.focusCareer && data.roles.some(role => role.code === data.focusCareer)) {
+        Object.assign(state, {view: data.focusRelatedCareer ? "related" : "details", filter: "all",
+            code: data.focusCareer, relatedCode: data.focusRelatedCareer ?? null});
     }
     views.set(root, state);
     let activeRole;
+    let related;
 
     function render({ focus = focusKey(parentElement.activeElement), top = false, keepDetails = true } = {}) {
         const openDetails = keepDetails ? [...root.querySelectorAll("details[open] summary")].map(focusKey) : [];
@@ -263,9 +404,14 @@ export default function ({ data, parentElement, setTriggerValue }) {
         const roles = allowedRoles(data, state.filter);
         activeRole = roles.find(role => role.code === state.code) ?? roles[0];
         state.code = activeRole?.code;
+        related = data.relatedCareers?.[state.code] ?? [];
+        const relatedRole = related.find(role => role.code === state.relatedCode);
+        if (state.view === "related" && !relatedRole) state.view = "details";
         if (state.view === "details" && !activeRole) state.view = "overview";
-        root.innerHTML = shell(data, state.view === "review" ? review(data) : state.view === "details"
-            ? detail(roles, activeRole) : overview(data, state, roles, activeRole));
+        const content = state.view === "review" ? review(data) :
+            state.view === "related" ? relatedDetail(activeRole, relatedRole, data.workspaceEnabled) :
+            state.view === "details" ? detail(roles, activeRole, related, data) : overview(data, state, roles, activeRole);
+        root.innerHTML = shell(data, content);
         const list = root.querySelector(".career-list");
         if (list) list.scrollTop = listScroll;
         for (const summary of root.querySelectorAll("details summary")) {
@@ -294,9 +440,24 @@ export default function ({ data, parentElement, setTriggerValue }) {
                 state.view = "details";
                 render({focus: "detail-heading", top: true});
                 break;
+            case "related":
+                if (!related.some(role => role.code === value)) break;
+                state.relatedCode = value;
+                state.view = "related";
+                render({focus: "detail-heading", top: true, keepDetails: false});
+                break;
+            case "back-related":
+                state.view = "details";
+                render({focus: `related:${state.relatedCode}`, keepDetails: false});
+                root.querySelector('.similar-careers')?.scrollIntoView({block: "nearest"});
+                break;
             case "overview":
                 state.view = "overview";
                 render({focus: "overview-heading", top: true});
+                break;
+            case "home":
+                setTriggerValue("action", {kind: "home", view: state.view, code: activeRole?.code,
+                    relatedCode: state.relatedCode});
                 break;
             case "review":
                 if (!data.profiles) {
@@ -317,12 +478,20 @@ export default function ({ data, parentElement, setTriggerValue }) {
                 setTriggerValue("action", {kind: action, code: activeRole.code});
                 break;
             case "interested":
+            case "workspace":
+            case "refresh":
+            case "save-next-play":
             case "restore":
             case "more":
             case "choose-interests":
                 if (state.pending) return;
                 state.pending = true;
                 setTriggerValue("action", {kind: action, code: activeRole?.code ?? null});
+                break;
+            case "save-related":
+                if (state.pending) return;
+                state.pending = true;
+                setTriggerValue("action", {kind: action, anchor: activeRole?.code, code: state.relatedCode});
                 break;
         }
     };
@@ -335,5 +504,5 @@ export default function ({ data, parentElement, setTriggerValue }) {
         if (picker === "profile") setTriggerValue("action", {kind: "profile", profile: event.target.value});
     };
     state.pending = false;
-    render();
+    render(data.focusCareer ? {focus: "detail-heading", top: true} : {});
 }

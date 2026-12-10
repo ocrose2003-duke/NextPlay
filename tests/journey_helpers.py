@@ -17,9 +17,13 @@ def journey_app(*, landing=False, **kwargs):
     with patch("streamlit.components.v2.get_bidi_component_manager", return_value=registry):
         from components.career_discovery import _register as register_careers
         from components.landing import _register as register_landing
+        from components.workspace_overview import _register as register_workspace
+        from journey_ui import _register_wordmark
 
         register_careers()
         register_landing()
+        register_workspace()
+        _register_wordmark()
     app._bidi_component_manager = registry
     if not landing:
         app.session_state.onboarding_stage = "starting_point"
@@ -34,14 +38,14 @@ def career_action(app, kind, code=None):
     component_action(app, {"kind": kind, "code": code})
 
 
-def component_action(app, value):
+def component_action(app, value, *, event="action"):
     # AppTest has no CCv2 event setter. Send the same trigger as the browser.
     component = app.get("bidi_component")[0].proto
     widgets = app._tree.get_widget_states()
     widgets.widgets.add(id=component.id, json_value="{}")
     widgets.widgets.add(
         id=_make_trigger_id(component.id, "events"),
-        json_trigger_value=json.dumps([{"event": "action", "value": value}]),
+        json_trigger_value=json.dumps([{"event": event, "value": value}]),
     )
     app._run(widgets)
     assert not app.exception

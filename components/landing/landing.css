@@ -74,6 +74,8 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--blue); outline-
     height: .9em;
     flex: none;
 }
+.wordmark { cursor: pointer; }
+.wordmark:hover { opacity: .82; }
 .wordmark-arrow::before, .up-arrow::before {
     position: absolute;
     inset: 0 0 auto auto;
@@ -268,3 +270,17 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--blue); outline-
     .closing .display { font-size: clamp(48px, 10.9vw, 70px); }
 }
 @media (prefers-reduced-motion: reduce) { .cta { transition: none; } }
+
+.nav-profile {
+    padding: 8px 0;
+    color: var(--blue);
+    background: transparent;
+    border: 0;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.nav-profile:hover { text-decoration: underline; }
+@media (max-width: 620px) {
+    .nav-profile { font-size: .82em; }
+    .masthead nav:has(.nav-profile:not([hidden])) { gap: 11px; }
+}

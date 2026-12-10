@@ -91,9 +91,18 @@ export default function ({ parentElement, data, setTriggerValue }) {
     const dialog = landing.querySelector("dialog");
     const top = landing.querySelector("#top");
     landing.querySelector("[data-demo]").hidden = !data?.demo;
+    landing.querySelector("[data-profile]").hidden = !data?.workspace;
+    landing.querySelectorAll(".launch-label").forEach(label => {
+        label.dataset.original ||= label.textContent;
+        label.textContent = data?.returning ? "Resume discovery" : label.dataset.original;
+    });
     drawTrajectory(landing.querySelector("canvas"));
 
     function handleClick(event) {
+        if (event.target.closest("[data-profile]") && data?.workspace) {
+            setTriggerValue("action", "profile");
+            return;
+        }
         if (event.target.closest("[data-demo]") && data?.demo) {
             top.scrollIntoView({ behavior: "instant" });
             setTriggerValue("action", "demo");
